@@ -1,22 +1,6 @@
-ecommerce-microservices wiki!
+Ecommerce Microservices wiki!
 
-## Building Blocks
-- [https://github.com/lucabriguglia/OpenCQRS](https://github.com/lucabriguglia/OpenCQRS)
-- [https://github.com/DijanaPenic/DDD-VShop](https://github.com/DijanaPenic/DDD-VShop)
-- [https://github.com/revoframework/Revo](https://github.com/revoframework/Revo)
-- [https://github.com/BEagle1984/silverback](https://github.com/BEagle1984/silverback)
-- [https://github.com/mizrael/OpenSleigh](https://github.com/mizrael/OpenSleigh)
-- [https://github.com/MassTransit/MassTransit](https://github.com/MassTransit/MassTransit)
-- [https://github.com/oskardudycz/GoldenEye](https://github.com/oskardudycz/GoldenEye)
-- [https://github.com/kgrzybek/modular-monolith-with-ddd/BuildingBlocks](https://github.com/kgrzybek/modular-monolith-with-ddd/tree/90ab9b20a1c6e11700e8b357929c5f792b2b32bf/src/BuildingBlocks)
-- [https://github.com/NHadi/Dermayon](https://github.com/NHadi/Dermayon)
-- [https://wrapt.dev/docs/how-it-works](https://wrapt.dev/docs/how-it-works)
-- [https://github.com/Slacquer/api-blox](https://github.com/Slacquer/api-blox)
-- [https://github.com/dasiths/NEventLite](https://github.com/dasiths/NEventLite)
-- [https://github.com/oskardudycz/EventSourcing.NetCore/BuildYourOwnEventStore](https://github.com/oskardudycz/EventSourcing.NetCore/tree/e15a4874a583f854c58557e6c4ef9400644479e0/Workshops/BuildYourOwnEventStore)
-- [https://github.com/VenomAV/EventSourcingCQRS](https://github.com/VenomAV/EventSourcingCQRS)
-- [https://github.com/Eventuous/eventuous](https://github.com/Eventuous/eventuous)
-- [https://github.com/SteeltoeOSS/Steeltoe](https://github.com/SteeltoeOSS/Steeltoe)
+
 ## MongoDB
 - [https://github.com/dj-nitehawk/MongoDB.Entities](https://github.com/dj-nitehawk/MongoDB.Entities)
 - [https://github.com/dj-nitehawk/MongoWebApiStarter](https://github.com/dj-nitehawk/MongoWebApiStarter)
