@@ -1,0 +1,3 @@
+- [https://github.com/dj-nitehawk/MongoDB.Entities](https://github.com/dj-nitehawk/MongoDB.Entities)
+- [https://github.com/dj-nitehawk/MongoWebApiStarter](https://github.com/dj-nitehawk/MongoWebApiStarter)
+- [https://github.com/dj-nitehawk/MongoDB-Entities-Repository-Pattern](https://github.com/dj-nitehawk/MongoDB-Entities-Repository-Pattern)
