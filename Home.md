@@ -35,10 +35,6 @@ ecommerce-microservices wiki!
 - [https://github.com/AntonioFalcaoJr/Dotnet6.GraphQL4.WebApplication](https://github.com/AntonioFalcaoJr/Dotnet6.GraphQL4.WebApplication)
 - [https://github.com/thangchung/coffeeshop-on-nomad](https://github.com/thangchung/coffeeshop-on-nomad)
 
-## Configurations
-- [Provide default configuration to your .NET applications](https://www.twilio.com/blog/provide-default-configuration-to-dotnet-applications)
-- [How to better configure C# and .NET applications for Twilio](https://www.twilio.com/blog/better-configuration-csharp-dotnet-for-twilio)
-
 ## Building Blocks
 - [https://github.com/lucabriguglia/OpenCQRS](https://github.com/lucabriguglia/OpenCQRS)
 - [https://github.com/DijanaPenic/DDD-VShop](https://github.com/DijanaPenic/DDD-VShop)
