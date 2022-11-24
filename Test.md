@@ -13,3 +13,4 @@
 - [https://github.com/timdeschryver/HowToTestYourCsharpWebApi](https://github.com/timdeschryver/HowToTestYourCsharpWebApi)
 - [Building an Event Driven .NET Application: Integration Testing](https://wrapt.dev/blog/building-an-event-driven-dotnet-application-integration-testing)
 - [Using WireMock for dotnet core Integration tests](https://pcholko.com/posts/2021-04-05/wiremock-integration-test/)
+- [https://github.com/Igor-Pchelko/blog-wiremock-integration-test](https://github.com/Igor-Pchelko/blog-wiremock-integration-test)
