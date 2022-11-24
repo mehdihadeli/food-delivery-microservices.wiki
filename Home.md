@@ -34,17 +34,6 @@ ecommerce-microservices wiki!
 - [https://github.com/AntonioFalcaoJr/EDA.CleanArch.DDD.CQRS.EventSourcing](https://github.com/AntonioFalcaoJr/EDA.CleanArch.DDD.CQRS.EventSourcing)
 - [https://github.com/AntonioFalcaoJr/Dotnet6.GraphQL4.WebApplication](https://github.com/AntonioFalcaoJr/Dotnet6.GraphQL4.WebApplication)
 - [https://github.com/thangchung/coffeeshop-on-nomad](https://github.com/thangchung/coffeeshop-on-nomad)
-## Tracing  & Logging
-- [https://github.com/andreatosato/Photobook](https://github.com/andreatosato/Photobook)
-- [https://github.com/damikun/trouble-training](https://github.com/damikun/trouble-training)
-- [https://rafaelldi.blog/posts/open-telemetry-in-dotnet/](https://rafaelldi.blog/posts/open-telemetry-in-dotnet/)
-- [https://github.com/rafaelldi/open-telemetry-in-dotnet](https://github.com/rafaelldi/open-telemetry-in-dotnet)
-- [https://rafaelldi.blog//posts/distributed-tracing-for-messaging-application/](https://rafaelldi.blog//posts/distributed-tracing-for-messaging-application/)
-- [https://github.com/rafaelldi/distributed-tracing-for-messaging](https://github.com/rafaelldi/distributed-tracing-for-messaging)
-- [https://github.com/thangchung/practical-opentelemetry](https://github.com/thangchung/practical-opentelemetry)
-- [https://github.com/open-telemetry/opentelemetry-dotnet/blob/main/src/OpenTelemetry.Api](https://github.com/open-telemetry/opentelemetry-dotnet/blob/main/src/OpenTelemetry.Api/README.md)
-- [https://github.com/james-world/oxford-otel-demo](https://github.com/james-world/oxford-otel-demo)
-- [https://github.com/hgmauri/sample-observability](https://github.com/hgmauri/sample-observability)
 
 ## Configurations
 - [Provide default configuration to your .NET applications](https://www.twilio.com/blog/provide-default-configuration-to-dotnet-applications)
