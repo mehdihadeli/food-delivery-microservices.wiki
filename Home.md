@@ -1,11 +1,5 @@
 Ecommerce Microservices wiki!
 
-
-## MongoDB
-- [https://github.com/dj-nitehawk/MongoDB.Entities](https://github.com/dj-nitehawk/MongoDB.Entities)
-- [https://github.com/dj-nitehawk/MongoWebApiStarter](https://github.com/dj-nitehawk/MongoWebApiStarter)
-- [https://github.com/dj-nitehawk/MongoDB-Entities-Repository-Pattern](https://github.com/dj-nitehawk/MongoDB-Entities-Repository-Pattern)
-
 ## Event Sourcing
 - [https://github.com/VenomAV/EventSourcingCQRS](https://github.com/VenomAV/EventSourcingCQRS)
 - [https://github.com/Finaps/EventSourcing](https://github.com/Finaps/EventSourcing)
