@@ -1,0 +1,6 @@
+- [Using Duende BFF with React](https://wrapt.dev/blog/using-duende-bff-with-react)
+- [BFF Security Framework](https://docs.duendesoftware.com/identityserver/v5/bff/)
+- [ASP.NET Identity Integration](https://docs.duendesoftware.com/identityserver/v5/aspnet_identity/)
+- [Securing SPAs using the BFF Pattern (once and for all)](https://blog.duendesoftware.com/posts/20210326_bff/)
+- [Quickstarts](https://docs.duendesoftware.com/identityserver/v5/quickstarts/)
+- [Simplifying User and Role Based Permissions in .NET](https://wrapt.dev/blog/simplifying-user-and-role-based-permissions-in-dotnet)
