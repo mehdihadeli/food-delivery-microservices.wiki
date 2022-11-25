@@ -4,3 +4,6 @@
 - [Securing SPAs using the BFF Pattern (once and for all)](https://blog.duendesoftware.com/posts/20210326_bff/)
 - [Quickstarts](https://docs.duendesoftware.com/identityserver/v5/quickstarts/)
 - [Simplifying User and Role Based Permissions in .NET](https://wrapt.dev/blog/simplifying-user-and-role-based-permissions-in-dotnet)
+- [https://github.com/madeyoga/AuthEndpoints](https://github.com/madeyoga/AuthEndpoints)
+- [The Solution: Easier and More Secure With Authentication Gateways](https://www.angulararchitects.io/aktuelles/the-solution-easier-and-more-secure-with-authentication-gateways/)
+- [https://github.com/damikun/trouble-training](https://github.com/damikun/trouble-training)
