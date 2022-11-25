@@ -9,13 +9,6 @@ Ecommerce Microservices wiki!
 - [https://github.com/kamilbaczek/Estimation-Tool](https://github.com/kamilbaczek/Estimation-Tool)
 - [Ecommerece Miro](https://miro.com/app/board/uXjVOqNZGYg=/)
 
-## Authentication
-- [https://github.com/madeyoga/AuthEndpoints](https://github.com/madeyoga/AuthEndpoints)
-- [The Solution: Easier and More Secure With Authentication Gateways](https://www.angulararchitects.io/aktuelles/the-solution-easier-and-more-secure-with-authentication-gateways/)
-
-## Identity Server
-- [https://github.com/damikun/trouble-training](https://github.com/damikun/trouble-training)
-
 ## DDD
 - [How to create better code using Domain-Driven Design](https://www.altkomsoftware.com/blog/create-better-code-using-domain-driven-design/)
 - [https://dev.to/salah856/implementing-domain-driven-design-part-i-5a72](https://dev.to/salah856/implementing-domain-driven-design-part-i-5a72)
