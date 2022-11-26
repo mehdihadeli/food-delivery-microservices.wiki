@@ -32,3 +32,4 @@
 - [ability to create a test virtual host, clean the virtual host](https://github.com/MassTransit/MassTransit/commit/e90ec83d9460f8b43dbc1554ac7b41ec8da31642)
 - [You wanna test HTTP, right?](https://milestone.topics.it/2021/04/28/you-wanna-test-http.html)
 - [HTTP client and HTTP client factory in integration testing](https://milestone.topics.it/2021/11/10/http-client-factory-in-integration-testing.html)
+- [https://github.com/ServiceComposer/ServiceComposer.AspNetCore.Tests](https://github.com/ServiceComposer/ServiceComposer.AspNetCore/tree/master/src/ServiceComposer.AspNetCore.Tests)
