@@ -30,3 +30,5 @@
 - [Overriding configuration in ASP.NET Core integration tests](https://blog.markvincze.com/overriding-configuration-in-asp-net-core-integration-tests/)
 - [Adding integration tests for permission-protected API endpoints in ASP.NET Core](https://blog.joaograssi.com/posts/2021/asp-net-core-testing-permission-protected-api-endpoints/)
 - [ability to create a test virtual host, clean the virtual host](https://github.com/MassTransit/MassTransit/commit/e90ec83d9460f8b43dbc1554ac7b41ec8da31642)
+- [You wanna test HTTP, right?](https://milestone.topics.it/2021/04/28/you-wanna-test-http.html)
+- [HTTP client and HTTP client factory in integration testing](https://milestone.topics.it/2021/11/10/http-client-factory-in-integration-testing.html)
