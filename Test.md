@@ -29,3 +29,4 @@
 - [The BEST way to reset your database for testing in .NET](https://www.youtube.com/watch?v=E4TeWBFzcCw)
 - [Overriding configuration in ASP.NET Core integration tests](https://blog.markvincze.com/overriding-configuration-in-asp-net-core-integration-tests/)
 - [Adding integration tests for permission-protected API endpoints in ASP.NET Core](https://blog.joaograssi.com/posts/2021/asp-net-core-testing-permission-protected-api-endpoints/)
+- [ability to create a test virtual host, clean the virtual host](https://github.com/MassTransit/MassTransit/commit/e90ec83d9460f8b43dbc1554ac7b41ec8da31642)
