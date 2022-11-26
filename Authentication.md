@@ -1,3 +1,6 @@
+- [Using a middleware to build a permission-based identity in ASP.NET Core](https://blog.joaograssi.com/posts/2021/asp-net-core-permission-based-authorization-middleware/)
+- [Deep dive into policy-based authorization in ASP.NET Core](https://blog.joaograssi.com/posts/2021/asp-net-core-deep-dive-policy-based-authorization/)
+- [Protecting your API endpoints with dynamic policies in ASP.NET Core](https://blog.joaograssi.com/posts/2021/asp-net-core-protecting-api-endpoints-with-dynamic-policies/)
 - [Using Duende BFF with React](https://wrapt.dev/blog/using-duende-bff-with-react)
 - [BFF Security Framework](https://docs.duendesoftware.com/identityserver/v5/bff/)
 - [ASP.NET Identity Integration](https://docs.duendesoftware.com/identityserver/v5/aspnet_identity/)
