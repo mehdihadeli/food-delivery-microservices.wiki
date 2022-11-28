@@ -25,3 +25,4 @@
 - [https://github.com/VasilisGaitanidis/master-containerized-microservices/docker-compose.override.yml](https://github.com/VasilisGaitanidis/master-containerized-microservices/blob/115f5e3ec380a90bf9b6d7a0b91c44636e5a3935/src/docker-compose.override.yml)
 - [https://github.com/NuGet/Home/issues/10491#issuecomment-778841003](https://github.com/NuGet/Home/issues/10491#issuecomment-778841003)
 - [Publish error: Found multiple publish output files with the same relative path](https://stackoverflow.com/questions/69919664/publish-error-found-multiple-publish-output-files-with-the-same-relative-path)
+- [Why you no longer need a Dockerfile in .NET 7](https://www.youtube.com/watch?v=BV_f2XnqlRE)
