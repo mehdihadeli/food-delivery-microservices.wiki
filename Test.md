@@ -34,5 +34,6 @@
 - [HTTP client and HTTP client factory in integration testing](https://milestone.topics.it/2021/11/10/http-client-factory-in-integration-testing.html)
 - [https://github.com/ServiceComposer/ServiceComposer.AspNetCore.Tests](https://github.com/ServiceComposer/ServiceComposer.AspNetCore/tree/master/src/ServiceComposer.AspNetCore.Tests)
 - [https://github.com/mehdihadeli/WebApplicationFactoryWithHost-Sample](https://github.com/mehdihadeli/WebApplicationFactoryWithHost-Sample)
+- [Testing your dotnet applications - Boilerplate](https://josef.codes/testing-your-dotnet-applications-boilerplate/)
 - [Testing your ASP.NET Core application - using a real database](https://josef.codes/testing-your-asp-net-core-application-using-a-real-database/)
 - [https://github.com/joseftw/jos.tests](https://github.com/joseftw/jos.tests)
