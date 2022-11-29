@@ -1,0 +1,2 @@
+- [https://github.com/VenomAV/EventSourcingCQRS](https://github.com/VenomAV/EventSourcingCQRS)
+- [https://github.com/Finaps/EventSourcing](https://github.com/Finaps/EventSourcing)
