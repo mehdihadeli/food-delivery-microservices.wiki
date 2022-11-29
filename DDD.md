@@ -4,3 +4,7 @@
 - [DDD Part 1: Strategic Domain-Driven Design](https://vaadin.com/blog/ddd-part-1-strategic-domain-driven-design)
 - [DDD Part 2: Tactical Domain-Driven Design](https://vaadin.com/blog/ddd-part-2-tactical-domain-driven-design)
 - [DDD Part 3: Domain-Driven Design and the Hexagonal Architecture](https://vaadin.com/blog/ddd-part-3-domain-driven-design-and-the-hexagonal-architecture)
+- [Specification Pattern vs Always-Valid Domain Model](https://enterprisecraftsmanship.com/posts/specification-pattern-always-valid-domain-model/) - using always valid domain model for creation and specification for validating existing one
+   - [https://github.com/kgrzybek/modular-monolith-with-ddd](https://github.com/kgrzybek/modular-monolith-with-ddd/blob/master/src/Modules/Administration/Domain/MeetingGroupProposals/MeetingGroupProposal.cs#L55)
+- [https://github.com/ardalis/DDD-NoDuplicates](https://github.com/ardalis/DDD-NoDuplicates)
+- [https://twitter.com/kamgrzybek/status/1280868055627763713](https://twitter.com/kamgrzybek/status/1280868055627763713)
