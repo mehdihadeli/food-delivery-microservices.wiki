@@ -8,3 +8,4 @@
    - [https://github.com/kgrzybek/modular-monolith-with-ddd](https://github.com/kgrzybek/modular-monolith-with-ddd/blob/master/src/Modules/Administration/Domain/MeetingGroupProposals/MeetingGroupProposal.cs#L55)
 - [https://github.com/ardalis/DDD-NoDuplicates](https://github.com/ardalis/DDD-NoDuplicates)
 - [https://twitter.com/kamgrzybek/status/1280868055627763713](https://twitter.com/kamgrzybek/status/1280868055627763713)
+- [Domain Driven Design - ABP](https://docs.abp.io/en/abp/latest/Domain-Driven-Design)
