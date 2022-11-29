@@ -1,4 +1,5 @@
 - [Logging the selected Endpoint Name with Serilog](https://andrewlock.net/using-serilog-aspnetcore-in-asp-net-core-3-logging-the-selected-endpoint-name-with-serilog/)
+- [Series: Using Serilog.AspNetCore in ASP.NET Core 3.0](https://andrewlock.net/series/using-serilog-aspnetcore-in-asp-net-core-3/)
 - [Request Logging Should Log More by Default](https://github.com/serilog/serilog-aspnetcore/issues/163)
 - [Serilog Best Practices](https://benfoster.io/blog/serilog-best-practices/)
 - [Reducing log verbosity with Serilog RequestLogging](https://andrewlock.net/using-serilog-aspnetcore-in-asp-net-core-3-reducing-log-verbosity/)
