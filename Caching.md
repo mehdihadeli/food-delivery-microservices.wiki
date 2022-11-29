@@ -1,0 +1,2 @@
+- [https://github.com/FoundatioFx/Foundatio](https://github.com/FoundatioFx/Foundatio/tree/master/src/Foundatio/Caching)
+- [https://github.com/lucabriguglia/OpenCQRS](https://github.com/lucabriguglia/OpenCQRS/tree/3cf179eebe5e3e719d160715978171481335373c/src/OpenCqrs/Caching)
