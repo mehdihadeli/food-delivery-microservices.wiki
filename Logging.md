@@ -1,0 +1,2 @@
+- [Logging the selected Endpoint Name with Serilog](https://andrewlock.net/using-serilog-aspnetcore-in-asp-net-core-3-logging-the-selected-endpoint-name-with-serilog/)
+- [Request Logging Should Log More by Default](https://github.com/serilog/serilog-aspnetcore/issues/163)
