@@ -10,3 +10,4 @@
 - [https://twitter.com/kamgrzybek/status/1280868055627763713](https://twitter.com/kamgrzybek/status/1280868055627763713)
 - [Domain Driven Design - ABP](https://docs.abp.io/en/abp/latest/Domain-Driven-Design)
 - [Entity Best Practices & Conventions](https://docs.abp.io/en/abp/latest/Best-Practices/Entities)
+- [Implementing Domain Driven Design](https://docs.abp.io/en/abp/4.0/Domain-Driven-Design-Implementation-Guide)
