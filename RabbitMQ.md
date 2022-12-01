@@ -1,0 +1,3 @@
+- [Building an Event Driven .NET Application: Setting Up MassTransit and RabbitMQ](https://wrapt.dev/blog/building-an-event-driven-dotnet-application-setting-up-masstransit-and-rabbitmq)
+- [https://github.com/thinkco/rabbitmq-httpclient-dotnet](https://github.com/thinkco/rabbitmq-httpclient-dotnet)
+- [https://github.com/EasyNetQ/EasyNetQ/wiki](https://github.com/EasyNetQ/EasyNetQ/wiki)
