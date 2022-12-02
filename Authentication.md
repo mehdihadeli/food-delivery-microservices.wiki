@@ -12,3 +12,4 @@
 - [https://github.com/pdevito3/react-login-to-bff-sandbox](https://github.com/pdevito3/react-login-to-bff-sandbox)
 - [Scaffold a Duende BFF with React and Vite into Any .NET 6 Project](https://wrapt.dev/blog/scaffolding-duende-bff-with-react)
 - [Using Duende BFF with React](https://wrapt.dev/blog/using-duende-bff-with-react)
+- [https://github.com/davidfowl/TodoApi](https://github.com/davidfowl/TodoApi)
