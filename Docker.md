@@ -29,3 +29,6 @@
 - [https://github.com/NuGet/Home/issues/10491#issuecomment-778841003](https://github.com/NuGet/Home/issues/10491#issuecomment-778841003)
 - [Publish error: Found multiple publish output files with the same relative path](https://stackoverflow.com/questions/69919664/publish-error-found-multiple-publish-output-files-with-the-same-relative-path)
 - [Why you no longer need a Dockerfile in .NET 7](https://www.youtube.com/watch?v=BV_f2XnqlRE)
+- [Hosting ASP.NET Core images with Docker Compose over HTTPS](https://learn.microsoft.com/en-us/aspnet/core/security/docker-compose-https)
+- [Hosting ASP.NET Core images with Docker over HTTPS](https://learn.microsoft.com/en-us/aspnet/core/security/docker-https)
+- [https://github.com/davidfowl/TodoApi](https://github.com/davidfowl/TodoApi)
