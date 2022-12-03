@@ -3,3 +3,4 @@
 - [https://github.com/EventStore/training-advanced-dotnet](https://github.com/EventStore/training-advanced-dotnet)
 - [https://github.com/VenomAV/EventSourcingCQRS](https://github.com/VenomAV/EventSourcingCQRS)
 - [https://github.com/Finaps/EventSourcing](https://github.com/Finaps/EventSourcing)
+- [klimisa/aggregate-implementation-patterns-csharp](https://github.com/klimisa/aggregate-implementation-patterns-csharp) - Aggregate implementations workshop port to C#
