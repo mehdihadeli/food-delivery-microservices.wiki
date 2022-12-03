@@ -1,1 +1,0 @@
-- [https://github.com/okteto/movies-with-helm](https://github.com/okteto/movies-with-helm)
