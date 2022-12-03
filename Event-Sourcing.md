@@ -1,3 +1,5 @@
 - [Live Projections for Read Models with Event Sourcing and CQRS](https://medium.com/@TonyBologni/live-projections-for-read-models-with-event-sourcing-and-cqrs-42dd18b19fd0)
+- [https://github.com/AntonioFalcaoJr/EDA.CleanArch.DDD.CQRS.EventSourcing](https://github.com/AntonioFalcaoJr/EDA.CleanArch.DDD.CQRS.EventSourcing)
+- [https://github.com/EventStore/training-advanced-dotnet](https://github.com/EventStore/training-advanced-dotnet)
 - [https://github.com/VenomAV/EventSourcingCQRS](https://github.com/VenomAV/EventSourcingCQRS)
 - [https://github.com/Finaps/EventSourcing](https://github.com/Finaps/EventSourcing)
