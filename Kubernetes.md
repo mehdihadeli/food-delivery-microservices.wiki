@@ -1,3 +1,5 @@
+- [Tools for working with Kubernetes](https://chris-ayers.com/2022/11/17/tools-for-working-with-kubernetes/)
+- [](https://www.okteto.com/blog/modern-development-environments-for-cloud-native-applications-using-gitpod-and-okteto/)
 - [https://github.com/baotoq/micro-commerce](https://github.com/baotoq/micro-commerce/tree/master/deploy/k8s)
 - [https://github.com/thangchung/shopping-cart-k8s](https://github.com/thangchung/shopping-cart-k8s)
 - [https://github.com/twzhangyang/RestAirline](https://github.com/twzhangyang/RestAirline/tree/master/k8s)
