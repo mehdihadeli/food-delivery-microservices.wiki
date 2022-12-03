@@ -8,6 +8,7 @@
 - [the ULTIMATE kubernetes management tools comparison!](https://www.youtube.com/watch?v=R0HlJsugOAE)
 - [Build a Lightweight Private Cloud with Harvester, K3s, and Traefik // Traefik Labs](https://www.youtube.com/watch?v=Lu60U2X7SYI)
 - [A Better Developer Experience With Gitpod & Okteto](https://www.youtube.com/watch?v=dgtuEgmsLoQ)
+- [Writing .NET Application Services for Kubernetes](https://mikehadlow.com/posts/2022-06-24-writing-dotnet-services-for-kubernetes/)
 - [https://github.com/baotoq/micro-commerce](https://github.com/baotoq/micro-commerce/tree/master/deploy/k8s)
 - [https://github.com/thangchung/shopping-cart-k8s](https://github.com/thangchung/shopping-cart-k8s)
 - [https://github.com/twzhangyang/RestAirline](https://github.com/twzhangyang/RestAirline/tree/master/k8s)
