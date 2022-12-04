@@ -3,3 +3,4 @@
 - [A Better Developer Experience With Gitpod & Okteto](https://www.youtube.com/watch?v=dgtuEgmsLoQ)
 - [Modern Development Environments for Cloud Native Applications Using Gitpod and Okteto](https://www.okteto.com/blog/modern-development-environments-for-cloud-native-applications-using-gitpod-and-okteto/)
 - [Developing and Running Cloud Applications with LocalStack and Gitpod](https://www.youtube.com/watch?v=CihxsFcHyEk)
+- [Personalize your Gitpod Workspace Environments](https://www.gitpod.io/blog/personalize-your-gitpod-workspace-environment)
