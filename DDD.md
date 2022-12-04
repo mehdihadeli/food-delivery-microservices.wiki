@@ -13,3 +13,4 @@
 - [Implementing Domain Driven Design](https://docs.abp.io/en/abp/4.0/Domain-Driven-Design-Implementation-Guide)
 - [https://github.com/CodelyTV/csharp-ddd-skeleton](https://github.com/CodelyTV/csharp-ddd-skeleton)
 - [vaadin - ddd-part-1-strategic-domain-driven-design](https://vaadin.com/blog/ddd-part-1-strategic-domain-driven-design)
+- [https://github.com/RailsEventStore/ecommerce](https://github.com/RailsEventStore/ecommerce)
