@@ -1,5 +1,7 @@
 - [Adding Serilog to the ASP.NET Core Generic Host](https://andrewlock.net/adding-serilog-to-the-asp-net-core-generic-host/)
+- [https://github.com/serilog/serilog-extensions-hosting](https://github.com/serilog/serilog-extensions-hosting)
 - [Logging the selected Endpoint Name with Serilog](https://andrewlock.net/using-serilog-aspnetcore-in-asp-net-core-3-logging-the-selected-endpoint-name-with-serilog/)
+- [Creating a rolling file logging provider for ASP.NET Core 2.0](https://andrewlock.net/creating-a-rolling-file-logging-provider-for-asp-net-core-2-0/)
 - [Series: Using Serilog.AspNetCore in ASP.NET Core 3.0](https://andrewlock.net/series/using-serilog-aspnetcore-in-asp-net-core-3/)
 - [Request Logging Should Log More by Default](https://github.com/serilog/serilog-aspnetcore/issues/163)
 - [Serilog Best Practices](https://benfoster.io/blog/serilog-best-practices/)
@@ -13,4 +15,4 @@
 - [ELK Resources](https://awesome-architecture.com/microservices/observability/tools/elk)
 - [Send C# app logs to Elasticsearch via logstash and filebeat](https://www.youtube.com/watch?v=4ilUmga1A9w)
 - [Net Core + Serilog + ElasticSearch + Kibana](https://medium.com/@matias.paulo84/net-core-serilog-elasticsearch-kibana-3bd080ff4c1e)
-- [https://github.com/serilog/serilog-extensions-hosting](https://github.com/serilog/serilog-extensions-hosting)
+
