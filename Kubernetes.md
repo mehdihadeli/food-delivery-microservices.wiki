@@ -18,5 +18,8 @@
 - [https://github.com/arashkaffamanesh/practical-kubernetes-problems](https://github.com/arashkaffamanesh/practical-kubernetes-problems)
 - [https://github.com/vietnam-devs/coolstore-microservices/deploys](https://github.com/vietnam-devs/coolstore-microservices/tree/main/deploys)
 
+# K3s
+- [https://github.com/alexellis/k3sup](https://github.com/alexellis/k3sup)
+
 # Helm
 - [https://github.com/okteto/movies-with-helm](https://github.com/okteto/movies-with-helm)
