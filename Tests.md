@@ -1,3 +1,4 @@
+- [https://github.com/jbogard/ContosoUniversityDotNetCore-Page/ContosoUniversity.IntegrationTests](https://github.com/jbogard/ContosoUniversityDotNetCore-Pages/blob/master/ContosoUniversity.IntegrationTests/SliceFixture.cs)
 - [https://github.com/oskardudycz/EventSourcing.NetCore/tree/main/Sample](https://github.com/oskardudycz/EventSourcing.NetCore/tree/main/Sample)
 - [https://github.com/pdevito3/MessageBusTestingInMemHarness](https://github.com/pdevito3/MessageBusTestingInMemHarness)
 - [https://github.com/pdevito3/domain-events-example](https://github.com/pdevito3/domain-events-example)
