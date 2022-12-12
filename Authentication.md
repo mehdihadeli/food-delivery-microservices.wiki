@@ -1,6 +1,7 @@
 - [Using a middleware to build a permission-based identity in ASP.NET Core](https://blog.joaograssi.com/posts/2021/asp-net-core-permission-based-authorization-middleware/)
 - [Deep dive into policy-based authorization in ASP.NET Core](https://blog.joaograssi.com/posts/2021/asp-net-core-deep-dive-policy-based-authorization/)
 - [Protecting your API endpoints with dynamic policies in ASP.NET Core](https://blog.joaograssi.com/posts/2021/asp-net-core-protecting-api-endpoints-with-dynamic-policies/)
+- [Test Authorization in ASP.NET Core Web APIs With the user-jwts Tool](https://auth0.com/blog/test-authorization-in-aspnet-core-webapi-with-user-jwts-tool/)
 - [BFF Security Framework](https://docs.duendesoftware.com/identityserver/v5/bff/)
 - [ASP.NET Identity Integration](https://docs.duendesoftware.com/identityserver/v5/aspnet_identity/)
 - [Securing SPAs using the BFF Pattern (once and for all)](https://blog.duendesoftware.com/posts/20210326_bff/)
