@@ -19,13 +19,13 @@
 - [https://github.com/vietnam-devs/coolstore-microservices/deploys](https://github.com/vietnam-devs/coolstore-microservices/tree/main/deploys)
 - [https://github.com/mikehadlow/NetOnKubernetes](https://github.com/mikehadlow/NetOnKubernetes)
 - [https://github.com/stefanprodan/podinfo](https://github.com/stefanprodan/podinfo)
+- [https://github.com/fluxcd/flux2-kustomize-helm-example](https://github.com/fluxcd/flux2-kustomize-helm-example)
 
 # K3s
 - [https://github.com/alexellis/k3sup](https://github.com/alexellis/k3sup)
 
 # Kustomize
 - [Getting started with Kustomize tool for Kubernetes](https://www.youtube.com/watch?v=ASK6p2r-Yrk)
-
 - [https://github.com/fluxcd/flux2-kustomize-helm-example](https://github.com/fluxcd/flux2-kustomize-helm-example)
 
 # Helm
