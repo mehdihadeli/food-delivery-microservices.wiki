@@ -17,13 +17,17 @@
 - [https://github.com/ContainerSolutions/k8s-deployment-strategies](https://github.com/ContainerSolutions/k8s-deployment-strategies)
 - [https://github.com/arashkaffamanesh/practical-kubernetes-problems](https://github.com/arashkaffamanesh/practical-kubernetes-problems)
 - [https://github.com/vietnam-devs/coolstore-microservices/deploys](https://github.com/vietnam-devs/coolstore-microservices/tree/main/deploys)
+- [https://github.com/mikehadlow/NetOnKubernetes](https://github.com/mikehadlow/NetOnKubernetes)
 
 # K3s
 - [https://github.com/alexellis/k3sup](https://github.com/alexellis/k3sup)
 
 # Kustomize
+- [Getting started with Kustomize tool for Kubernetes](https://www.youtube.com/watch?v=ASK6p2r-Yrk)
+
 - [https://github.com/fluxcd/flux2-kustomize-helm-example](https://github.com/fluxcd/flux2-kustomize-helm-example)
 
 # Helm
 - [https://github.com/okteto/movies-with-helm](https://github.com/okteto/movies-with-helm)
 - [https://github.com/fluxcd/flux2-kustomize-helm-example](https://github.com/fluxcd/flux2-kustomize-helm-example)
+- [https://github.com/dotnet-architecture/eShopOnContainers/tree/dev/deploy/k8s/helm](https://github.com/dotnet-architecture/eShopOnContainers/tree/dev/deploy/k8s/helm)
