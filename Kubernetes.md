@@ -21,5 +21,9 @@
 # K3s
 - [https://github.com/alexellis/k3sup](https://github.com/alexellis/k3sup)
 
+# Kustomize
+- [https://github.com/fluxcd/flux2-kustomize-helm-example](https://github.com/fluxcd/flux2-kustomize-helm-example)
+
 # Helm
 - [https://github.com/okteto/movies-with-helm](https://github.com/okteto/movies-with-helm)
+- [https://github.com/fluxcd/flux2-kustomize-helm-example](https://github.com/fluxcd/flux2-kustomize-helm-example)
