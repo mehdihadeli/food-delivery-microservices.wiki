@@ -18,6 +18,7 @@
 - [https://github.com/arashkaffamanesh/practical-kubernetes-problems](https://github.com/arashkaffamanesh/practical-kubernetes-problems)
 - [https://github.com/vietnam-devs/coolstore-microservices/deploys](https://github.com/vietnam-devs/coolstore-microservices/tree/main/deploys)
 - [https://github.com/mikehadlow/NetOnKubernetes](https://github.com/mikehadlow/NetOnKubernetes)
+- [https://github.com/stefanprodan/podinfo](https://github.com/stefanprodan/podinfo)
 
 # K3s
 - [https://github.com/alexellis/k3sup](https://github.com/alexellis/k3sup)
