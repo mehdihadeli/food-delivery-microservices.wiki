@@ -1,4 +1,5 @@
 - [What is Event Sourcing?](https://www.eventstore.com/blog/what-is-event-sourcing)
+- [Overselling Event Sourcing](https://zimarev.com/blog/event-sourcing/myth-busting/2020-07-09-overselling-event-sourcing/)
 - [Event Sourcing explained](https://itnext.io/event-sourcing-explained-b19ccaa93ae4)
 - [Live projections for read models with Event Sourcing and CQRS](https://www.eventstore.com/blog/live-projections-for-read-models-with-event-sourcing-and-cqrs)
 - [https://github.com/AntonioFalcaoJr/EDA.CleanArch.DDD.CQRS.EventSourcing](https://github.com/AntonioFalcaoJr/EDA.CleanArch.DDD.CQRS.EventSourcing)
