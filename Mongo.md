@@ -3,3 +3,4 @@
 - [https://github.com/dj-nitehawk/MongoWebApiStarter](https://github.com/dj-nitehawk/MongoWebApiStarter)
 - [https://github.com/dj-nitehawk/MongoDB-Entities-Repository-Pattern](https://github.com/dj-nitehawk/MongoDB-Entities-Repository-Pattern)
 - [Storing GUIDs as strings in MongoDB with C#](https://kevsoft.net/2020/06/25/storing-guids-as-strings-in-mongodb-with-csharp.html)
+- [DDD Values Types in C# with MongoDB](https://kevsoft.net/2022/01/03/ddd-values-types-in-csharp-with-mongodb.html)
