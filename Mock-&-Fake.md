@@ -3,3 +3,4 @@
 - Autobogus doesn't generate values for readonly properties
   - https://github.com/nickdodd79/AutoBogus/blob/8c182f937b65719e7b59bc479546caf3a97fc135/src/AutoBogus/AutoMember.cs#L19
   - https://github.com/nickdodd79/AutoBogus/blob/8c182f937b65719e7b59bc479546caf3a97fc135/src/AutoBogus/AutoBinder.cs#L92
+- `AggregateId` can't be `negative` in our `value object` and because autofaker will generate some random values maybe it gets a negative value and throws an exception, so we should define a rule here
