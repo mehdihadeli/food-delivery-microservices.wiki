@@ -1,3 +1,4 @@
+- [Setting up MongoDB to Use Standard GUIDs in C#](https://kevsoft.net/2022/02/18/setting-up-mongodb-to-use-standard-guids-in-csharp.html)
 - [https://github.com/dj-nitehawk/MongoDB.Entities](https://github.com/dj-nitehawk/MongoDB.Entities)
 - [https://github.com/dj-nitehawk/MongoWebApiStarter](https://github.com/dj-nitehawk/MongoWebApiStarter)
 - [https://github.com/dj-nitehawk/MongoDB-Entities-Repository-Pattern](https://github.com/dj-nitehawk/MongoDB-Entities-Repository-Pattern)
