@@ -1,5 +1,5 @@
 - https://stackoverflow.com/questions/40820881/how-generate-list-of-string-with-bogus-library-in-c
 - https://github.com/nickdodd79/AutoBogus#skipping
 - Autobogus doesn't generate values for readonly properties
- - https://github.com/nickdodd79/AutoBogus/blob/8c182f937b65719e7b59bc479546caf3a97fc135/src/AutoBogus/AutoMember.cs#L19
- - https://github.com/nickdodd79/AutoBogus/blob/8c182f937b65719e7b59bc479546caf3a97fc135/src/AutoBogus/AutoBinder.cs#L92
+  - https://github.com/nickdodd79/AutoBogus/blob/8c182f937b65719e7b59bc479546caf3a97fc135/src/AutoBogus/AutoMember.cs#L19
+  - https://github.com/nickdodd79/AutoBogus/blob/8c182f937b65719e7b59bc479546caf3a97fc135/src/AutoBogus/AutoBinder.cs#L92
