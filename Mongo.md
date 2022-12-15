@@ -6,6 +6,7 @@
 - [DDD Values Types in C# with MongoDB](https://kevsoft.net/2022/01/03/ddd-values-types-in-csharp-with-mongodb.html)
 - [How do I detect whether a mongodb serializer is already registered?](https://stackoverflow.com/questions/21386347/how-do-i-detect-whether-a-mongodb-serializer-is-already-registered)
 - [What is new way of setting DateTimeSerializationOptions.Defaults in mongodb c# driver?](https://stackoverflow.com/questions/16185262/what-is-new-way-of-setting-datetimeserializationoptions-defaults-in-mongodb-c-sh)
+- Note: we might get this error "there is already a serializer registered for type". Because we cannot register the same type of serializer 2 times. But we can write our own serializer and this serializer will work before default serializers.
 - Note: the serializers registrations and conventions should call just once whole of the application otherwise we get error
 - [Serialization](http://mongodb.github.io/mongo-csharp-driver/2.18/reference/bson/serialization/)
 - [GuidSerializer changes](http://mongodb.github.io/mongo-csharp-driver/2.18/reference/bson/guidserialization/serializerchanges/guidserializerchanges/)
