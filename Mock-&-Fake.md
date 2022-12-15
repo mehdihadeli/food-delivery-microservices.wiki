@@ -1,7 +1,7 @@
 - https://stackoverflow.com/questions/40820881/how-generate-list-of-string-with-bogus-library-in-c
 - https://github.com/nickdodd79/AutoBogus#skipping
 - Note: Autobogus doesn't generate values for `readonly` properties
-  - https://github.com/nickdodd79/AutoBogus/blob/8c182f937b65719e7b59bc479546caf3a97fc135/src/AutoBogus/AutoMember.cs#L19
+  - https://github.com/nickdodd79/AutoBogus/blob/8c182f937b65719e7b59bc479546caf3a97fc135/src/AutoBogus/AutoMember.cs#L28
   - https://github.com/nickdodd79/AutoBogus/blob/8c182f937b65719e7b59bc479546caf3a97fc135/src/AutoBogus/AutoBinder.cs#L92
 - Note: `AggregateId` can't be `negative` in our `valueobject`, and because autofaker will generate some random values maybe it gets a negative value and throws an exception, so we should define a rule here
 - Note: should a rule set be used to generate a type, then only members not defined in the rule set are auto generated.
