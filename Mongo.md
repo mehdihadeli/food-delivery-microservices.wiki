@@ -5,3 +5,5 @@
 - [Storing GUIDs as strings in MongoDB with C#](https://kevsoft.net/2020/06/25/storing-guids-as-strings-in-mongodb-with-csharp.html)
 - [DDD Values Types in C# with MongoDB](https://kevsoft.net/2022/01/03/ddd-values-types-in-csharp-with-mongodb.html)
 - [How do I detect whether a mongodb serializer is already registered?](https://stackoverflow.com/questions/21386347/how-do-i-detect-whether-a-mongodb-serializer-is-already-registered)
+- [Serialization](http://mongodb.github.io/mongo-csharp-driver/2.18/reference/bson/serialization/)
+- [GuidSerializer changes](http://mongodb.github.io/mongo-csharp-driver/2.18/reference/bson/guidserialization/serializerchanges/guidserializerchanges/)
