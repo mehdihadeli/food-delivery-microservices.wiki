@@ -1,3 +1,4 @@
+- [Development environment based on Windows Terminal + WSL + ZSH + dotfiles](https://nikiforovall.github.io/productivity/2019/11/30/nikiforovall-setup.html)
 - [Dev Environment as a Code (DEaaC) with DevContainers, Dotfiles, and GitHub Codespaces](https://nikiforovall.github.io/productivity/devcontainers/2022/08/13/deaac.html)
 - [https://github.com/whummer/localstack-gitpod-demo](https://github.com/whummer/localstack-gitpod-demo)
 - [https://github.com/okteto/movies-with-helm](https://github.com/okteto/movies-with-helm)
