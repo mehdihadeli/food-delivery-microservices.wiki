@@ -6,3 +6,5 @@
 - Note: `AggregateId` can't be `negative` in our `valueobject`, and because autofaker will generate some random values maybe it gets a negative value and throws an exception, so we should define a rule here
 - Note: should a rule set be used to generate a type, then only members not defined in the rule set are auto generated.
   - [https://github.com/nickdodd79/AutoBogus#autofakert](https://github.com/nickdodd79/AutoBogus#autofakert)
+- [API mocking in C# with WireMock.Net](https://www.ontestautomation.com/api-mocking-in-csharp-with-wiremock-net/)
+- [Using WireMock for dotnet core Integration tests](https://pcholko.com/posts/2021-04-05/wiremock-integration-test/)
