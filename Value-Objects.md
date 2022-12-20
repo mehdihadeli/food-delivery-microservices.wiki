@@ -1,1 +1,2 @@
-- [https://github.com/pdevito3/PeakLimsApi](https://github.com/pdevito3/PeakLimsApi/blob/main/PeakLims/src/PeakLims/Domain/Ethnicities/Ethnicity.cs)
+- [https://github.com/pdevito3/PeakLimsApi/blob/main/PeakLims/src/PeakLims/Domain/Ethnicities/Ethnicity.cs](https://github.com/pdevito3/PeakLimsApi/blob/main/PeakLims/src/PeakLims/Domain/Ethnicities/Ethnicity.cs)
+- [https://github.com/pdevito3/PeakLimsApi/blob/main/PeakLims/src/PeakLims/Databases/EntityConfigurations/PatientConfiguration.cs#L37](https://github.com/pdevito3/PeakLimsApi/blob/main/PeakLims/src/PeakLims/Databases/EntityConfigurations/PatientConfiguration.cs#L37)
