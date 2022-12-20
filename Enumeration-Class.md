@@ -1,1 +1,3 @@
 - [Enumeration class in C# using records - Josef Ottosson](https://josef.codes/enumeration-class-in-c-sharp-using-records/)
+- [https://github.com/pdevito3/PeakLimsApi](https://github.com/pdevito3/PeakLimsApi/blob/main/PeakLims/src/PeakLims/Domain/Ethnicities/Ethnicity.cs)
+- [https://github.com/ardalis/SmartEnum](https://github.com/ardalis/SmartEnum)
