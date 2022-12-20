@@ -1,0 +1,1 @@
+- [Enumeration class in C# using records - Josef Ottosson](https://josef.codes/enumeration-class-in-c-sharp-using-records/)
