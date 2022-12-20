@@ -1,2 +1,4 @@
 - [https://github.com/pdevito3/PeakLimsApi/blob/main/PeakLims/src/PeakLims/Domain/Ethnicities/Ethnicity.cs](https://github.com/pdevito3/PeakLimsApi/blob/main/PeakLims/src/PeakLims/Domain/Ethnicities/Ethnicity.cs)
 - [https://github.com/pdevito3/PeakLimsApi/blob/main/PeakLims/src/PeakLims/Databases/EntityConfigurations/PatientConfiguration.cs#L37](https://github.com/pdevito3/PeakLimsApi/blob/main/PeakLims/src/PeakLims/Databases/EntityConfigurations/PatientConfiguration.cs#L37)
+- [C# 9 Records as DDD Value Objects with EF Core 6](https://dev.to/antoniofalcao/best-practice-c-9-records-as-ddd-value-objects-with-ef-core-6-502p)
+- [https://github.com/AntonioFalcaoJr/Dotnet6.EFCore6.Record.ValueObjects](https://github.com/AntonioFalcaoJr/Dotnet6.EFCore6.Record.ValueObjects)
