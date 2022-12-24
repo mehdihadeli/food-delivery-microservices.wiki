@@ -1,5 +1,5 @@
 - [https://github.com/mariuszgil/awesome-eventstorming](https://github.com/mariuszgil/awesome-eventstorming)
-- [https://www.youtube.com/watch?v=CbPEibNUe0s](Trying out online EventStorming)
+- [Trying out online EventStorming](https://www.youtube.com/watch?v=CbPEibNUe0s)
 - [https://miro.com/miroverse/event-storming/](https://miro.com/miroverse/event-storming/)
 - [https://github.com/kamilbaczek/Estimation-Tool](https://github.com/kamilbaczek/Estimation-Tool)
 - [Ecommerece Miro](https://miro.com/app/board/uXjVOqNZGYg=/)
