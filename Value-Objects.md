@@ -6,3 +6,4 @@
 - [Notes about C# records and Nullable Reference Types](https://event-driven.io/en/notes_about_csharp_records_and_nullable_reference_types/)
 - [https://github.com/kgrzybek/modular-monolith-with-ddd/blob/90ab9b20a1c6e11700e8b357929c5f792b2b32bf/src/Modules/Payments/Domain/Subscriptions/SubscriptionStatus.cs](https://github.com/kgrzybek/modular-monolith-with-ddd/blob/90ab9b20a1c6e11700e8b357929c5f792b2b32bf/src/Modules/Payments/Domain/Subscriptions/SubscriptionStatus.cs)
 - [https://github.com/kgrzybek/modular-monolith-with-ddd/blob/90ab9b20a1c6e11700e8b357929c5f792b2b32bf/src/Modules/Meetings/Domain/MeetingGroups/MeetingGroupLocation.cs](https://github.com/kgrzybek/modular-monolith-with-ddd/blob/90ab9b20a1c6e11700e8b357929c5f792b2b32bf/src/Modules/Meetings/Domain/MeetingGroups/MeetingGroupLocation.cs)
+- [Using Factory method instead of Constuctor](https://github.com/kgrzybek/modular-monolith-with-ddd/discussions/214)
