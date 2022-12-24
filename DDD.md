@@ -16,3 +16,4 @@
 - [https://github.com/RailsEventStore/ecommerce](https://github.com/RailsEventStore/ecommerce)
 - [https://github.com/pdevito3/PeakLimsApi](https://github.com/pdevito3/PeakLimsApi)
 - [Entity types with constructors](https://learn.microsoft.com/en-us/ef/core/modeling/constructors)
+- [Using Factory method instead of Constuctor](https://github.com/kgrzybek/modular-monolith-with-ddd/discussions/214)
