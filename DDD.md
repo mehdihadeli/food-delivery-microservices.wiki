@@ -15,3 +15,4 @@
 - [vaadin - ddd-part-1-strategic-domain-driven-design](https://vaadin.com/blog/ddd-part-1-strategic-domain-driven-design)
 - [https://github.com/RailsEventStore/ecommerce](https://github.com/RailsEventStore/ecommerce)
 - [https://github.com/pdevito3/PeakLimsApi](https://github.com/pdevito3/PeakLimsApi)
+- [Entity types with constructors](https://learn.microsoft.com/en-us/ef/core/modeling/constructors)
