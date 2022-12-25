@@ -10,6 +10,7 @@
 - [Using Value Objects with Entity Framework Core](https://levelup.gitconnected.com/using-value-objects-with-entity-framework-core-5cead49dbf9c)
 - [Implement value objects](https://learn.microsoft.com/en-us/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/implement-value-objects#additional-details-on-owned-entity-types)
 - [Simple value objects](https://learn.microsoft.com/en-us/ef/core/modeling/value-conversions?tabs=data-annotations#examples)
+- [Owned Entity Types](https://learn.microsoft.com/en-us/ef/core/modeling/owned-entities)
 - We could use `ValueConvertion` for simple value objects and `OwnOne` for complex value objects, but I used `OwnOne` because with using that we don't need to write conversions, but it has some limitations like [index on owned types](https://github.com/dotnet/efcore/issues/11336)
 ``` csharp
         builder.HasIndex(x => x.PhoneNumber).IsUnique();
