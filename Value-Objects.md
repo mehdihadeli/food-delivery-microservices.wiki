@@ -11,7 +11,7 @@
 - [Implement value objects](https://learn.microsoft.com/en-us/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/implement-value-objects#additional-details-on-owned-entity-types)
 - [Simple value objects](https://learn.microsoft.com/en-us/ef/core/modeling/value-conversions?tabs=data-annotations#examples)
 - [Owned Entity Types](https://learn.microsoft.com/en-us/ef/core/modeling/owned-entities)
-- We could use `ValueConvertion` for simple value objects and `OwnOne` for complex value objects, but I used `OwnOne` because with using that we don't need to write conversions, but it has some limitations like [index on owned types](https://github.com/dotnet/efcore/issues/11336)
+- We could use `ValueConvertion` for simple value objects and `OwnOne` for complex value objects, but I used `OwnOne` because with using that we don't need to write conversions
 ``` csharp
         builder.HasIndex(x => x.PhoneNumber).IsUnique();
         builder.Property(x => x.PhoneNumber)
@@ -19,10 +19,20 @@
             .HasMaxLength(EfConstants.Lenght.Tiny);
             .HasConversion(x => (string?)x, x => (PhoneNumber?)x);
 
-        // supporting index on owned types: https://github.com/dotnet/efcore/issues/11336
         builder.OwnsOne(
             x => x.PhoneNumber,
-            a => a.Property(p => p.Value)
-                .IsRequired(false)
-                .HasMaxLength(EfConstants.Lenght.Tiny));
+            a =>
+            {
+                a.Property(p => p.Value)
+                    .HasColumnName(nameof(Customer.PhoneNumber).Underscore())
+                    .IsRequired(false)
+                    .HasMaxLength(EfConstants.Lenght.Tiny);
+
+                // supporting index on owned types:
+                // https://github.com/dotnet/efcore/issues/11336
+                // https://github.com/dotnet/efcore/issues/12637
+                a.HasIndex(p => p.Value).IsUnique();
+            });
 ```
+- [Support of unique Index with Owned types properties](https://github.com/dotnet/efcore/issues/12637)
+- [Fluent Api - Mapping an index over more than one column across entity types.](https://github.com/dotnet/efcore/issues/11336)
