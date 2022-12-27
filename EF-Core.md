@@ -1,3 +1,4 @@
 - [Entity types with constructors](https://learn.microsoft.com/en-us/ef/core/modeling/constructors)
 - [Simple value objects](https://learn.microsoft.com/en-us/ef/core/modeling/value-conversions?tabs=data-annotations#examples)
 - [Owned Entity Types](https://learn.microsoft.com/en-us/ef/core/modeling/owned-entities)
+- [Using strongly-typed entity IDs to avoid primitive obsession](https://andrewlock.net/series/using-strongly-typed-entity-ids-to-avoid-primitive-obsession/)
