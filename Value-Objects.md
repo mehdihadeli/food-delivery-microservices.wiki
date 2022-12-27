@@ -11,7 +11,7 @@
 - [Implement value objects](https://learn.microsoft.com/en-us/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/implement-value-objects#additional-details-on-owned-entity-types)
 - [Simple value objects](https://learn.microsoft.com/en-us/ef/core/modeling/value-conversions?tabs=data-annotations#examples)
 - [Owned Entity Types](https://learn.microsoft.com/en-us/ef/core/modeling/owned-entities)
-- We could use `ValueConvertion` for simple value objects and `OwnOne` for complex value objects, but I used `OwnOne` because with using that we don't need to write conversions
+- We could use `ValueConvertion` for simple value objects and `OwnOne` for complex value objects, but I used `OwnOne` because with using that we don't need to write conversions. also, with this approach we don't need to call a public constructor explicitly and `EF` construct private a constructor for us.  
 ``` csharp
         builder.HasIndex(x => x.PhoneNumber).IsUnique();
         builder.Property(x => x.PhoneNumber)
