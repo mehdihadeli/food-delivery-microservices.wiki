@@ -38,3 +38,4 @@
 - [Fluent Api - Mapping an index over more than one column across entity types.](https://github.com/dotnet/efcore/issues/11336)
 - Note: in entities with none default constructor, for setting constructor parameter, we need a private set property when we didn't define this property in fluent configuration map, because for getting mapping list of properties to set in the constructor it should not be read only without set (for bypassing calculate fields), [see more here](https://learn.microsoft.com/en-us/ef/core/modeling/constructors#read-only-properties)
 - Note: with default constructor in entities, all properties will map from database automatically, [see more here](https://learn.microsoft.com/en-us/ef/core/modeling/constructors#read-only-properties)
+- [Ordering with Multiple constructors in the Entity type](https://github.com/dotnet/efcore/issues/29940)
