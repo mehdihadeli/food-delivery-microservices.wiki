@@ -6,6 +6,7 @@
 - [Notes about C# records and Nullable Reference Types](https://event-driven.io/en/notes_about_csharp_records_and_nullable_reference_types/)
 - [https://github.com/kgrzybek/modular-monolith-with-ddd/blob/90ab9b20a1c6e11700e8b357929c5f792b2b32bf/src/Modules/Payments/Domain/Subscriptions/SubscriptionStatus.cs](https://github.com/kgrzybek/modular-monolith-with-ddd/blob/90ab9b20a1c6e11700e8b357929c5f792b2b32bf/src/Modules/Payments/Domain/Subscriptions/SubscriptionStatus.cs)
 - [https://github.com/kgrzybek/modular-monolith-with-ddd/blob/90ab9b20a1c6e11700e8b357929c5f792b2b32bf/src/Modules/Meetings/Domain/MeetingGroups/MeetingGroupLocation.cs](https://github.com/kgrzybek/modular-monolith-with-ddd/blob/90ab9b20a1c6e11700e8b357929c5f792b2b32bf/src/Modules/Meetings/Domain/MeetingGroups/MeetingGroupLocation.cs)
+- [Kamil Twitter: ](https://twitter.com/kamgrzybek/status/1331580335939842048) If you put validation in ctor and this ctor is used by your infrastructure to instantiate your persisted object then when you change validation you could not be able to load this object. This is why FactoryMethod is better. The second reason is that method has a *name*, ctor not.
 - [Using Factory method instead of Constuctor](https://github.com/kgrzybek/modular-monolith-with-ddd/discussions/214)
 - Note: we should do validation inner factory method instead of constructor
 - [Using Value Objects with Entity Framework Core](https://levelup.gitconnected.com/using-value-objects-with-entity-framework-core-5cead49dbf9c)
