@@ -1,3 +1,6 @@
 - [Enumeration class in C# using records - Josef Ottosson](https://josef.codes/enumeration-class-in-c-sharp-using-records/)
+- [Use enumeration classes instead of enum types](https://learn.microsoft.com/en-us/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/enumeration-classes-over-enum-types)
+- [Enumeration classes - Jimmy Bogard](https://lostechies.com/jimmybogard/2008/08/12/enumeration-classes/)
+- [Create enhanced enum's by using enumeration classes instead of enum types](https://www.netizine.com/post/create-enhanced-enums-using-enumeration-classes)
 - [https://github.com/pdevito3/PeakLimsApi](https://github.com/pdevito3/PeakLimsApi/blob/main/PeakLims/src/PeakLims/Domain/Ethnicities/Ethnicity.cs)
 - [https://github.com/ardalis/SmartEnum](https://github.com/ardalis/SmartEnum)
