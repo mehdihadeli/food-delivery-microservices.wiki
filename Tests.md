@@ -46,3 +46,5 @@
 - [https://github.com/thinkco/rabbitmq-httpclient-dotnet](https://github.com/thinkco/rabbitmq-httpclient-dotnet) 
 - [https://github.com/benjaminsampica/DynamoLeagueBlazor](https://github.com/benjaminsampica/DynamoLeagueBlazor)
 - [https://github.com/pdevito3/TestingServiceRegistration](https://github.com/pdevito3/TestingServiceRegistration)
+- [XUnit – Part 7: Categorizing Tests with xUnit Trait](https://hamidmosalla.com/2020/03/01/xunit-part-7-categorizing-tests-with-xunit-trait/)
+- [Organizing Tests With xUnit Traits](https://www.brendanconnolly.net/organizing-tests-with-xunit-traits/)
