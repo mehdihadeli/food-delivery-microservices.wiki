@@ -17,7 +17,7 @@
 - [https://github.com/pdevito3/PeakLimsApi](https://github.com/pdevito3/PeakLimsApi)
 - [Entity types with constructors](https://learn.microsoft.com/en-us/ef/core/modeling/constructors)
 - Note: we should do validation inner factory method instead of constructor
-- [If you put validation in ctor and this ctor is used by your infrastructure to instantiate your persisted object then when you change validation you could not be able to load this object. This is why FactoryMethod is better. The second reason is that method has a *name*, ctor not.](https://twitter.com/kamgrzybek/status/1331580335939842048)
+- [Twitter: ](https://twitter.com/kamgrzybek/status/1331580335939842048) If you put validation in ctor and this ctor is used by your infrastructure to instantiate your persisted object then when you change validation you could not be able to load this object. This is why FactoryMethod is better. The second reason is that method has a *name*, ctor not.
 - [Using Factory method instead of Constuctor](https://github.com/kgrzybek/modular-monolith-with-ddd/discussions/214)
 - [Notes about C# records and Nullable Reference Types](https://event-driven.io/en/notes_about_csharp_records_and_nullable_reference_types/)
 - [Using strongly-typed entity IDs to avoid primitive obsession](https://andrewlock.net/series/using-strongly-typed-entity-ids-to-avoid-primitive-obsession/)
