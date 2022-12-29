@@ -1,3 +1,5 @@
 - [Publishing Images With GitHub Actions](https://www.kenmuse.com/blog/publishing-images-with-github-actions/)
 - [https://github.com/docker/setup-qemu-action](https://github.com/docker/setup-qemu-action)
 - [https://github.com/docker/build-push-action](https://github.com/docker/build-push-action)
+- [E2E-Testing in CI Environment With Testcontainers](https://dev.to/kirekov/e2e-testing-in-ci-environment-with-testcontainers-1403)
+- [https://github.com/SimonHarmonicMinor/e2e-tests-example/blob/master/.github/workflows/build.yml](https://github.com/SimonHarmonicMinor/e2e-tests-example/blob/master/.github/workflows/build.yml)
