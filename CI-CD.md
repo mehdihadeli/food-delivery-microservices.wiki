@@ -4,3 +4,5 @@
 - [E2E-Testing in CI Environment With Testcontainers](https://dev.to/kirekov/e2e-testing-in-ci-environment-with-testcontainers-1403)
 - [https://github.com/SimonHarmonicMinor/e2e-tests-example/blob/master/.github/workflows/build.yml](https://github.com/SimonHarmonicMinor/e2e-tests-example/blob/master/.github/workflows/build.yml)
 - [Ubuntu 22.04.1 LTS GitHub action Installed Software](https://github.com/actions/runner-images/blob/main/images/linux/Ubuntu2204-Readme.md)
+- [https://github.com/actions/runner-images](https://github.com/actions/runner-images)
+- [ASP.NET Core integration tests with docker-compose on GitHub Actions](https://blog.joaograssi.com/posts/2020/asp-net-core-integration-tests-with-docker-compose-github-actions/)
