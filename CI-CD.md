@@ -15,3 +15,4 @@
 - [https://github.com/coverlet-coverage/coverlet](https://github.com/coverlet-coverage/coverlet)
 - [https://github.com/danielpalme/ReportGenerator](https://github.com/danielpalme/ReportGenerator)
 - [Combining Multiple Code Coverage Results In Azure DevOps](https://www.jamescroft.co.uk/combining-multiple-code-coverage-results-in-azure-devops/)
+- [https://gist.github.com/jamesmcroft/cc2411a08fb041c942dccde6ca3e4656](https://gist.github.com/jamesmcroft/cc2411a08fb041c942dccde6ca3e4656)
