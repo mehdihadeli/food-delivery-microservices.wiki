@@ -12,3 +12,4 @@
 - [https://github.com/irongut/CodeCoverageSummary](https://github.com/irongut/CodeCoverageSummary)
 - [https://github.com/zyborg/dotnet-tests-report](https://github.com/zyborg/dotnet-tests-report)
 - [https://github.com/coverallsapp/github-action](https://github.com/coverallsapp/github-action)
+- [https://github.com/danielpalme/ReportGenerator](https://github.com/danielpalme/ReportGenerator)
