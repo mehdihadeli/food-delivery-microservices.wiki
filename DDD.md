@@ -7,6 +7,7 @@
 - [Specification Pattern vs Always-Valid Domain Model](https://enterprisecraftsmanship.com/posts/specification-pattern-always-valid-domain-model/)
 - [https://github.com/kgrzybek/modular-monolith-with-ddd](https://github.com/kgrzybek/modular-monolith-with-ddd/blob/master/src/Modules/Administration/Domain/MeetingGroupProposals/MeetingGroupProposal.cs#L55)
 - [https://github.com/ardalis/DDD-NoDuplicates](https://github.com/ardalis/DDD-NoDuplicates)
+- [https://github.com/vkhorikov/DddAndEFCore](https://github.com/vkhorikov/DddAndEFCore)
 - [https://twitter.com/kamgrzybek/status/1280868055627763713](https://twitter.com/kamgrzybek/status/1280868055627763713)
 - [Domain Driven Design - ABP](https://docs.abp.io/en/abp/latest/Domain-Driven-Design)
 - [Entity Best Practices & Conventions](https://docs.abp.io/en/abp/latest/Best-Practices/Entities)
