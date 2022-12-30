@@ -12,5 +12,6 @@
 - [https://github.com/irongut/CodeCoverageSummary](https://github.com/irongut/CodeCoverageSummary)
 - [https://github.com/zyborg/dotnet-tests-report](https://github.com/zyborg/dotnet-tests-report)
 - [https://github.com/coverallsapp/github-action](https://github.com/coverallsapp/github-action)
+- [https://github.com/coverlet-coverage/coverlet](https://github.com/coverlet-coverage/coverlet)
 - [https://github.com/danielpalme/ReportGenerator](https://github.com/danielpalme/ReportGenerator)
 - [Combining Multiple Code Coverage Results In Azure DevOps](https://www.jamescroft.co.uk/combining-multiple-code-coverage-results-in-azure-devops/)
