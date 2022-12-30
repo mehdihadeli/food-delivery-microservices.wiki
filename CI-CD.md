@@ -11,3 +11,4 @@
 - [GitHub Actions: Publish Code Coverage Summary to Pull Requests](https://josh-ops.com/posts/github-code-coverage/)
 - [https://github.com/irongut/CodeCoverageSummary](https://github.com/irongut/CodeCoverageSummary)
 - [https://github.com/zyborg/dotnet-tests-report](https://github.com/zyborg/dotnet-tests-report)
+- [https://github.com/coverallsapp/github-action](https://github.com/coverallsapp/github-action)
