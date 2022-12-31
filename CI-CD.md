@@ -20,3 +20,6 @@
 - [How To Build & Publish NuGet Packages With GitHub Actions](https://www.jamescroft.co.uk/how-to-build-publish-nuget-packages-with-github-actions/)
 - [Setting GitHub Actions Environment Variables In PowerShell](https://www.jamescroft.co.uk/how-to-build-publish-nuget-packages-with-github-actions/)
 - [dotnet test](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-test?tabs=netcore21#filter-option-details)
+- [Organizing Tests With xUnit Traits](https://www.brendanconnolly.net/organizing-tests-with-xunit-traits/)- [Organizing Tests With xUnit Traits](https://www.brendanconnolly.net/organizing-tests-with-xunit-traits/)
+- [Improve your pipeline maintainability with test categories in xUnit](https://dateo-software.de/blog/test-categories-in-xunit)
+- [Improve your pipeline maintainability with test categories in xUnit](https://dateo-software.de/blog/test-categories-in-xunit)
