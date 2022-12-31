@@ -6,15 +6,15 @@
 - [About GitHub-hosted runners](https://docs.github.com/en/actions/using-github-hosted-runners/about-github-hosted-runners)
 - [Ubuntu 22.04.1 LTS GitHub action Installed Software](https://github.com/actions/runner-images/blob/main/images/linux/Ubuntu2204-Readme.md)
 - [https://github.com/actions/runner-images](https://github.com/actions/runner-images)
-- [ASP.NET Core integration tests with docker-compose on GitHub Actions](https://blog.joaograssi.com/posts/2020/asp-net-core-integration-tests-with-docker-compose-github-actions/)
-- [Code Coverage in GitHub with .NET Core](https://samlearnsazure.blog/2021/01/05/code-coverage-in-github-with-net-core/)
+- [ASP.NET Core integration tests with docker-compose on GitHub Actions](https://blog.joaograssi.com/posts/2020/asp-net-core-integration-tests-with-docker-compose-github-actions/) 
+- [Code Coverage in GitHub with .NET Core](https://samlearnsazure.blog/2021/01/05/code-coverage-in-github-with-net-core/) ⭐
 - [GitHub Actions: Publish Code Coverage Summary to Pull Requests](https://josh-ops.com/posts/github-code-coverage/)
 - [https://github.com/irongut/CodeCoverageSummary](https://github.com/irongut/CodeCoverageSummary)
 - [https://github.com/zyborg/dotnet-tests-report](https://github.com/zyborg/dotnet-tests-report)
 - [https://github.com/coverallsapp/github-action](https://github.com/coverallsapp/github-action)
 - [https://github.com/coverlet-coverage/coverlet](https://github.com/coverlet-coverage/coverlet)
 - [https://github.com/danielpalme/ReportGenerator](https://github.com/danielpalme/ReportGenerator)
-- [Combining Multiple Code Coverage Results In Azure DevOps](https://www.jamescroft.co.uk/combining-multiple-code-coverage-results-in-azure-devops/)
+- [Combining Multiple Code Coverage Results In Azure DevOps](https://www.jamescroft.co.uk/combining-multiple-code-coverage-results-in-azure-devops/) ⭐
 - [https://gist.github.com/jamesmcroft/cc2411a08fb041c942dccde6ca3e4656](https://gist.github.com/jamesmcroft/cc2411a08fb041c942dccde6ca3e4656)
 - [Dotnet Unit test with Coverlet- How to get coverage for entire solution and not just a project](https://stackoverflow.com/questions/53255065/dotnet-unit-test-with-coverlet-how-to-get-coverage-for-entire-solution-and-not)
 - [How To Build & Publish NuGet Packages With GitHub Actions](https://www.jamescroft.co.uk/how-to-build-publish-nuget-packages-with-github-actions/)
