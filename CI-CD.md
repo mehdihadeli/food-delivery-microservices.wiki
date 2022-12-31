@@ -19,4 +19,4 @@
 - [Dotnet Unit test with Coverlet- How to get coverage for entire solution and not just a project](https://stackoverflow.com/questions/53255065/dotnet-unit-test-with-coverlet-how-to-get-coverage-for-entire-solution-and-not)
 - [How To Build & Publish NuGet Packages With GitHub Actions](https://www.jamescroft.co.uk/how-to-build-publish-nuget-packages-with-github-actions/)
 - [Setting GitHub Actions Environment Variables In PowerShell](https://www.jamescroft.co.uk/how-to-build-publish-nuget-packages-with-github-actions/)
-- [dotnet test](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-test)
+- [dotnet test](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-test?tabs=netcore21#filter-option-details)
