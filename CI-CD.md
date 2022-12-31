@@ -1,8 +1,6 @@
 - [Publishing Images With GitHub Actions](https://www.kenmuse.com/blog/publishing-images-with-github-actions/)
 - [https://github.com/docker/setup-qemu-action](https://github.com/docker/setup-qemu-action)
 - [https://github.com/docker/build-push-action](https://github.com/docker/build-push-action)
-- [E2E-Testing in CI Environment With Testcontainers](https://dev.to/kirekov/e2e-testing-in-ci-environment-with-testcontainers-1403)
-- [https://github.com/SimonHarmonicMinor/e2e-tests-example/blob/master/.github/workflows/build.yml](https://github.com/SimonHarmonicMinor/e2e-tests-example/blob/master/.github/workflows/build.yml)
 - [About GitHub-hosted runners](https://docs.github.com/en/actions/using-github-hosted-runners/about-github-hosted-runners)
 - [Ubuntu 22.04.1 LTS GitHub action Installed Software](https://github.com/actions/runner-images/blob/main/images/linux/Ubuntu2204-Readme.md)
 - [https://github.com/actions/runner-images](https://github.com/actions/runner-images)
