@@ -13,6 +13,7 @@
 - [https://github.com/coverlet-coverage/coverlet](https://github.com/coverlet-coverage/coverlet)
 - [https://github.com/danielpalme/ReportGenerator](https://github.com/danielpalme/ReportGenerator)
 - [https://github.com/danielpalme/ReportGenerator-GitHub-Action](https://github.com/danielpalme/ReportGenerator-GitHub-Action)
+- [How To Build & Publish NuGet Packages With Azure Pipelines](https://www.jamescroft.co.uk/how-to-build-publish-nuget-packages-with-azure-pipelines/)
 - [Combining Multiple Code Coverage Results In Azure DevOps](https://www.jamescroft.co.uk/combining-multiple-code-coverage-results-in-azure-devops/) ⭐
 - [https://gist.github.com/jamesmcroft/cc2411a08fb041c942dccde6ca3e4656](https://gist.github.com/jamesmcroft/cc2411a08fb041c942dccde6ca3e4656)
 - [https://github.com/joaopgrassi/dockercompose-azdevops/blob/main/az-devops/blogapp-pipeline.yaml](https://github.com/joaopgrassi/dockercompose-azdevops/blob/main/az-devops/blogapp-pipeline.yaml)
