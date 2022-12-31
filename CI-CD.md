@@ -22,3 +22,4 @@
 - [Organizing Tests With xUnit Traits](https://www.brendanconnolly.net/organizing-tests-with-xunit-traits/)
 - [Improve your pipeline maintainability with test categories in xUnit](https://dateo-software.de/blog/test-categories-in-xunit)
 - [Improve your pipeline maintainability with test categories in xUnit](https://dateo-software.de/blog/test-categories-in-xunit)
+- [Dotnet Core - Filter out specific test projects when running dotnet test](https://josef.codes/dotnet-core-filter-out-specific-test-projects-when-running-dotnet-test/)
