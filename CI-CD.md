@@ -42,3 +42,4 @@
 - [https://keepachangelog.com](https://keepachangelog.com)
 - [https://www.conventionalcommits.org](https://www.conventionalcommits.org/en/)
 - [Release note drafter sample](https://github.com/abap-observability-tools/abap-log-exporter)
+- [https://github.com/AntonioFalcaoJr/EDA.CleanArch.DDD.CQRS.EventSourcing](https://github.com/AntonioFalcaoJr/EDA.CleanArch.DDD.CQRS.EventSourcing/tree/release/.github/workflows)
