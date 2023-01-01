@@ -35,3 +35,4 @@
 - [https://github.com/google-github-actions/release-please-action](https://github.com/google-github-actions/release-please-action)
 - [https://github.com/bcoe/conventional-release-labels](https://github.com/bcoe/conventional-release-labels)
 - [https://github.com/release-drafter/release-drafter](https://github.com/release-drafter/release-drafter)
+- [https://github.com/github-tools/github-release-notes](https://github.com/github-tools/github-release-notes)
