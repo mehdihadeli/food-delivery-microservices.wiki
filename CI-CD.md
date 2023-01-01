@@ -16,7 +16,8 @@
 - [How To Build & Publish NuGet Packages With Azure Pipelines](https://www.jamescroft.co.uk/how-to-build-publish-nuget-packages-with-azure-pipelines/)
 - [Combining Multiple Code Coverage Results In Azure DevOps](https://www.jamescroft.co.uk/combining-multiple-code-coverage-results-in-azure-devops/) ⭐
 - [https://gist.github.com/jamesmcroft/cc2411a08fb041c942dccde6ca3e4656](https://gist.github.com/jamesmcroft/cc2411a08fb041c942dccde6ca3e4656)
-- [https://github.com/joaopgrassi/dockercompose-azdevops/blob/main/az-devops/blogapp-pipeline.yaml](https://github.com/joaopgrassi/dockercompose-azdevops/blob/main/az-devops/blogapp-pipeline.yaml)
+- [https://github.com/joaopgrassi/dockercompose-azdevops](https://github.com/joaopgrassi/dockercompose-azdevops/blob/main/az-devops/blogapp-pipeline.yaml)
+- [https://github.com/anuraj/MinimalApi](https://github.com/anuraj/MinimalApi/blob/main/.github/workflows/main.yml)
 - [Dotnet Unit test with Coverlet- How to get coverage for entire solution and not just a project](https://stackoverflow.com/questions/53255065/dotnet-unit-test-with-coverlet-how-to-get-coverage-for-entire-solution-and-not)
 - [How To Build & Publish NuGet Packages With GitHub Actions](https://www.jamescroft.co.uk/how-to-build-publish-nuget-packages-with-github-actions/)
 - [Setting GitHub Actions Environment Variables In PowerShell](https://www.jamescroft.co.uk/how-to-build-publish-nuget-packages-with-github-actions/)
