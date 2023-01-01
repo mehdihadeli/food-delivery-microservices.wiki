@@ -30,3 +30,6 @@
 - [Publish docker images to GitHub Container Registry (ghcr)](https://dotnetthoughts.net/publish-images-to-github-container-registry/)
 - [https://github.com/anuraj/MinimalApi](https://github.com/anuraj/MinimalApi)
 - [Creating a GitHub Composite Action](https://samlearnsazure.blog/2022/12/19/creating-a-github-composite-action/)
+- [Automatically generated release notes](https://docs.github.com/en/repositories/releasing-projects-on-github/automatically-generated-release-notes)
+- [https://github.com/google-github-actions/release-please-action](https://github.com/google-github-actions/release-please-action)
+- [https://github.com/bcoe/conventional-release-labels](https://github.com/bcoe/conventional-release-labels)
