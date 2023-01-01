@@ -36,3 +36,4 @@
 - [https://github.com/bcoe/conventional-release-labels](https://github.com/bcoe/conventional-release-labels)
 - [https://github.com/release-drafter/release-drafter](https://github.com/release-drafter/release-drafter)
 - [https://github.com/github-tools/github-release-notes](https://github.com/github-tools/github-release-notes)
+- [GitHub actions example for automatic release drafts and changelog.md creation](https://johanneskonings.dev/github/2021/02/28/github_automatic_releases_and-changelog/) ⭐
