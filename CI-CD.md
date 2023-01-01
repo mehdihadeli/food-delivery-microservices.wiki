@@ -33,3 +33,4 @@
 - [Automatically generated release notes](https://docs.github.com/en/repositories/releasing-projects-on-github/automatically-generated-release-notes)
 - [How to automatically generate release notes for your project](https://dev.to/github/how-to-automatically-generate-release-notes-for-your-project-2ng8)
 - [https://github.com/google-github-actions/release-please-action](https://github.com/google-github-actions/release-please-action)
+- [https://github.com/release-drafter/release-drafter](https://github.com/release-drafter/release-drafter)
