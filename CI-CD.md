@@ -40,3 +40,4 @@
 - [Stop writing your changelogs manually](https://tiagomichaelsousa.dev/articles/stop-writing-your-changelogs-manually) ⭐
 - [https://keepachangelog.com](https://keepachangelog.com)
 - [https://www.conventionalcommits.org](https://www.conventionalcommits.org/en/)
+- [Release note drafter sample](https://github.com/abap-observability-tools/abap-log-exporter)
