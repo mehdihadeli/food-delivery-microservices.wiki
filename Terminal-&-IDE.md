@@ -1,2 +1,3 @@
-- [https://github.com/vivaxy/vscode-conventional-commits](https://github.com/vivaxy/vscode-conventional-commits)
-- [https://github.com/folke/devmoji](https://github.com/folke/devmoji)
+- [vivaxy/vscode-conventional-commits](https://github.com/vivaxy/vscode-conventional-commits) - 💬Conventional Commits for VSCode.
+- [lppedd/idea-conventional-commit](https://github.com/lppedd/idea-conventional-commit) - Context and template-based completion for conventional/semantic commits.
+- [commitizen-tools/commitizen](https://github.com/commitizen-tools/commitizen) - Create committing rules for projects 🚀 auto bump versions ⬆️ and auto changelog generation 📂
