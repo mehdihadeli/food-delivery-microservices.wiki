@@ -33,9 +33,9 @@
 - [Creating a GitHub Composite Action](https://samlearnsazure.blog/2022/12/19/creating-a-github-composite-action/)
 - [Automatically generated release notes](https://docs.github.com/en/repositories/releasing-projects-on-github/automatically-generated-release-notes)
 - [How to automatically generate release notes for your project](https://dev.to/github/how-to-automatically-generate-release-notes-for-your-project-2ng8)
-- [https://github.com/google-github-actions/release-please-action](https://github.com/google-github-actions/release-please-action)
-- [https://github.com/bcoe/conventional-release-labels](https://github.com/bcoe/conventional-release-labels)
-- [https://github.com/release-drafter/release-drafter](https://github.com/release-drafter/release-drafter)
+- [https://github.com/google-github-actions/release-please-action](https://github.com/google-github-actions/release-please-action) ⭐
+- [https://github.com/bcoe/conventional-release-labels](https://github.com/bcoe/conventional-release-labels) ⭐
+- [https://github.com/release-drafter/release-drafter](https://github.com/release-drafter/release-drafter) ⭐
 - [https://github.com/github-tools/github-release-notes](https://github.com/github-tools/github-release-notes)
 - [GitHub actions example for automatic release drafts and changelog.md creation](https://johanneskonings.dev/github/2021/02/28/github_automatic_releases_and-changelog/) ⭐
 - [Stop writing your changelogs manually](https://tiagomichaelsousa.dev/articles/stop-writing-your-changelogs-manually) ⭐
@@ -45,3 +45,5 @@
 - [https://github.com/AntonioFalcaoJr/EDA.CleanArch.DDD.CQRS.EventSourcing](https://github.com/AntonioFalcaoJr/EDA.CleanArch.DDD.CQRS.EventSourcing/tree/release/.github/workflows)
 - [https://github.com/actions/upload-artifact](https://github.com/actions/upload-artifact)
 - [https://github.com/oskardudycz/EventSourcing.NetCore/blob/main/.github/workflows/build.dotnet.yml#L34](https://github.com/oskardudycz/EventSourcing.NetCore/blob/main/.github/workflows/build.dotnet.yml#L34)
+- [https://github.com/vivaxy/vscode-conventional-commits](https://github.com/vivaxy/vscode-conventional-commits) ⭐⭐
+- [https://github.com/fuxingloh/multi-labeler](https://github.com/fuxingloh/multi-labeler) ⭐⭐
