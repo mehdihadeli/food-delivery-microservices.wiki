@@ -52,3 +52,4 @@
 - [dotnet test](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-test?tabs=netcore21#filter-option-details)
 - [Run selected unit tests](https://learn.microsoft.com/en-us/dotnet/core/testing/selective-unit-tests?pivots=xunit)
 - [Dotnet Core - Filter out specific test projects when running dotnet test](https://josef.codes/dotnet-core-filter-out-specific-test-projects-when-running-dotnet-test/)
+- [What xunit NuGet Packages Should I Use?](https://xunit.net/docs/nuget-packages)
