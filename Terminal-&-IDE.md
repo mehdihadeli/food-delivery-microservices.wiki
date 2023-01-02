@@ -1,0 +1,2 @@
+- [https://github.com/vivaxy/vscode-conventional-commits](https://github.com/vivaxy/vscode-conventional-commits)
+- [https://github.com/folke/devmoji](https://github.com/folke/devmoji)
