@@ -45,5 +45,6 @@
 - [https://github.com/AntonioFalcaoJr/EDA.CleanArch.DDD.CQRS.EventSourcing](https://github.com/AntonioFalcaoJr/EDA.CleanArch.DDD.CQRS.EventSourcing/tree/release/.github/workflows)
 - [https://github.com/actions/upload-artifact](https://github.com/actions/upload-artifact)
 - [https://github.com/oskardudycz/EventSourcing.NetCore/blob/main/.github/workflows/build.dotnet.yml#L34](https://github.com/oskardudycz/EventSourcing.NetCore/blob/main/.github/workflows/build.dotnet.yml#L34)
+- [https://github.com/amannn/action-semantic-pull-request](https://github.com/amannn/action-semantic-pull-request) ⭐
 - [https://github.com/vivaxy/vscode-conventional-commits](https://github.com/vivaxy/vscode-conventional-commits) ⭐⭐
 - [https://github.com/fuxingloh/multi-labeler](https://github.com/fuxingloh/multi-labeler) ⭐⭐
