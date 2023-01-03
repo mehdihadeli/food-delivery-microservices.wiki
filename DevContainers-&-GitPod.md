@@ -3,6 +3,8 @@
 - [https://github.com/gitpod-samples/template-docker-compose](https://github.com/gitpod-samples/template-docker-compose)
 - [Gitpod Tasks](https://www.gitpod.io/docs/configure/workspaces/tasks#execution-order)
 - [Gitpod.yml](https://www.gitpod.io/docs/references/gitpod-yml)
+- [Configure Gitpod](https://www.gitpod.io/docs/configure)
+- [Gitpod Ports](https://www.gitpod.io/docs/configure/workspaces/ports)
 - [Trust HTTPS certificate on Linux using Edge or Chrome](https://learn.microsoft.com/en-us/aspnet/core/security/enforcing-ssl?view=aspnetcore-7.0&tabs=visual-studio#trust-https-certificate-on-linux-using-edge-or-chrome)
 - [Development environment based on Windows Terminal + WSL + ZSH + dotfiles](https://nikiforovall.github.io/productivity/2019/11/30/nikiforovall-setup.html)
 - [Dev Environment as a Code (DEaaC) with DevContainers, Dotfiles, and GitHub Codespaces](https://nikiforovall.github.io/productivity/devcontainers/2022/08/13/deaac.html)
