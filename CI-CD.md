@@ -48,3 +48,4 @@
 - [https://github.com/amannn/action-semantic-pull-request](https://github.com/amannn/action-semantic-pull-request) ⭐
 - [https://github.com/vivaxy/vscode-conventional-commits](https://github.com/vivaxy/vscode-conventional-commits) ⭐⭐
 - [https://github.com/fuxingloh/multi-labeler](https://github.com/fuxingloh/multi-labeler) ⭐⭐
+- [Ship It! (How Wilco Does CI/CD)](https://www.trywilco.com/post/wilco-ci-cd-github-heroku) ⭐⭐
