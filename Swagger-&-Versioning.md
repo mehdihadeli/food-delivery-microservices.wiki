@@ -11,9 +11,9 @@
 - [ASP.NET Core Versioning: Minimal APIs](https://im5tu.io/article/2022/10/asp.net-core-versioning-minimal-apis/) ⭐
 - [API Versioning with ASP.NET Core 6.0 Minimal APIs](https://dotnetthoughts.net/aspnetcore-api-versioning-with-net-6-minimal-apis/)
 - [Versioning ASP.NET Core MVC & Minimal APIs](https://www.youtube.com/watch?v=YRJGKyzjFlY) ⭐
-- [WithSummary and WithDescription deson't work in minimal api - Issue](https://github.com/dotnet/aspnetcore/issues/45082)
-- [Using WithSummary() for Minimal API endpoints does not render when using Swashbuckle.AspNetCore - Issue](https://github.com/dotnet/aspnetcore/issues/40753)
-- [Add support for WithSummary and WithDescription metadata - Issue](https://github.com/domaindrivendev/Swashbuckle.AspNetCore/pull/2414)
+- [Issue: WithSummary and WithDescription deson't work in minimal api](https://github.com/dotnet/aspnetcore/issues/45082)
+- [Issue: Using WithSummary() for Minimal API endpoints does not render when using Swashbuckle.AspNetCore](https://github.com/dotnet/aspnetcore/issues/40753)
+- [Issue: Add support for WithSummary and WithDescription metadata](https://github.com/domaindrivendev/Swashbuckle.AspNetCore/pull/2414)
 - Note: adding custom description to response status code is not possible with `Produce<>(StatusCodes.Status401Unauthorized)` method, it doesn't have an overload with description parameter, [Issue registered here](https://github.com/dotnet/aspnetcore/issues/45871).
 ``` csharp
 endpoints.MapPost("/", CreateProducts)
