@@ -1,1 +1,4 @@
-- [https://github.com/dotnet/aspnet-api-versioning/tree/main/examples/AspNetCore/WebApi](https://github.com/dotnet/aspnet-api-versioning/tree/main/examples/AspNetCore/WebApi)
+- [https://github.com/dotnet/aspnet-api-versioning/tree/main/examples/AspNetCore/WebApi](https://github.com/dotnet/aspnet-api-versioning/tree/main/examples/AspNetCore/WebApi) ⭐⭐
+- [Generate C# client for OpenAPI](https://kaylumah.nl/2021/05/23/generate-csharp-client-for-openapi.html)
+- [Get started with Swashbuckle and ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/tutorials/getting-started-with-swashbuckle) ⭐
+- [Generate C# client for OpenAPI - NSwag](https://kaylumah.nl/2021/05/23/generate-csharp-client-for-openapi.html) ⭐⭐
