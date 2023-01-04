@@ -1,0 +1,6 @@
+- [Backends for Frontends pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/backends-for-frontends)
+- [https://microsoft.github.io/reverse-proxy/articles/direct-forwarding.html](https://microsoft.github.io/reverse-proxy/articles/direct-forwarding.html)
+- [https://github.com/davidfowl/TodoApi/blob/cb67410dfefdea4249d52dd7b13814b1859a1029/Todo.Web/Server/TodoApi.cs](https://github.com/davidfowl/TodoApi/blob/cb67410dfefdea4249d52dd7b13814b1859a1029/Todo.Web/Server/TodoApi.cs)
+- [Scaffold a Duende BFF with React and Vite into Any .NET 6 Project](https://wrapt.dev/blog/scaffolding-duende-bff-with-react)
+- [Using Duende BFF with React](https://wrapt.dev/blog/using-duende-bff-with-react)
+- [https://github.com/pdevito3/bff-example-craftsman-v0_14](https://github.com/pdevito3/bff-example-craftsman-v0_14)
