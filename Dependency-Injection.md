@@ -7,3 +7,4 @@
 - [Advanced Dependency Injection Techniques in ASP.NET Core](https://medium.com/geekculture/advanced-dependency-injection-techniques-in-asp-net-core-3e6e9e0c541a)
 - [Top Misconceptions About Dependency Injection in ASP.NET Core](https://levelup.gitconnected.com/top-misconceptions-about-dependency-injection-in-asp-net-core-c6a7afd14eb4)
 - [Transitive NuGet dependencies: .NET Core’s got your back](https://www.erikheemskerk.nl/transitive-nuget-dependencies-net-core-got-your-back/)
+- [Finding .NET Transitive Dependencies and Tidying Up Your Project](https://gsferreira.com/archive/2022/finding-dotnet-transitive-dependencies-and-tidying-up-your-project/)
