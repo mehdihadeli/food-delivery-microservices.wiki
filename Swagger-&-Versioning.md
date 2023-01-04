@@ -54,3 +54,4 @@ endpoints.MapPost("/", CreateProducts)
 		"Product created successfully.",
 		typeof(CreateProductResponse)));
 ```
+- [https://github.com/micro-elements/MicroElements.Swashbuckle.FluentValidation](https://github.com/micro-elements/MicroElements.Swashbuckle.FluentValidation)
