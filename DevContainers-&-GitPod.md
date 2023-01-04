@@ -3,6 +3,7 @@
 - [https://github.com/gitpod-samples/template-docker-compose](https://github.com/gitpod-samples/template-docker-compose)
 - [Gitpod Tasks](https://www.gitpod.io/docs/configure/workspaces/tasks#execution-order)
 - [Gitpod.yml](https://www.gitpod.io/docs/references/gitpod-yml)
+- [Prebuilds](https://www.gitpod.io/docs/configure/projects/prebuilds) ⭐
 - [Configure Gitpod](https://www.gitpod.io/docs/configure)
 - [Gitpod Ports](https://www.gitpod.io/docs/configure/workspaces/ports)
 - [Trust HTTPS certificate on Linux using Edge or Chrome](https://learn.microsoft.com/en-us/aspnet/core/security/enforcing-ssl?view=aspnetcore-7.0&tabs=visual-studio#trust-https-certificate-on-linux-using-edge-or-chrome)
