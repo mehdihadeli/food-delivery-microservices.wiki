@@ -59,3 +59,4 @@ public static IEnumerable<Assembly> GetAllReferencedAssemblies(Assembly? rootAss
 - [AppDomain.GetAssemblies Method](https://learn.microsoft.com/en-us/dotnet/api/system.appdomain.getassemblies?view=net-7.0)
 - [Assembly.Load Method](https://learn.microsoft.com/en-us/dotnet/api/system.reflection.assembly.load)
 - [Application domains](https://learn.microsoft.com/en-us/dotnet/framework/app-domains/application-domains#application-domains-and-assemblies) ⭐
+- [Back to Basics: When does a .NET Assembly Dependency get loaded](https://weblog.west-wind.com/posts/2012/Nov/03/Back-to-Basics-When-does-a-NET-Assembly-Dependency-get-loaded) ⭐⭐⭐
