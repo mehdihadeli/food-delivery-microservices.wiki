@@ -11,7 +11,7 @@ public class Foo : Bar // Bar defined in another unavailable assembly
 {
 }
 ```
-The class `Foo` derives from a class `Bar`, but `Bar` is defined in another assembly (not loaded yet because of lazy assembly). Here’s a non-exhaustive list of reasons why loading `Foo` might `fail`.
+The class `Foo` derives from a class `Bar`, but `Bar` is defined in another assembly (not loaded yet because of lazy assembly). 
 
 Instead, we could load all references assembly with using this helper function, and load all `references` assemblies `explicitly` with `Assembly.Load(reference)`:
 
