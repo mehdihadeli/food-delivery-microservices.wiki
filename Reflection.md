@@ -1,10 +1,11 @@
 - [Using Type.GetType with .NET Core / Dynamically Loading .NET Standard Assemblies in .NET Core](https://jeremybytes.blogspot.com/2020/01/using-typegettype-with-net-core.html)
 - Notes: Assemblies are lazy loaded, so using `AppDomain.GetAssemblies()` is not reliable (it is possible to get `ReflectionTypeLoadException`, because some dependent type assembly are lazy and not loaded yet).
-In [below example](https://haacked.com/archive/2012/07/23/get-all-types-in-an-assembly.aspx/):
 
 ``` csharp
 AppDomain.CurrentDomain.GetAssemblies().ToArray();
 ```
+
+In [below example](https://haacked.com/archive/2012/07/23/get-all-types-in-an-assembly.aspx/):
 ``` csharp
 public class Foo : Bar // Bar defined in another unavailable assembly
 {
