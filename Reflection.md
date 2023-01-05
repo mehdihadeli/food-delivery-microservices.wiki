@@ -4,7 +4,7 @@
 ``` csharp
 AppDomain.CurrentDomain.GetAssemblies().ToArray();
 ```
-Instead, we could load all references assembly with using this helper function and load all references assemblies explicitly with `Assembly.Load(reference)`:
+Instead, we could load all references assembly with using this helper function, and load all `references` assemblies `explicitly` with `Assembly.Load(reference)`:
 
 ```  csharp
 ReflectionUtilities.GetAllReferencedAssemblies(Assembly.GetCallingAssembly()).ToArray();
