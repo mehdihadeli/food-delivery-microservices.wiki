@@ -4,10 +4,40 @@
 ``` csharp
 AppDomain.CurrentDomain.GetAssemblies().ToArray();
 ```
-Instead, we could load all references assembly with using:
+Instead, we could load all references assembly with using this helper function and load all references assemblies explicitly with `Assembly.Load(reference)`:
 
 ```  csharp
 ReflectionUtilities.GetAllReferencedAssemblies(Assembly.GetCallingAssembly()).ToArray();
+
+public static IEnumerable<Assembly> GetAllReferencedAssemblies(Assembly? rootAssembly)
+{
+	var list = new HashSet<string>();
+	var stack = new Stack<Assembly?>();
+
+	var root = rootAssembly ?? Assembly.GetEntryAssembly();
+	stack.Push(root);
+
+	do
+	{
+		var asm = stack.Pop();
+
+		if (asm == null)
+			break;
+
+		yield return asm;
+
+		foreach (var reference in asm.GetReferencedAssemblies())
+		{
+			if (!list.Contains(reference.FullName))
+			{
+				// loading assemblies explicitly, because assemblies are loaded lazily
+				stack.Push(Assembly.Load(reference));
+				list.Add(reference.FullName);
+			}
+		}
+	}
+	while (stack.Count > 0);
+}
 ```
 - [Get All Types in an Assembly](https://haacked.com/archive/2012/07/23/get-all-types-in-an-assembly.aspx/) ⭐
 - [Getting Assemblies Is Harder Than You Think In C#](https://dotnetcoretutorials.com/2020/07/03/getting-assemblies-is-harder-than-you-think-in-c/) ⭐⭐
