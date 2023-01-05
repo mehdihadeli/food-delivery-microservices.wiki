@@ -14,17 +14,20 @@
 - [Issue: WithSummary and WithDescription deson't work in minimal api](https://github.com/dotnet/aspnetcore/issues/45082)
 - [Issue: Using WithSummary() for Minimal API endpoints does not render when using Swashbuckle.AspNetCore](https://github.com/dotnet/aspnetcore/issues/40753)
 - [Issue: Add support for WithSummary and WithDescription metadata](https://github.com/domaindrivendev/Swashbuckle.AspNetCore/pull/2414)
-- Note: adding custom description to response status code is not possible with `Produce<>(StatusCodes.Status401Unauthorized)` method, it doesn't have an overload with description parameter, [Issue registered here](https://github.com/dotnet/aspnetcore/issues/45871).
+- Note: adding custom description to response status code possible with `WithOpenApi()` method [Issue registered here]:(https://github.com/dotnet/aspnetcore/issues/45871).
 ``` csharp
 endpoints.MapPost("/", CreateProducts)
 .WithOpenApi(operation => new(operation)
 {
-	Summary = "Creating a New Product", Description = "Creating a New Product"
+	Summary = "Creating a New Product",
+        Description = "Creating a New Product",
+        operation.Responses[StatusCodes.Status401Unauthorized].Description = "UnAuthorized request.";
+        operation.Responses[StatusCodes.Status400BadRequest].Description = "Invalid input for creating product.";
 })
 .RequireAuthorization()
  .Produces<CreateProductResponse>(StatusCodes.Status201Created)
  .Produces<StatusCodeProblemDetails>(StatusCodes.Status401Unauthorized)
-.Produces<StatusCodeProblemDetails>(StatusCodes.Status400BadRequest)
+ .Produces<StatusCodeProblemDetails>(StatusCodes.Status400BadRequest)
 .WithName("CreateProduct")
 .WithDisplayName("Create a new product.");
 ```
