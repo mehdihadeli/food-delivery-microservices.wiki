@@ -57,4 +57,4 @@ public static IEnumerable<Assembly> GetAllReferencedAssemblies(Assembly? rootAss
 - [GetReferencedAssemblies not returning all referenced assemblies](https://mihalech.com/2016/03/22/getreferencedassemblies-not-returning-all-referenced-assemblies/) ⭐⭐
 - [Best Practices for Assembly Loading](https://learn.microsoft.com/en-us/dotnet/framework/deployment/best-practices-for-assembly-loading) ⭐
 - [Assembly.Load Method](https://learn.microsoft.com/en-us/dotnet/api/system.reflection.assembly.load)
-- [Application domains](https://learn.microsoft.com/en-us/dotnet/framework/app-domains/application-domains) ⭐
+- [Application domains](https://learn.microsoft.com/en-us/dotnet/framework/app-domains/application-domains#application-domains-and-assemblies) ⭐
