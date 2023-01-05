@@ -32,7 +32,7 @@ endpoints.MapPost("/", CreateProducts)
 .WithDisplayName("Create a new product.");
 ```
 
-[Swashbuckle.AspNetCore.Annotations](https://www.nuget.org/packages/Swashbuckle.AspNetCore.Annotations) package support this functionality with description:
+[Swashbuckle.AspNetCore.Annotations](https://www.nuget.org/packages/Swashbuckle.AspNetCore.Annotations) package also support this functionality with following code:
 
 ``` csharp
  endpoints.MapPost("/", CreateProducts)
