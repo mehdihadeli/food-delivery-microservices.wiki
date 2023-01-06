@@ -10,9 +10,11 @@
 - [Assembly.Load Method](https://learn.microsoft.com/en-us/dotnet/api/system.reflection.assembly.load)
 - [Assembly.GetExecutingAssembly Method](https://learn.microsoft.com/en-us/dotnet/api/system.reflection.assembly.getexecutingassembly)
 - [Assembly.GetCallingAssembly Method](https://learn.microsoft.com/en-us/dotnet/api/system.reflection.assembly.getcallingassembly)
+- [Assembly.GetExecutingAssembly()](https://johnlnelson.com/tag/assembly-getexecutingassembly/)
 - [Application domains](https://learn.microsoft.com/en-us/dotnet/framework/app-domains/application-domains#application-domains-and-assemblies) ⭐
 - [Back to Basics: When does a .NET Assembly Dependency get loaded](https://weblog.west-wind.com/posts/2012/Nov/03/Back-to-Basics-When-does-a-NET-Assembly-Dependency-get-loaded) ⭐⭐⭐
-- [Assembly.GetExecutingAssembly()](https://johnlnelson.com/tag/assembly-getexecutingassembly/)
+- [How can I get ApplicationPartAttribute within .net5 class library?](https://stackoverflow.com/questions/71571852/how-can-i-get-applicationpartattribute-within-net5-class-library)
+- [Share controllers, views, Razor Pages and more with Application Parts](https://learn.microsoft.com/en-us/aspnet/core/mvc/advanced/app-parts)
 - Note: `AppDomain` contains loaded assemblies, but if AppDomain assemblies have a reference to other assemblies they are lazy.
 - Notes: Assemblies are lazy loaded, so using `AppDomain.GetAssemblies()` is not reliable (it is possible to get `ReflectionTypeLoadException`, because some dependent type assembly are lazy and not loaded yet).
 
