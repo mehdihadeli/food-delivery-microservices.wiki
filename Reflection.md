@@ -8,10 +8,13 @@ AppDomain.CurrentDomain.GetAssemblies().ToArray();
 
 In below example:
 ``` csharp
-public MassTransitBus(ISendEndpointProvider sendEndpointProvider, IPublishEndpoint publishEndpoint)
+public class MassTransitBus : IBus
 {
+  public MassTransitBus(ISendEndpointProvider sendEndpointProvider, IPublishEndpoint publishEndpoint)
+  {
     _sendEndpointProvider = sendEndpointProvider;
     _publishEndpoint = publishEndpoint;
+  }
 }
 ```
 `MassTransitBus` class defined in `BuildingBlocks.Integration.MassTransit` package, and it has some references to Masstransit package like `Masstransit.Abstraction`, `Masstransit`, `Masstransit.RabbitMQ`. But because assemblies are lazy, assemblies load by `AppDomain` based on their `dependency graph` and here If our code we just call MassTransitBus constructor because in this dependency graph we just have a reference to `Masstransit.Abstraction`, only this Assembly load in `AppDomain` and other 2 MassTransit assemblies will not load until they use by one of their methods or constructors by Jit. But we could load this reference assemblies manually by `GetReferencedAssemblies`.
