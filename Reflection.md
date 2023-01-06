@@ -13,6 +13,7 @@
 - [Assembly.GetExecutingAssembly()](https://johnlnelson.com/tag/assembly-getexecutingassembly/)
 - [Application domains](https://learn.microsoft.com/en-us/dotnet/framework/app-domains/application-domains#application-domains-and-assemblies) ⭐
 - [Back to Basics: When does a .NET Assembly Dependency get loaded](https://weblog.west-wind.com/posts/2012/Nov/03/Back-to-Basics-When-does-a-NET-Assembly-Dependency-get-loaded) ⭐⭐⭐
+- [Difference between AppDomain.GetAssemblies and BuildManager.GetReferencedAssemblies](https://stackoverflow.com/questions/2477787/difference-between-appdomain-getassemblies-and-buildmanager-getreferencedassembl)
 - [How can I get ApplicationPartAttribute within .net5 class library?](https://stackoverflow.com/questions/71571852/how-can-i-get-applicationpartattribute-within-net5-class-library)
 - [Share controllers, views, Razor Pages and more with Application Parts](https://learn.microsoft.com/en-us/aspnet/core/mvc/advanced/app-parts)
 - Note: `AppDomain` contains loaded assemblies, but if AppDomain assemblies have a reference to other assemblies they are lazy.
