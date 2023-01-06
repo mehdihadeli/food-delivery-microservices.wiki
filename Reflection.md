@@ -33,7 +33,7 @@ public class MassTransitBus : IBus
   }
 }
 ```
-`MassTransitBus` class defined in the `BuildingBlocks.Integration.MassTransit` package, and it has a reference to `Masstransit` packages and also `Masstransit` assembly also has some lazy references to `Masstransit.Abstraction` and many other assemblies.`MassTransit` references assemblies are lazy, and they will not load to AppDomain in startup until they use.
+`MassTransitBus` class defined in the `BuildingBlocks.Integration.MassTransit` package, and it has a reference to `Masstransit` package and also `Masstransit` assembly has some lazy references to `Masstransit.Abstraction` and many other assemblies.`MassTransit` references assemblies are lazy, and they will not load to AppDomain in startup until they use (by calling a method on these reference assemblies).
 
 Assemblies load by `AppDomain` based on their `dependency graph` and here If our code we just call `MassTransitBus constructor` because in this dependency graph we just have a reference to `Masstransit.Abstraction`, only this Assembly load in `AppDomain` and other 2 MassTransit assemblies will not load until they use by one of their methods or constructors by Jit. Assembly will add to AppDomain dynamically by Jit when visit one of assembly method of constructor.
 
