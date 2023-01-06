@@ -6,13 +6,15 @@
 AppDomain.CurrentDomain.GetAssemblies().ToArray();
 ```
 
-In [below example](https://haacked.com/archive/2012/07/23/get-all-types-in-an-assembly.aspx/):
+In below example:
 ``` csharp
-public class Foo : Bar // Bar defined in another unavailable assembly
+public MassTransitBus(ISendEndpointProvider sendEndpointProvider, IPublishEndpoint publishEndpoint)
 {
+    _sendEndpointProvider = sendEndpointProvider;
+    _publishEndpoint = publishEndpoint;
 }
 ```
-The class `Foo` derives from a class `Bar`, but `Bar` is defined in another assembly (not loaded yet because of lazy assembly). 
+`MassTransitBus` class defined in `BuildingBlocks.Integration.MassTransit` package, and it has some references to Masstransit package like `Masstransit.Abstraction`, `Masstransit`, `Masstransit.RabbitMQ`. But because assemblies are lazy, assemblies load by `AppDomain` based on their `dependency graph` and here If our code we just call MassTransitBus constructor because in this dependency graph we just have a reference to `Masstransit.Abstraction`, only this Assembly load in `AppDomain` and other 2 MassTransit assemblies will not load until they use by one of their methods or constructors by Jit. But we could load this reference assemblies manually by `GetReferencedAssemblies`.
 
 Instead, we could load all references assembly with using this helper function, and load all `references` assemblies `explicitly` with `Assembly.Load(reference)`:
 
