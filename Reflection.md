@@ -17,7 +17,7 @@ public class MassTransitBus : IBus
   }
 }
 ```
-`MassTransitBus` class defined in the `BuildingBlocks.Integration.MassTransit` package, and it has some references to Masstransit packages like `Masstransit.Abstraction`, `Masstransit`, `Masstransit.RabbitMQ`. But because assemblies are lazy, assemblies load by `AppDomain` based on their `dependency graph` and here If our code we just call `MassTransitBus constructor` because in this dependency graph we just have a reference to `Masstransit.Abstraction`, only this Assembly load in `AppDomain` and other 2 MassTransit assemblies will not load until they use by one of their methods or constructors by Jit. But we could load these reference assemblies manually by `GetReferencedAssemblies`.
+`MassTransitBus` class defined in the `BuildingBlocks.Integration.MassTransit` package, and it has some references to Masstransit packages like `Masstransit.Abstraction`, `Masstransit`, `Masstransit.RabbitMQ`. But because assemblies are lazy, assemblies load by `AppDomain` based on their `dependency graph` and here If our code we just call `MassTransitBus constructor` because in this dependency graph we just have a reference to `Masstransit.Abstraction`, only this Assembly load in `AppDomain` and other 2 MassTransit assemblies will not load until they use by one of their methods or constructors by Jit. But we could load all reference assemblies for `BuildingBlocks.Integration.MassTransit` package manually by `GetReferencedAssemblies` and it will load `Masstransit.Abstraction`, `Masstransit`, `Masstransit.RabbitMQ` assemblies.
 
 Instead, we could load all references assembly with using this helper function, and load all `references` assemblies `explicitly` with `Assembly.Load(reference)`:
 
