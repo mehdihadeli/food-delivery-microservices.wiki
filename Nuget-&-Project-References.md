@@ -1,0 +1,1 @@
+- Note: If we have `warning` icon beside of our NuGet package references, we should clean up our project first with `dotnet clean` and then build or project again with `dotnet build` and `Reload` our project
