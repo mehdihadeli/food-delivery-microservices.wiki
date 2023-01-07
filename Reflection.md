@@ -16,6 +16,7 @@
 - [Difference between AppDomain.GetAssemblies and BuildManager.GetReferencedAssemblies](https://stackoverflow.com/questions/2477787/difference-between-appdomain-getassemblies-and-buildmanager-getreferencedassembl)
 - [How can I get ApplicationPartAttribute within .net5 class library?](https://stackoverflow.com/questions/71571852/how-can-i-get-applicationpartattribute-within-net5-class-library)
 - [Share controllers, views, Razor Pages and more with Application Parts](https://learn.microsoft.com/en-us/aspnet/core/mvc/advanced/app-parts)
+- [Using AssemblyLoadContext for isolation, respecting transitive dependencies](https://github.com/dotnet/runtime/issues/8714) ⭐
 - Note: `AppDomain` contains loaded assemblies, but if AppDomain assemblies have a reference to other assemblies they are lazy.
 - Notes: Assemblies are lazy loaded, so using `AppDomain.GetAssemblies()` is not reliable (it is possible to get `ReflectionTypeLoadException`, because some dependent type assembly are lazy and not loaded yet).
 
