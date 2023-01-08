@@ -4,3 +4,5 @@
 - [Scaffold a Duende BFF with React and Vite into Any .NET 6 Project](https://wrapt.dev/blog/scaffolding-duende-bff-with-react)
 - [Using Duende BFF with React](https://wrapt.dev/blog/using-duende-bff-with-react)
 - [https://github.com/pdevito3/bff-example-craftsman-v0_14](https://github.com/pdevito3/bff-example-craftsman-v0_14)
+- [https://github.com/pdevito3/StandaloneBffExample](https://github.com/pdevito3/StandaloneBffExample)
+- [Creating a Standalone Duende BFF for any SPA](https://wrapt.dev/blog/standalone-duende-bff-for-any-spa)
