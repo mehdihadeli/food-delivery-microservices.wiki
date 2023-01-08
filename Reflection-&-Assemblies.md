@@ -21,6 +21,7 @@
 to the app domain?](https://stackoverflow.com/questions/2384592/is-there-a-way-to-force-all-referenced-assemblies-to-be-loaded-into-the-app-doma) ⭐
 - [Assembly Loadcontext](https://github.com/dotnet/runtime/blob/main/docs/design/features/assemblyloadcontext.md) ⭐
 - [Understanding How Assemblies Load in C# .NET](https://michaelscodingspot.com/assemblies-load-in-dotnet/) ⭐⭐
+- [How the Runtime Locates Assemblies](https://learn.microsoft.com/en-us/dotnet/framework/deployment/how-the-runtime-locates-assemblies) ⭐
 - Note: `AppDomain` contains loaded assemblies, but if AppDomain assemblies have a reference to other assemblies they are lazy.
 - Notes: Assemblies are lazy loaded, so using `AppDomain.GetAssemblies()` is not reliable (it is possible to get `ReflectionTypeLoadException`, because some dependent type assembly are lazy and not loaded yet).
 
