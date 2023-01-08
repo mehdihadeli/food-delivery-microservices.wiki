@@ -22,6 +22,7 @@
 - [https://github.com/oskardudycz/EventSourcing.NetCore](https://github.com/oskardudycz/EventSourcing.NetCore/)
 - [https://github.com/MarkNijhof/Fohjin](https://github.com/MarkNijhof/Fohjin)
 - [https://github.com/ChrisKlug/asp-net-core-integration-testing-demo](https://github.com/ChrisKlug/asp-net-core-integration-testing-demo)
+- [https://github.com/SimonCropp/XunitContext](https://github.com/SimonCropp/XunitContext)
 - [Integration Testing ASP.NET Core APIs incl. auth and database](https://www.fearofoblivion.com/asp-net-core-integration-testing)
 - [Pro Testing with Xunit & Localstack](https://im5tu.io/article/2022/09/pro-testing-with-xunit-localstack/)
 - [Building an Event Driven .NET Application: Integration Testing](https://wrapt.dev/blog/building-an-event-driven-dotnet-application-integration-testing)
