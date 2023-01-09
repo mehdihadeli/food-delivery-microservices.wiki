@@ -53,5 +53,6 @@
 - [https://github.com/anuraj/MinimalApi](https://github.com/anuraj/MinimalApi/blob/main/.github/workflows/main.yml)
 - [https://github.com/joaopgrassi/dockercompose-azdevops](https://github.com/joaopgrassi/dockercompose-azdevops/blob/main/az-devops/blogapp-pipeline.yaml)
 - [Release note drafter sample](https://github.com/abap-observability-tools/abap-log-exporter)
+- [https://github.com/testcontainers/testcontainers-dotnet/blob/develop/.github/workflows/cicd.yml](https://github.com/testcontainers/testcontainers-dotnet/blob/develop/.github/workflows/cicd.yml)
 - [https://github.com/AntonioFalcaoJr/EDA.CleanArch.DDD.CQRS.EventSourcing](https://github.com/AntonioFalcaoJr/EDA.CleanArch.DDD.CQRS.EventSourcing/tree/release/.github/workflows)
 - [https://github.com/oskardudycz/EventSourcing.NetCore/blob/main/.github/workflows/build.dotnet.yml#L34](https://github.com/oskardudycz/EventSourcing.NetCore/blob/main/.github/workflows/build.dotnet.yml#L34)
