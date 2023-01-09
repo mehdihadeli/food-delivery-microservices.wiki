@@ -25,6 +25,7 @@
 - [GitHub actions example for automatic release drafts and changelog.md creation](https://johanneskonings.dev/github/2021/02/28/github_automatic_releases_and-changelog/) ⭐⭐
 - [Stop writing your changelogs manually](https://tiagomichaelsousa.dev/articles/stop-writing-your-changelogs-manually) ⭐
 - [https://keepachangelog.com](https://keepachangelog.com)
+- [https://common-changelog.org](https://common-changelog.org/)
 - [https://www.conventionalcommits.org](https://www.conventionalcommits.org/en/)
 - [Ship It! (How Wilco Does CI/CD)](https://www.trywilco.com/post/wilco-ci-cd-github-heroku) ⭐⭐
 - [Conventional Commit Messages](https://gist.github.com/qoomon/5dfcdf8eec66a051ecd85625518cfd13) ⭐
