@@ -23,8 +23,9 @@ to the app domain?](https://stackoverflow.com/questions/2384592/is-there-a-way-t
 - [Understanding How Assemblies Load in C# .NET](https://michaelscodingspot.com/assemblies-load-in-dotnet/) ⭐⭐
 - [How the Runtime Locates Assemblies](https://learn.microsoft.com/en-us/dotnet/framework/deployment/how-the-runtime-locates-assemblies) ⭐
 - [Issue: Problem with loading AppDomiain.CurrentDomain.GetAllAsseblies() in Xunit](https://github.com/xunit/xunit/issues/2642) ⭐⭐
-- Note: `AppDomain` contains loaded assemblies, but if AppDomain assemblies have a reference to other assemblies they are lazy.
-- Notes: Assemblies are lazy loaded, so using `AppDomain.GetAssemblies()` is not reliable (it is possible to get `ReflectionTypeLoadException`, because some dependent type assembly are lazy and not loaded yet).
+- Note: `AppDomain` contains loaded assemblies, but if AppDomain assemblies have a reference to other assemblies they are lazy, and it loads just needed assemblies.
+- Notes: Assemblies are lazy loaded, this means they load just assemblies they need (for example in startup). So using `AppDomain.GetAssemblies()` is not reliable (it is possible to get `ReflectionTypeLoadException`, because some dependent type assembly are lazy and not loaded yet) but sometimes it works, and we are lucky.
+- Note: in [Xunit](https://github.com/xunit/xunit/issues/2642) and with `dotnet test` runner instead of loading just needed assemblies lazily, it loads all referenced assemblies but in the rider test runner it works fine, with this side effect and using `AppDomiain.CurrentDomain.GetAllAsseblies()` we have more assemblies that is possible some of their internal dependencies not loaded, and it is possible to get `ReflectionTypeLoadException` and it is better [to use `GetReferencedAssemblies`](https://www.davidguida.net/how-to-find-all-application-assemblies)
 
 ``` csharp
 AppDomain.CurrentDomain.GetAssemblies().ToArray();
@@ -41,7 +42,7 @@ public class MassTransitBus : IBus
   }
 }
 ```
-`MassTransitBus` class defined in the `BuildingBlocks.Integration.MassTransit` package, and it has a reference to `Masstransit` package and also `Masstransit` assembly has some lazy references to `Masstransit.Abstraction` and many other assemblies. `MassTransit` [references assemblies are lazy](https://www.davidguida.net/how-to-find-all-application-assemblies), this means that if we call it during bootstrap, and you haven’t touched at least one type per Assembly, their references assembly will not load until they are used (by calling a method on these reference assemblies).
+`MassTransitBus` class defined in the `BuildingBlocks.Integration.MassTransit` package, and it has a reference to `Masstransit` package and also `Masstransit` assembly has some lazy references to `Masstransit.Abstraction` and many other assemblies. `MassTransit` [references assemblies are lazy](https://www.davidguida.net/how-to-find-all-application-assemblies), this means that if we call it during bootstrap, and you haven’t touched at least one type per Assembly, their referenced assembly will not load until they are used (by calling a method on these reference assemblies).
 
 Assemblies load by `AppDomain` based on their `dependency graph` and here If our code we just call `MassTransitBus constructor` because in this dependency graph we just have a reference to `Masstransit.Abstraction`, only this Assembly load in `AppDomain` and other 2 MassTransit assemblies will not load until they use by one of their methods or constructors by Jit. Assembly will add to AppDomain dynamically by Jit when visit one of assembly method of constructor.
 
