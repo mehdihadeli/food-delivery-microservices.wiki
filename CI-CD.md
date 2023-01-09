@@ -48,3 +48,4 @@
 - [https://github.com/vivaxy/vscode-conventional-commits](https://github.com/vivaxy/vscode-conventional-commits) ⭐⭐
 - [https://github.com/fuxingloh/multi-labeler](https://github.com/fuxingloh/multi-labeler) ⭐⭐
 - [Ship It! (How Wilco Does CI/CD)](https://www.trywilco.com/post/wilco-ci-cd-github-heroku) ⭐⭐
+- [Conventional Commit Messages](https://gist.github.com/qoomon/5dfcdf8eec66a051ecd85625518cfd13) ⭐
