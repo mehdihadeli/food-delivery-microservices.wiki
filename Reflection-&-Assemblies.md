@@ -31,7 +31,7 @@ to the app domain?](https://stackoverflow.com/questions/2384592/is-there-a-way-t
 AppDomain.CurrentDomain.GetAssemblies().ToArray();
 ```
 
-Assemblies load by `AppDomain` based on their `dependency graph` and their code usage. Assembly will add to AppDomain dynamically by Jit when visit one of assembly class method.
+Assemblies load by `AppDomain` based on their `code path` and their code usage. Assembly will add to AppDomain dynamically by Jit when visit one of assembly class method.
 
 We could load all references assembly with using this helper function, and load all `references` assemblies `explicitly` with `Assembly.Load(reference)`:
 
