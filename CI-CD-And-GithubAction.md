@@ -49,6 +49,7 @@
 - [https://github.com/amannn/action-semantic-pull-request](https://github.com/amannn/action-semantic-pull-request) ⭐
 - [https://github.com/vivaxy/vscode-conventional-commits](https://github.com/vivaxy/vscode-conventional-commits) ⭐⭐
 - [https://github.com/fuxingloh/multi-labeler](https://github.com/fuxingloh/multi-labeler) ⭐⭐
+- [aslafy-z/conventional-pr-title-action](https://github.com/aslafy-z/conventional-pr-title-action)
 
 # Samples
 - [https://github.com/anuraj/MinimalApi](https://github.com/anuraj/MinimalApi/blob/main/.github/workflows/main.yml)
