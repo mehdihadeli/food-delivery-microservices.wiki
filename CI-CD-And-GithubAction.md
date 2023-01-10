@@ -31,6 +31,7 @@
 - [Conventional Commit Messages](https://gist.github.com/qoomon/5dfcdf8eec66a051ecd85625518cfd13) ⭐
 - [GitHub Actions for .NET Core NuGet packages](https://dusted.codes/github-actions-for-dotnet-core-nuget-packages) ⭐
 - [Conventional Commits: A Better Way](https://medium.com/neudesic-innovation/conventional-commits-a-better-way-78d6785c2e08) ⭐⭐
+- [Conventional Commits - Human and machine readable commit messages](https://hemdan.hashnode.dev/conventional-commits) ⭐⭐
 
 # Libraries
 - [https://github.com/docker/setup-qemu-action](https://github.com/docker/setup-qemu-action)
