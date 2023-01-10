@@ -1,1 +1,2 @@
 - [What is AddEndpointsApiExplorer in ASP.NET Core 6](https://stackoverflow.com/questions/71932980/what-is-addendpointsapiexplorer-in-asp-net-core-6)
+- [Open API support for ASP.NET Core Minimal API](https://dotnetthoughts.net/openapi-support-for-aspnetcore-minimal-webapi/)
