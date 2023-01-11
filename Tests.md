@@ -39,6 +39,7 @@
 - [XUnit Configuration Files](https://xunit.net/docs/configuration-files) ⭐ 
 - [Add diagnostic message sink option for fixtures](https://github.com/xunit/xunit/issues/565) ⭐
 - [Tracking down a hanging xUnit test in CI: building a custom Test Framework](https://andrewlock.net/tracking-down-a-hanging-xunit-test-in-ci-building-a-custom-test-framework/) ⭐
+- [Capturing output in extensibility classes](https://xunit.net/docs/capturing-output#output-in-extensions) ⭐
 
 # Samples
 - [https://github.com/jbogard/ContosoUniversityDotNetCore-Page](https://github.com/jbogard/ContosoUniversityDotNetCore-Pages/blob/master/ContosoUniversity.IntegrationTests/SliceFixture.cs)
