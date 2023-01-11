@@ -45,7 +45,8 @@
 - [https://github.com/danielpalme/ReportGenerator-GitHub-Action](https://github.com/danielpalme/ReportGenerator-GitHub-Action)
 - [https://github.com/google-github-actions/release-please-action](https://github.com/google-github-actions/release-please-action) ⭐
 - [https://github.com/bcoe/conventional-release-labels](https://github.com/bcoe/conventional-release-labels) ⭐
-- [https://github.com/release-drafter/release-drafter](https://github.com/release-drafter/release-drafter) ⭐
+- [https://github.com/release-drafter/release-drafter](https://github.com/release-drafter/release-drafter) ⭐⭐
+- [https://github.com/semantic-release/semantic-release](https://github.com/semantic-release/semantic-release) ⭐⭐
 - [https://github.com/github-tools/github-release-notes](https://github.com/github-tools/github-release-notes)
 - [https://github.com/actions/upload-artifact](https://github.com/actions/upload-artifact)
 - [https://github.com/amannn/action-semantic-pull-request](https://github.com/amannn/action-semantic-pull-request) ⭐
