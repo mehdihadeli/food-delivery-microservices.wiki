@@ -1,4 +1,5 @@
 # Articles
+## Test
 - [Using Context/Specification to better express complicated tests](https://jeremydmiller.com/2022/10/24/using-context-specification-to-better-express-complicated-tests/)
 - [Testing business logic in Event Sourcing, and beyond!](https://event-driven.io/en/testing_event_sourcing/)
 - [Ogooreck, a sneaky testing library in BDD style](https://event-driven.io/en/ogooreck_sneaky_bdd_testing_framework/)
@@ -16,52 +17,52 @@
 - [The BEST way to reset your database for testing in .NET](https://www.youtube.com/watch?v=E4TeWBFzcCw)
 - [Overriding configuration in ASP.NET Core integration tests](https://blog.markvincze.com/overriding-configuration-in-asp-net-core-integration-tests/)
 - [Adding integration tests for permission-protected API endpoints in ASP.NET Core](https://blog.joaograssi.com/posts/2021/asp-net-core-testing-permission-protected-api-endpoints/)
-- [ability to create a test virtual host, clean the virtual host](https://github.com/MassTransit/MassTransit/commit/e90ec83d9460f8b43dbc1554ac7b41ec8da31642)
 - [You wanna test HTTP, right?](https://milestone.topics.it/2021/04/28/you-wanna-test-http.html)
 - [HTTP client and HTTP client factory in integration testing](https://milestone.topics.it/2021/11/10/http-client-factory-in-integration-testing.html)
 - [https://github.com/ServiceComposer/ServiceComposer.AspNetCore.Tests](https://github.com/ServiceComposer/ServiceComposer.AspNetCore/tree/master/src/ServiceComposer.AspNetCore.Tests)
-- [https://github.com/mehdihadeli/WebApplicationFactoryWithHost-Sample](https://github.com/mehdihadeli/WebApplicationFactoryWithHost-Sample)
 - [Testing your dotnet applications - Boilerplate](https://josef.codes/testing-your-dotnet-applications-boilerplate/)
 - [Testing your ASP.NET Core application - using a real database](https://josef.codes/testing-your-asp-net-core-application-using-a-real-database/)
-- [https://github.com/joseftw/jos.tests](https://github.com/joseftw/jos.tests)
-- [davidfowl/TodoApi](https://github.com/davidfowl/TodoApi)
 - [CLEANING UP QUEUES AND EXCHANGES ON RABBITMQ](https://www.planetgeek.ch/2015/08/16/cleaning-up-queues-and-exchanges-on-rabbitmq/)
 - [CLEANUP CODE FOR CLEANING UP QUEUES AND EXCHANGES ON RABBITMQ](https://www.planetgeek.ch/2015/08/31/cleanup-code-for-cleaning-up-queues-and-exchanges-on-rabbitmq/)
 - [A C# .NET Client Proxy For The RabbitMQ Management API](http://mikehadlow.blogspot.com/2012/11/a-c-net-client-proxy-for-rabbitmq.html)
-- [XUnit – Part 7: Categorizing Tests with xUnit Trait](https://hamidmosalla.com/2020/03/01/xunit-part-7-categorizing-tests-with-xunit-trait/)
-- [Organizing Tests With xUnit Traits](https://www.brendanconnolly.net/organizing-tests-with-xunit-traits/) ⭐
-- [Improve your pipeline maintainability with test categories in xUnit](https://dateo-software.de/blog/test-categories-in-xunit) ⭐
 - [dotnet test](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-test?tabs=netcore21#filter-option-details)
-- [Run selected unit tests](https://learn.microsoft.com/en-us/dotnet/core/testing/selective-unit-tests?pivots=xunit)
-- [Dotnet Core - Filter out specific test projects when running dotnet test](https://josef.codes/dotnet-core-filter-out-specific-test-projects-when-running-dotnet-test/) ⭐
+
+## Xunit
 - [What xunit NuGet Packages Should I Use?](https://xunit.net/docs/nuget-packages) ⭐⭐
 - [Quick introduction to xUnit.net](https://www.meziantou.net/quick-introduction-to-xunitdotnet.htm) ⭐⭐
 - [XUnit Configuration Files](https://xunit.net/docs/configuration-files) ⭐ 
 - [Add diagnostic message sink option for fixtures](https://github.com/xunit/xunit/issues/565) ⭐
 - [Tracking down a hanging xUnit test in CI: building a custom Test Framework](https://andrewlock.net/tracking-down-a-hanging-xunit-test-in-ci-building-a-custom-test-framework/) ⭐
 - [Capturing output in extensibility classes](https://xunit.net/docs/capturing-output#output-in-extensions) ⭐
+- [XUnit – Part 7: Categorizing Tests with xUnit Trait](https://hamidmosalla.com/2020/03/01/xunit-part-7-categorizing-tests-with-xunit-trait/)
+- [Organizing Tests With xUnit Traits](https://www.brendanconnolly.net/organizing-tests-with-xunit-traits/) ⭐
+- [Improve your pipeline maintainability with test categories in xUnit](https://dateo-software.de/blog/test-categories-in-xunit) ⭐
+- [Dotnet Core - Filter out specific test projects when running dotnet test](https://josef.codes/dotnet-core-filter-out-specific-test-projects-when-running-dotnet-test/) ⭐
+- [Run selected unit tests](https://learn.microsoft.com/en-us/dotnet/core/testing/selective-unit-tests?pivots=xunit)
 
 # Samples
-- [https://github.com/jbogard/ContosoUniversityDotNetCore-Page](https://github.com/jbogard/ContosoUniversityDotNetCore-Pages/blob/master/ContosoUniversity.IntegrationTests/SliceFixture.cs)
-- [https://github.com/oskardudycz/EventSourcing.NetCore/tree/main/Sample](https://github.com/oskardudycz/EventSourcing.NetCore/tree/main/Sample)
+- [https://github.com/jbogard/ContosoUniversityDotNetCore-Page](https://github.com/jbogard/ContosoUniversityDotNetCore-Pages/blob/master/ContosoUniversity.IntegrationTests/SliceFixture.cs) ⭐
 - [https://github.com/pdevito3/MessageBusTestingInMemHarness](https://github.com/pdevito3/MessageBusTestingInMemHarness)
 - [https://github.com/pdevito3/domain-events-example](https://github.com/pdevito3/domain-events-example)
 - [https://github.com/kgrzybek/modular-monolith-with-ddd](https://github.com/kgrzybek/modular-monolith-with-ddd)
 - [https://github.com/DijanaPenic/DDD-VShop](https://github.com/DijanaPenic/DDD-VShop)
-- [https://github.com/pdevito3/PeakLimsApi](https://github.com/pdevito3/PeakLimsApi)
+- [https://github.com/pdevito3/PeakLimsApi](https://github.com/pdevito3/PeakLimsApi) ⭐
 - [https://github.com/MarkNijhof/Fohjin](https://github.com/MarkNijhof/Fohjin/)
 - [https://github.com/ChrisKlug/asp-net-core-integration-testing-demo](https://github.com/ChrisKlug/asp-net-core-integration-testing-demo)
 - [https://github.com/Igor-Pchelko/blog-wiremock-integration-test](https://github.com/Igor-Pchelko/blog-wiremock-integration-test)
-- [https://github.com/pdevito3/PeakLimsApi](https://github.com/pdevito3/PeakLimsApi)
 - [https://github.com/oskardudycz/EventSourcing.NetCore](https://github.com/oskardudycz/EventSourcing.NetCore/)
 - [https://github.com/MarkNijhof/Fohjin](https://github.com/MarkNijhof/Fohjin)
 - [https://github.com/ChrisKlug/asp-net-core-integration-testing-demo](https://github.com/ChrisKlug/asp-net-core-integration-testing-demo)
 - [https://github.com/timdeschryver/HowToTestYourCsharpWebApi](https://github.com/timdeschryver/HowToTestYourCsharpWebApi)
 - [https://github.com/benjaminsampica/DynamoLeagueBlazor](https://github.com/benjaminsampica/DynamoLeagueBlazor)
-- [https://github.com/pdevito3/TestingServiceRegistration](https://github.com/pdevito3/TestingServiceRegistration)
+- [https://github.com/pdevito3/TestingServiceRegistration](https://github.com/pdevito3/TestingServiceRegistration) ⭐
+- [davidfowl/TodoApi](https://github.com/davidfowl/TodoApi)
+- [https://github.com/mehdihadeli/WebApplicationFactoryWithHost-Sample](https://github.com/mehdihadeli/WebApplicationFactoryWithHost-Sample)
+- [https://github.com/joseftw/jos.tests](https://github.com/joseftw/jos.tests) ⭐
 
 # Libraries
 - [https://github.com/SimonCropp/XunitContext](https://github.com/SimonCropp/XunitContext)
 - [https://github.com/EasyNetQ/EasyNetQ.Management.Client](https://github.com/EasyNetQ/EasyNetQ.Management.Client)
 - [https://github.com/thinkco/rabbitmq-httpclient-dotnet](https://github.com/thinkco/rabbitmq-httpclient-dotnet) 
+
 
