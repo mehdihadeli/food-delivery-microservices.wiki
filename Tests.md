@@ -37,6 +37,7 @@
 - [What xunit NuGet Packages Should I Use?](https://xunit.net/docs/nuget-packages) ⭐⭐
 - [Quick introduction to xUnit.net](https://www.meziantou.net/quick-introduction-to-xunitdotnet.htm) ⭐⭐
 - [XUnit Configuration Files](https://xunit.net/docs/configuration-files) ⭐
+- [Add diagnostic message sink option for fixtures](https://github.com/xunit/xunit/issues/565)
 - [Tracking down a hanging xUnit test in CI: building a custom Test Framework](https://andrewlock.net/tracking-down-a-hanging-xunit-test-in-ci-building-a-custom-test-framework/) ⭐
 
 # Samples
