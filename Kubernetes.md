@@ -29,6 +29,7 @@
 - [https://github.com/fluxcd/flux2-kustomize-helm-example](https://github.com/fluxcd/flux2-kustomize-helm-example)
 
 # Helm
+- [komodorio/helm-dashboard](https://github.com/komodorio/helm-dashboard) - The missing UI for Helm - visualize your releases
 - [https://github.com/okteto/movies-with-helm](https://github.com/okteto/movies-with-helm)
 - [https://github.com/fluxcd/flux2-kustomize-helm-example](https://github.com/fluxcd/flux2-kustomize-helm-example)
 - [https://github.com/dotnet-architecture/eShopOnContainers/tree/dev/deploy/k8s/helm](https://github.com/dotnet-architecture/eShopOnContainers/tree/dev/deploy/k8s/helm)
