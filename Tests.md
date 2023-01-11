@@ -48,6 +48,9 @@
 - [Dotnet Unit test with Coverlet- How to get coverage for entire solution and not just a project](https://stackoverflow.com/questions/53255065/dotnet-unit-test-with-coverlet-how-to-get-coverage-for-entire-solution-and-not)
 - [Generating Code Coverage Reports in .NET Core](https://dotnetthoughts.net/generating-code-coverage-reports-in-dotnet-core/)
 - [Excluding Your .NET Test Project From Code Coverage](https://codyanhorn.tech/blog/excluding-your-net-test-project-from-code-coverage)
+- [Adding a Filter property to include/exclude assemblies/types](https://github.com/coverlet-coverage/coverlet/issues/77)
+- [Add ability to exclude assemblies by expression](https://github.com/coverlet-coverage/coverlet/pull/94) ⭐
+
 # Samples
 - [https://github.com/jbogard/ContosoUniversityDotNetCore-Page](https://github.com/jbogard/ContosoUniversityDotNetCore-Pages/blob/master/ContosoUniversity.IntegrationTests/SliceFixture.cs) ⭐
 - [https://github.com/pdevito3/MessageBusTestingInMemHarness](https://github.com/pdevito3/MessageBusTestingInMemHarness)
