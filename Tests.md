@@ -52,6 +52,7 @@
 - [Excluding Your .NET Test Project From Code Coverage](https://codyanhorn.tech/blog/excluding-your-net-test-project-from-code-coverage)
 - [Adding a Filter property to include/exclude assemblies/types](https://github.com/coverlet-coverage/coverlet/issues/77)
 - [Add ability to exclude assemblies by expression](https://github.com/coverlet-coverage/coverlet/pull/94) ⭐
+- [Excluding Assemblies](https://github.com/coverlet-coverage/coverlet/issues/85)
 
 # Samples
 - [https://github.com/jbogard/ContosoUniversityDotNetCore-Page](https://github.com/jbogard/ContosoUniversityDotNetCore-Pages/blob/master/ContosoUniversity.IntegrationTests/SliceFixture.cs) ⭐
