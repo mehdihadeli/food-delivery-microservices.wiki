@@ -6,6 +6,7 @@
 - [Code Coverage in GitHub with .NET Core](https://samlearnsazure.blog/2021/01/05/code-coverage-in-github-with-net-core/) ⭐⭐
 - [Coverlet integration with MSBuild](https://github.com/coverlet-coverage/coverlet/blob/master/Documentation/MSBuildIntegration.md) ⭐⭐
 - [Add ability to exclude assemblies by expression](https://github.com/coverlet-coverage/coverlet/pull/94) ⭐
+- [Excluding Assemblies](https://github.com/coverlet-coverage/coverlet/issues/85)
 - [GitHub Actions: Publish Code Coverage Summary to Pull Requests](https://josh-ops.com/posts/github-code-coverage/)
 - [How To Build & Publish NuGet Packages With Azure Pipelines](https://www.jamescroft.co.uk/how-to-build-publish-nuget-packages-with-azure-pipelines/)
 - [Combining Multiple Code Coverage Results In Azure DevOps](https://www.jamescroft.co.uk/combining-multiple-code-coverage-results-in-azure-devops/) ⭐⭐
