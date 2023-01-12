@@ -10,7 +10,7 @@
 - [commitizen/cz-conventional-changelog](https://github.com/commitizen/cz-conventional-changelog) - A commitizen adapter for the angular preset
 - [commitizen/cz-cli](https://github.com/commitizen/cz-cli) - The commitizen command line utility. ⭐
 - [streamich/git-cz](https://github.com/streamich/git-cz) - Semantic Git commits ⭐⭐
-- Note: for setup `cz-cli` with other plugins we shoud add a `.czrc` file in root folder `user-name` with path of plugin:
+- Note: for setup [cz-cli](https://github.com/commitizen/cz-cli) with other plugins we shoud add a `.czrc` file in root folder `user-name` with path of plugin:
 ``` json
 {
   "path": "git-cz"
