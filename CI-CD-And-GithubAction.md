@@ -86,4 +86,5 @@
 - [https://github.com/AntonioFalcaoJr/EDA.CleanArch.DDD.CQRS.EventSourcing](https://github.com/AntonioFalcaoJr/EDA.CleanArch.DDD.CQRS.EventSourcing/tree/release/.github/workflows)
 - [https://github.com/oskardudycz/EventSourcing.NetCore/blob/main/.github/workflows/build.dotnet.yml#L34](https://github.com/oskardudycz/EventSourcing.NetCore/blob/main/.github/workflows/build.dotnet.yml#L34)
 - [https://github.com/giraffe-fsharp/Giraffe](https://github.com/giraffe-fsharp/Giraffe)
-- [https://github.com/actions/starter-workflows](https://github.com/actions/starter-workflows) ⭐⭐
+- [https://github.com/actions/starter-workflows](https://github.com/actions/starter-workflows) 
+- [https://github.com/dotnet-architecture/eShopOnContainers](https://github.com/dotnet-architecture/eShopOnContainers/tree/dev/.github/workflows) ⭐⭐
