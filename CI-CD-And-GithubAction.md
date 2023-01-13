@@ -40,7 +40,7 @@
 - [Essential features of GitHub Actions - GitHub Action Docs](https://docs.github.com/en/actions/learn-github-actions/essential-features-of-github-actions)
 - [Variables - GitHub Action Docs](https://docs.github.com/en/actions/learn-github-actions/variables)
 - [About Workflows - GitHub Action Docs](https://docs.github.com/en/actions/using-workflows/about-workflows)
-- [Workflow syntax for GitHub Actions - - GitHub Action Docs](https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions)
+- [Workflow syntax for GitHub Actions - GitHub Action Docs](https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions)
 - [Reusing Workflows - GitHub Action Docs](https://docs.github.com/en/actions/using-workflows/reusing-workflows) ⭐
 - [.NET 💜 GitHub Actions: Intro to GitHub Actions for .NET](https://devblogs.microsoft.com/dotnet/dotnet-loves-github-actions/) ⭐⭐
 - [Github Actions: check steps status](https://stackoverflow.com/questions/57850553/github-actions-check-steps-status) ⭐
