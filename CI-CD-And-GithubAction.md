@@ -41,6 +41,8 @@
 - [Variables - GitHub Action Docs](https://docs.github.com/en/actions/learn-github-actions/variables)
 - [About Workflows - GitHub Action Docs](https://docs.github.com/en/actions/using-workflows/about-workflows)
 - [.NET 💜 GitHub Actions: Intro to GitHub Actions for .NET](https://devblogs.microsoft.com/dotnet/dotnet-loves-github-actions/) ⭐⭐
+- [Github Actions: check steps status](https://stackoverflow.com/questions/57850553/github-actions-check-steps-status) ⭐
+
 # Libraries
 - [https://github.com/docker/setup-qemu-action](https://github.com/docker/setup-qemu-action)
 - [https://github.com/docker/build-push-action](https://github.com/docker/build-push-action)
