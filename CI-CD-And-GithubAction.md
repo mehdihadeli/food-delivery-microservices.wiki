@@ -72,6 +72,7 @@
 - [https://github.com/compilerla/conventional-pre-commit](https://github.com/compilerla/conventional-pre-commit) ⭐
 - [https://github.com/lewagon/wait-on-check-action](https://github.com/lewagon/wait-on-check-action) ⭐
 - [https://github.com/actions/starter-workflows](https://github.com/actions/starter-workflows) ⭐⭐
+- [agilepathway/label-checker](https://github.com/agilepathway/label-checker)
 
 # Samples
 - [https://github.com/anuraj/MinimalApi](https://github.com/anuraj/MinimalApi/blob/main/.github/workflows/main.yml)
