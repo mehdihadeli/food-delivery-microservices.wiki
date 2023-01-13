@@ -34,10 +34,11 @@
 - [Conventional Commit Messages](https://gist.github.com/qoomon/5dfcdf8eec66a051ecd85625518cfd13) ⭐
 - [GitHub Actions for .NET Core NuGet packages](https://dusted.codes/github-actions-for-dotnet-core-nuget-packages) ⭐
 - [Conventional Commits: A Better Way](https://medium.com/neudesic-innovation/conventional-commits-a-better-way-78d6785c2e08) ⭐⭐
-- [Conventional Commits - Human and machine readable commit messages](https://hemdan.hashnode.dev/conventional-commits) ⭐⭐
+- [Conventional Commits - Human and machine-readable commit messages](https://hemdan.hashnode.dev/conventional-commits) ⭐⭐
 - [Steps Context - GitHub Actions Docs](https://docs.github.com/en/actions/learn-github-actions/contexts#steps-context)
 - [Expressions - GitHub Action Docs](https://docs.github.com/en/actions/learn-github-actions/expressions)
-- [Essential features of GitHub Actions](https://docs.github.com/en/actions/learn-github-actions/essential-features-of-github-actions)
+- [Essential features of GitHub Actions - GitHub Action Docs](https://docs.github.com/en/actions/learn-github-actions/essential-features-of-github-actions)
+- [Variables - GitHub Action Docs](https://docs.github.com/en/actions/learn-github-actions/variables)
 # Libraries
 - [https://github.com/docker/setup-qemu-action](https://github.com/docker/setup-qemu-action)
 - [https://github.com/docker/build-push-action](https://github.com/docker/build-push-action)
@@ -60,7 +61,6 @@
 - [https://github.com/aslafy-z/conventional-pr-title-action](https://github.com/aslafy-z/conventional-pr-title-action)
 - [https://github.com/actions/cache](https://github.com/actions/cache)
 - [https://github.com/compilerla/conventional-pre-commit](https://github.com/compilerla/conventional-pre-commit) ⭐
-
 
 # Samples
 - [https://github.com/anuraj/MinimalApi](https://github.com/anuraj/MinimalApi/blob/main/.github/workflows/main.yml)
