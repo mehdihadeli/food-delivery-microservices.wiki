@@ -83,6 +83,9 @@
 - [https://github.com/lewagon/wait-on-check-action](https://github.com/lewagon/wait-on-check-action) ⭐
 - [https://github.com/actions/starter-workflows](https://github.com/actions/starter-workflows) ⭐⭐
 - [agilepathway/label-checker](https://github.com/agilepathway/label-checker)
+- [Only run GitHub Actions step if not a pull request](https://stackoverflow.com/questions/66205887/only-run-github-actions-step-if-not-a-pull-request)
+- [How to get the current branch within Github Actions?](https://stackoverflow.com/questions/58033366/how-to-get-the-current-branch-within-github-actions)
+- [Publishing and installing a package with GitHub Actions](https://docs.github.com/en/packages/managing-github-packages-using-github-actions-workflows/publishing-and-installing-a-package-with-github-actions#upgrading-a-workflow-that-accesses-ghcrio) ⭐⭐
 
 # Samples
 - [https://github.com/anuraj/MinimalApi](https://github.com/anuraj/MinimalApi/blob/main/.github/workflows/main.yml)
