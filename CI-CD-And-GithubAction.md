@@ -46,6 +46,8 @@
 - [Github Actions: check steps status](https://stackoverflow.com/questions/57850553/github-actions-check-steps-status) ⭐
 - [Dependencies Between Workflows on Github Actions](https://stackoverflow.com/questions/58457140/dependencies-between-workflows-on-github-actions) ⭐
 - [7 advanced workflow automation features with GitHub Actions](https://github.blog/2021-11-18-7-advanced-workflow-automation-features-with-github-actions/) ⭐
+- [Storing workflow data as artifacts](https://docs.github.com/en/actions/using-workflows/storing-workflow-data-as-artifacts)
+
 # Libraries
 - [https://github.com/docker/setup-qemu-action](https://github.com/docker/setup-qemu-action)
 - [https://github.com/docker/build-push-action](https://github.com/docker/build-push-action)
