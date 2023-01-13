@@ -37,7 +37,7 @@
 - [Conventional Commits - Human and machine readable commit messages](https://hemdan.hashnode.dev/conventional-commits) ⭐⭐
 - [Steps Context - GitHub Actions Docs](https://docs.github.com/en/actions/learn-github-actions/contexts#steps-context)
 - [Expressions - GitHub Action Docs](https://docs.github.com/en/actions/learn-github-actions/expressions)
-
+- [Essential features of GitHub Actions](https://docs.github.com/en/actions/learn-github-actions/essential-features-of-github-actions)
 # Libraries
 - [https://github.com/docker/setup-qemu-action](https://github.com/docker/setup-qemu-action)
 - [https://github.com/docker/build-push-action](https://github.com/docker/build-push-action)
