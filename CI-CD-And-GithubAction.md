@@ -39,6 +39,8 @@
 - [Expressions - GitHub Action Docs](https://docs.github.com/en/actions/learn-github-actions/expressions)
 - [Essential features of GitHub Actions - GitHub Action Docs](https://docs.github.com/en/actions/learn-github-actions/essential-features-of-github-actions)
 - [Variables - GitHub Action Docs](https://docs.github.com/en/actions/learn-github-actions/variables)
+- [About Workflows - GitHub Action Docs](https://docs.github.com/en/actions/using-workflows/about-workflows)
+
 # Libraries
 - [https://github.com/docker/setup-qemu-action](https://github.com/docker/setup-qemu-action)
 - [https://github.com/docker/build-push-action](https://github.com/docker/build-push-action)
