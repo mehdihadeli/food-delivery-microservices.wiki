@@ -71,6 +71,7 @@
 - [https://github.com/actions/cache](https://github.com/actions/cache)
 - [https://github.com/compilerla/conventional-pre-commit](https://github.com/compilerla/conventional-pre-commit) ⭐
 - [https://github.com/lewagon/wait-on-check-action](https://github.com/lewagon/wait-on-check-action) ⭐
+- [https://github.com/actions/starter-workflows](https://github.com/actions/starter-workflows) ⭐⭐
 
 # Samples
 - [https://github.com/anuraj/MinimalApi](https://github.com/anuraj/MinimalApi/blob/main/.github/workflows/main.yml)
@@ -80,3 +81,4 @@
 - [https://github.com/AntonioFalcaoJr/EDA.CleanArch.DDD.CQRS.EventSourcing](https://github.com/AntonioFalcaoJr/EDA.CleanArch.DDD.CQRS.EventSourcing/tree/release/.github/workflows)
 - [https://github.com/oskardudycz/EventSourcing.NetCore/blob/main/.github/workflows/build.dotnet.yml#L34](https://github.com/oskardudycz/EventSourcing.NetCore/blob/main/.github/workflows/build.dotnet.yml#L34)
 - [https://github.com/giraffe-fsharp/Giraffe](https://github.com/giraffe-fsharp/Giraffe)
+- [https://github.com/actions/starter-workflows](https://github.com/actions/starter-workflows) ⭐⭐
