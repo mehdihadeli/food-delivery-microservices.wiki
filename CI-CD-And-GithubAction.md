@@ -35,7 +35,7 @@
 - [GitHub Actions for .NET Core NuGet packages](https://dusted.codes/github-actions-for-dotnet-core-nuget-packages) ⭐
 - [Conventional Commits: A Better Way](https://medium.com/neudesic-innovation/conventional-commits-a-better-way-78d6785c2e08) ⭐⭐
 - [Conventional Commits - Human and machine readable commit messages](https://hemdan.hashnode.dev/conventional-commits) ⭐⭐
-- [steps context - Githuv Actions Docs](https://docs.github.com/en/actions/learn-github-actions/contexts#steps-context)
+- [steps context - Github Actions Docs](https://docs.github.com/en/actions/learn-github-actions/contexts#steps-context)
 
 # Libraries
 - [https://github.com/docker/setup-qemu-action](https://github.com/docker/setup-qemu-action)
