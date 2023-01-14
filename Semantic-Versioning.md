@@ -9,6 +9,7 @@
 - [cycjimmy/semantic-release-action](https://github.com/cycjimmy/semantic-release-action) - GitHub Action for Semantic Release
 - [semantic-release/semantic-release](https://github.com/semantic-release/semantic-release) - Fully automated version management and package publishing
 - [semantic-release/exec](https://github.com/semantic-release/exec) - semantic-release plugin to execute custom shell commands
+- [versionize/versionize](https://github.com/versionize/versionize) - Automatic versioning and CHANGELOG generation, with semver and conventional commits for dotnet
 
 # Samples
 - [Gabrielpanga/dotnet-nuget-example](https://github.com/Gabrielpanga/dotnet-nuget-example)
