@@ -31,6 +31,7 @@
 - [Publishing and installing a package with GitHub Actions](https://docs.github.com/en/packages/managing-github-packages-using-github-actions-workflows/publishing-and-installing-a-package-with-github-actions#upgrading-a-workflow-that-accesses-ghcrio) ⭐⭐
 - [How to set up a dynamic CI/CD pipeline with GitHub Actions](https://timdeschryver.dev/blog/how-to-set-up-a-dynamic-ci-cd-pipeline-with-github-actions#dynamic-versions)
 - [Automating Releases of .NET SDKs using Semantic Release](https://medium.com/@gpanga/automating-releases-of-net-sdks-using-semantic-release-e3df46013876) ⭐⭐
+- [Simplified versioning and publishing for .NET libraries](https://medium.com/@michael.wolfenden/simplified-versioning-and-publishing-for-net-libraries-a28e5e740fa6) ⭐⭐
 
 ## Conventional Commits & Release Note
 - [Automatically generated release notes](https://docs.github.com/en/repositories/releasing-projects-on-github/automatically-generated-release-notes)
@@ -90,6 +91,8 @@
 - [https://github.com/actions/starter-workflows](https://github.com/actions/starter-workflows) ⭐⭐
 - [https://github.com/agilepathway/label-checker](https://github.com/agilepathway/label-checker)
 - [https://github.com/cycjimmy/semantic-release-action](https://github.com/cycjimmy/semantic-release-action) ⭐⭐
+- [https://github.com/dotnet/Nerdbank.GitVersioning](https://github.com/dotnet/Nerdbank.GitVersioning)
+- [https://github.com/GitTools/GitVersion](https://github.com/GitTools/GitVersion)
 
 # Samples
 - [https://github.com/anuraj/MinimalApi](https://github.com/anuraj/MinimalApi/blob/main/.github/workflows/main.yml)
