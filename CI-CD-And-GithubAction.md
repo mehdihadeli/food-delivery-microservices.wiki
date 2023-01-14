@@ -78,7 +78,6 @@
 - [https://github.com/google-github-actions/release-please-action](https://github.com/google-github-actions/release-please-action) ⭐
 - [https://github.com/bcoe/conventional-release-labels](https://github.com/bcoe/conventional-release-labels) ⭐
 - [https://github.com/release-drafter/release-drafter](https://github.com/release-drafter/release-drafter) ⭐⭐
-- [https://github.com/semantic-release/semantic-release](https://github.com/semantic-release/semantic-release) ⭐⭐
 - [https://github.com/github-tools/github-release-notes](https://github.com/github-tools/github-release-notes)
 - [https://github.com/actions/upload-artifact](https://github.com/actions/upload-artifact)
 - [https://github.com/amannn/action-semantic-pull-request](https://github.com/amannn/action-semantic-pull-request) ⭐
@@ -90,7 +89,9 @@
 - [https://github.com/lewagon/wait-on-check-action](https://github.com/lewagon/wait-on-check-action) ⭐
 - [https://github.com/actions/starter-workflows](https://github.com/actions/starter-workflows) ⭐⭐
 - [https://github.com/agilepathway/label-checker](https://github.com/agilepathway/label-checker)
+- [https://github.com/semantic-release/semantic-release](https://github.com/semantic-release/semantic-release) ⭐⭐
 - [https://github.com/cycjimmy/semantic-release-action](https://github.com/cycjimmy/semantic-release-action) ⭐⭐
+- [https://github.com/semantic-release/exec](https://github.com/semantic-release/exec) 
 - [https://github.com/dotnet/Nerdbank.GitVersioning](https://github.com/dotnet/Nerdbank.GitVersioning)
 - [https://github.com/GitTools/GitVersion](https://github.com/GitTools/GitVersion)
 
