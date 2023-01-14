@@ -1,6 +1,7 @@
 # Articles
 - [Simplified versioning and publishing for .NET libraries](https://medium.com/@michael.wolfenden/simplified-versioning-and-publishing-for-net-libraries-a28e5e740fa6) ⭐⭐
 - [Automating Releases of .NET SDKs using Semantic Release](https://medium.com/@gpanga/automating-releases-of-net-sdks-using-semantic-release-e3df46013876) ⭐
+- [Automatically version and release .Net Application](https://blog.antosubash.com/posts/automatic-version-and-release) ⭐⭐
 
 # Libraries
 - [GitTools/GitVersion](https://github.com/GitTools/GitVersion) - From git log to SemVer in no time
