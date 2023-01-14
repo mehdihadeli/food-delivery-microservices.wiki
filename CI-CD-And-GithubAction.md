@@ -28,6 +28,9 @@
 - [Deployment with GitHub Actions: The Bad and the Ugly](https://colinsalmcorner.com/deployment-with-github-actions/) ⭐⭐
 - [Building and testing .NET](https://docs.github.com/en/actions/automating-builds-and-tests/building-and-testing-net) ⭐⭐
 - [Pushing container images to GitHub Container Registry with GitHub Actions](https://dev.to/willvelida/pushing-container-images-to-github-container-registry-with-github-actions-1m6b)
+- [Publishing and installing a package with GitHub Actions](https://docs.github.com/en/packages/managing-github-packages-using-github-actions-workflows/publishing-and-installing-a-package-with-github-actions#upgrading-a-workflow-that-accesses-ghcrio) ⭐⭐
+- [How to set up a dynamic CI/CD pipeline with GitHub Actions](https://timdeschryver.dev/blog/how-to-set-up-a-dynamic-ci-cd-pipeline-with-github-actions#dynamic-versions)
+- [Automating Releases of .NET SDKs using Semantic Release](https://medium.com/@gpanga/automating-releases-of-net-sdks-using-semantic-release-e3df46013876) ⭐⭐
 
 ## Conventional Commits & Release Note
 - [Automatically generated release notes](https://docs.github.com/en/repositories/releasing-projects-on-github/automatically-generated-release-notes)
@@ -58,6 +61,8 @@
 - [About status checks - Gihub Action Docs](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/collaborating-on-repositories-with-code-quality-features/about-status-checks)
 - [Github Actions: check steps status](https://stackoverflow.com/questions/57850553/github-actions-check-steps-status) ⭐
 - [Dependencies Between Workflows on Github Actions](https://stackoverflow.com/questions/58457140/dependencies-between-workflows-on-github-actions) ⭐
+- [Only run GitHub Actions step if not a pull request](https://stackoverflow.com/questions/66205887/only-run-github-actions-step-if-not-a-pull-request)
+- [How to get the current branch within Github Actions?](https://stackoverflow.com/questions/58033366/how-to-get-the-current-branch-within-github-actions)
 
 # Libraries
 - [https://github.com/docker/setup-qemu-action](https://github.com/docker/setup-qemu-action)
@@ -83,11 +88,8 @@
 - [https://github.com/compilerla/conventional-pre-commit](https://github.com/compilerla/conventional-pre-commit) ⭐
 - [https://github.com/lewagon/wait-on-check-action](https://github.com/lewagon/wait-on-check-action) ⭐
 - [https://github.com/actions/starter-workflows](https://github.com/actions/starter-workflows) ⭐⭐
-- [agilepathway/label-checker](https://github.com/agilepathway/label-checker)
-- [Only run GitHub Actions step if not a pull request](https://stackoverflow.com/questions/66205887/only-run-github-actions-step-if-not-a-pull-request)
-- [How to get the current branch within Github Actions?](https://stackoverflow.com/questions/58033366/how-to-get-the-current-branch-within-github-actions)
-- [Publishing and installing a package with GitHub Actions](https://docs.github.com/en/packages/managing-github-packages-using-github-actions-workflows/publishing-and-installing-a-package-with-github-actions#upgrading-a-workflow-that-accesses-ghcrio) ⭐⭐
-
+- [https://github.com/agilepathway/label-checker](https://github.com/agilepathway/label-checker)
+- [https://github.com/cycjimmy/semantic-release-action](https://github.com/cycjimmy/semantic-release-action) ⭐⭐
 
 # Samples
 - [https://github.com/anuraj/MinimalApi](https://github.com/anuraj/MinimalApi/blob/main/.github/workflows/main.yml)
@@ -98,4 +100,5 @@
 - [https://github.com/oskardudycz/EventSourcing.NetCore/blob/main/.github/workflows/build.dotnet.yml#L34](https://github.com/oskardudycz/EventSourcing.NetCore/blob/main/.github/workflows/build.dotnet.yml#L34)
 - [https://github.com/giraffe-fsharp/Giraffe](https://github.com/giraffe-fsharp/Giraffe)
 - [https://github.com/actions/starter-workflows](https://github.com/actions/starter-workflows) 
+- [https://github.com/Gabrielpanga/dotnet-nuget-example](https://github.com/Gabrielpanga/dotnet-nuget-example/blob/main/.github/workflows/release.yml) ⭐
 - [https://github.com/dotnet-architecture/eShopOnContainers](https://github.com/dotnet-architecture/eShopOnContainers/tree/dev/.github/workflows) ⭐⭐
