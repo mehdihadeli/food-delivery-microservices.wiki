@@ -69,6 +69,7 @@
 - [Only run GitHub Actions step if not a pull request](https://stackoverflow.com/questions/66205887/only-run-github-actions-step-if-not-a-pull-request)
 - [How to get the current branch within Github Actions?](https://stackoverflow.com/questions/58033366/how-to-get-the-current-branch-within-github-actions)
 - [GitHub Actions: Deprecating save-state and set-output commands](https://github.blog/changelog/2022-10-11-github-actions-deprecating-save-state-and-set-output-commands/)
+- [While using Github Actions, I'm facing "Permission denied error" in running .sh file](https://stackoverflow.com/questions/72343466/while-using-github-actions-im-facing-permission-denied-error) ⭐
 
 # Libraries
 - [https://github.com/docker/setup-qemu-action](https://github.com/docker/setup-qemu-action)
