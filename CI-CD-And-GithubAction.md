@@ -55,6 +55,7 @@
 - [Variables - GitHub Action Docs](https://docs.github.com/en/actions/learn-github-actions/variables)
 - [About Workflows - GitHub Action Docs](https://docs.github.com/en/actions/using-workflows/about-workflows)
 - [Workflow syntax for GitHub Actions - GitHub Action Docs](https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions)
+- [Workflow commands for GitHub Actions - GitHub Action Docs](https://docs.github.com/en/actions/using-workflows/workflow-commands-for-github-actions) ⭐
 - [Reusing Workflows - GitHub Action Docs](https://docs.github.com/en/actions/using-workflows/reusing-workflows) ⭐
 - [Steps Context - GitHub Actions Docs](https://docs.github.com/en/actions/learn-github-actions/contexts#steps-context)
 - [Expressions - GitHub Action Docs](https://docs.github.com/en/actions/learn-github-actions/expressions)
@@ -67,6 +68,7 @@
 - [Dependencies Between Workflows on Github Actions](https://stackoverflow.com/questions/58457140/dependencies-between-workflows-on-github-actions) ⭐
 - [Only run GitHub Actions step if not a pull request](https://stackoverflow.com/questions/66205887/only-run-github-actions-step-if-not-a-pull-request)
 - [How to get the current branch within Github Actions?](https://stackoverflow.com/questions/58033366/how-to-get-the-current-branch-within-github-actions)
+- [GitHub Actions: Deprecating save-state and set-output commands](https://github.blog/changelog/2022-10-11-github-actions-deprecating-save-state-and-set-output-commands/)
 
 # Libraries
 - [https://github.com/docker/setup-qemu-action](https://github.com/docker/setup-qemu-action)
