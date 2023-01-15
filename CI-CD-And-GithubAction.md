@@ -100,6 +100,7 @@
 - [https://github.com/semantic-release/exec](https://github.com/semantic-release/exec) 
 - [https://github.com/dotnet/Nerdbank.GitVersioning](https://github.com/dotnet/Nerdbank.GitVersioning)
 - [https://github.com/GitTools/GitVersion](https://github.com/GitTools/GitVersion)
+- [https://github.com/cake-build/cake-action](https://github.com/cake-build/cake-action) ⭐
 
 # Samples
 - [https://github.com/anuraj/MinimalApi](https://github.com/anuraj/MinimalApi/blob/main/.github/workflows/main.yml)
