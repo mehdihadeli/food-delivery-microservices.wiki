@@ -114,3 +114,4 @@
 - [https://github.com/actions/starter-workflows](https://github.com/actions/starter-workflows) 
 - [https://github.com/Gabrielpanga/dotnet-nuget-example](https://github.com/Gabrielpanga/dotnet-nuget-example/blob/main/.github/workflows/release.yml) ⭐
 - [https://github.com/dotnet-architecture/eShopOnContainers](https://github.com/dotnet-architecture/eShopOnContainers/tree/dev/.github/workflows) ⭐⭐
+- [https://github.com/Gabrielpanga/dotnet-nuget-example](https://github.com/Gabrielpanga/dotnet-nuget-example/blob/main/.github/workflows/release.yml) ⭐⭐
