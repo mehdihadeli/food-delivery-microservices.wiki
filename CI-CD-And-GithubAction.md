@@ -97,6 +97,8 @@
 - [https://github.com/actions/starter-workflows](https://github.com/actions/starter-workflows) ⭐⭐
 - [https://github.com/agilepathway/label-checker](https://github.com/agilepathway/label-checker)
 - [https://github.com/semantic-release/semantic-release](https://github.com/semantic-release/semantic-release) ⭐⭐
+- [https://github.com/semantic-release/git](https://github.com/semantic-release/git)
+- [https://github.com/semantic-release/exec](https://github.com/semantic-release/exec)
 - [https://github.com/cycjimmy/semantic-release-action](https://github.com/cycjimmy/semantic-release-action) ⭐⭐
 - [https://github.com/semantic-release/exec](https://github.com/semantic-release/exec) 
 - [https://github.com/dotnet/Nerdbank.GitVersioning](https://github.com/dotnet/Nerdbank.GitVersioning)
