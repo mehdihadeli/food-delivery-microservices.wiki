@@ -60,6 +60,7 @@
 - [Steps Context - GitHub Actions Docs](https://docs.github.com/en/actions/learn-github-actions/contexts#steps-context)
 - [Expressions - GitHub Action Docs](https://docs.github.com/en/actions/learn-github-actions/expressions)
 - [Essential features of GitHub Actions - GitHub Action Docs](https://docs.github.com/en/actions/learn-github-actions/essential-features-of-github-actions)
+- [Assigning permissions to jobs - GitHub Actions Docs](https://docs.github.com/en/actions/using-jobs/assigning-permissions-to-jobs) ⭐
 - [Storing workflow data as artifacts](https://docs.github.com/en/actions/using-workflows/storing-workflow-data-as-artifacts) ⭐
 - [How to auto-reject a pull request if tests are failing (Github actions)](https://stackoverflow.com/questions/58654530/how-to-auto-reject-a-pull-request-if-tests-are-failing-github-actions)
 - [Managing a branch protection rule](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/defining-the-mergeability-of-pull-requests/managing-a-branch-protection-rule)
