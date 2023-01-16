@@ -71,6 +71,7 @@
 - [How to get the current branch within Github Actions?](https://stackoverflow.com/questions/58033366/how-to-get-the-current-branch-within-github-actions)
 - [GitHub Actions: Deprecating save-state and set-output commands](https://github.blog/changelog/2022-10-11-github-actions-deprecating-save-state-and-set-output-commands/)
 - [While using Github Actions, I'm facing "Permission denied error" in running .sh file](https://stackoverflow.com/questions/72343466/while-using-github-actions-im-facing-permission-denied-error) ⭐
+- [Series: Creating my first GitHub app with Probot](https://andrewlock.net/series/creating-my-first-github-app-with-probot/) ⭐
 
 # Libraries
 - [https://github.com/docker/setup-qemu-action](https://github.com/docker/setup-qemu-action)
