@@ -48,7 +48,7 @@
 - [Conventional Commits: A Better Way](https://medium.com/neudesic-innovation/conventional-commits-a-better-way-78d6785c2e08) ⭐⭐
 - [Conventional Commits - Human and machine-readable commit messages](https://hemdan.hashnode.dev/conventional-commits) ⭐⭐
 - [Basic guide to Semantic Release](https://thecodinganalyst.github.io/knowledgebase/Basic-guide-to-Semantic-Release/) ⭐⭐
-
+- [Release workflow guide](https://github.com/semantic-release/semantic-release/blob/master/docs/recipes/release-workflow/README.md) ⭐⭐⭐
 ## GitHub Action Instructions
 - [fromJSON](https://docs.github.com/en/actions/learn-github-actions/expressions#fromjson)
 - [tojson](https://docs.github.com/en/actions/learn-github-actions/expressions#tojson)
