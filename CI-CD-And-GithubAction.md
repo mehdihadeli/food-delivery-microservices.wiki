@@ -118,3 +118,11 @@
 - [https://github.com/Gabrielpanga/dotnet-nuget-example](https://github.com/Gabrielpanga/dotnet-nuget-example/blob/main/.github/workflows/release.yml) ⭐
 - [https://github.com/dotnet-architecture/eShopOnContainers](https://github.com/dotnet-architecture/eShopOnContainers/tree/dev/.github/workflows) ⭐⭐
 - [https://github.com/Gabrielpanga/dotnet-nuget-example](https://github.com/Gabrielpanga/dotnet-nuget-example/blob/main/.github/workflows/release.yml) ⭐⭐
+
+## Probot & Gihub App
+
+- [Series: Creating my first GitHub app with Probot](https://andrewlock.net/series/creating-my-first-github-app-with-probot/) ⭐
+- [Probot App Module](https://probot.github.io/docs/hello-world/) 
+- [Probot Webhooks](https://probot.github.io/docs/webhooks/)
+- [Probot Simulate Webhooks](https://probot.github.io/docs/simulating-webhooks/) ⭐
+- [Probot Development](https://probot.github.io/docs/development/)
