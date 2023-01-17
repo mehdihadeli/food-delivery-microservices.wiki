@@ -23,6 +23,8 @@
 - [Optimising ASP.NET Core apps in Docker - avoiding manually copying csproj files](https://andrewlock.net/optimising-asp-net-core-apps-in-docker-avoiding-manually-copying-csproj-files/) ⭐
 - [Exploring the .NET Core Docker files: dotnet vs aspnetcore vs aspnetcore-build](https://andrewlock.net/exploring-the-net-core-docker-files-dotnet-vs-aspnetcore-vs-aspnetcore-build/) ⭐
 - [Exploring the .NET Core 2.1 Docker files (updated): dotnet:runtime vs aspnetcore-runtime vs sdk](https://andrewlock.net/exploring-the-net-core-2-1-docker-files-dotnet-runtime-vs-aspnetcore-runtime-vs-sdk/) ⭐
+- [Creating a generalised Docker image for building ASP.NET Core apps using ONBUILD](https://andrewlock.net/creating-a-generalised-docker-image-for-building-asp-net-core-apps-using-onbuild/) ⭐
+
 # Samples
 - [https://github.com/twzhangyang/RestAirline/tree/master/docker-compose](https://github.com/twzhangyang/RestAirline/tree/master/docker-compose)
 - [https://github.com/oskardudycz/EventSourcing.NetCore/docker-compose](https://github.com/oskardudycz/EventSourcing.NetCore/blob/main/Sample/ECommerce/docker/docker-compose.yml)
