@@ -32,7 +32,7 @@
 - [How to set up a dynamic CI/CD pipeline with GitHub Actions](https://timdeschryver.dev/blog/how-to-set-up-a-dynamic-ci-cd-pipeline-with-github-actions#dynamic-versions)
 - [Automating Releases of .NET SDKs using Semantic Release](https://medium.com/@gpanga/automating-releases-of-net-sdks-using-semantic-release-e3df46013876) ⭐⭐
 - [Simplified versioning and publishing for .NET libraries](https://medium.com/@michael.wolfenden/simplified-versioning-and-publishing-for-net-libraries-a28e5e740fa6) ⭐⭐
-- [Automatically version and release .Net Application](https://blog.antosubash.com/posts/automatic-version-and-release) ⭐⭐
+- [Automatically version and release .Net Application](https://blog.antosubash.com/posts/automatic-version-and-release) ⭐
 - [How to use Github actions to build & deploy Github nuget packages](https://garywoodfine.com/how-to-use-github-actions-to-build-deploy-github-nuget-packages/) ⭐
 
 ## Conventional Commits & Release Note
