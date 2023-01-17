@@ -1,4 +1,5 @@
 # Articles
+- [Validate against a baseline package version](https://learn.microsoft.com/en-us/dotnet/fundamentals/package-validation/baseline-version-validator?WT.mc_id=DT-MVP-5003978)
 - [Detecting breaking changes between two versions of a NuGet package at packaging time](https://www.meziantou.net/detecting-breaking-changes-between-two-versions-of-a-nuget-package-at-packaging.htm)
 
 # Notes
