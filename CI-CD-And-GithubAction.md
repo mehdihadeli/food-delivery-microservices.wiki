@@ -49,6 +49,8 @@
 - [Conventional Commits - Human and machine-readable commit messages](https://hemdan.hashnode.dev/conventional-commits) ⭐⭐
 - [Basic guide to Semantic Release](https://thecodinganalyst.github.io/knowledgebase/Basic-guide-to-Semantic-Release/) ⭐⭐
 - [Release workflow guide](https://github.com/semantic-release/semantic-release/blob/master/docs/recipes/release-workflow/README.md) ⭐⭐⭐
+- [semantic release yaml config](https://gist.github.com/ujlbu4/15a305f2e53cb487c39c9484e660903a) ⭐⭐⭐
+
 ## GitHub Action Instructions
 - [fromJSON](https://docs.github.com/en/actions/learn-github-actions/expressions#fromjson)
 - [tojson](https://docs.github.com/en/actions/learn-github-actions/expressions#tojson)
@@ -120,6 +122,7 @@
 - [https://github.com/dotnet-architecture/eShopOnContainers](https://github.com/dotnet-architecture/eShopOnContainers/tree/dev/.github/workflows) ⭐⭐
 - [https://github.com/Gabrielpanga/dotnet-nuget-example](https://github.com/Gabrielpanga/dotnet-nuget-example/blob/main/.github/workflows/release.yml) ⭐⭐
 - [semantic-release/semantic-release](https://github.com/semantic-release/semantic-release) ⭐⭐
+- [semantic release yaml config](https://gist.github.com/ujlbu4/15a305f2e53cb487c39c9484e660903a) ⭐⭐⭐
 ## Probot & Gihub App
 
 - [Series: Creating my first GitHub app with Probot](https://andrewlock.net/series/creating-my-first-github-app-with-probot/) ⭐
