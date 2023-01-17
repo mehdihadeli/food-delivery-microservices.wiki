@@ -100,6 +100,7 @@
 - [https://github.com/semantic-release/semantic-release](https://github.com/semantic-release/semantic-release) ⭐⭐
 - [https://github.com/semantic-release/git](https://github.com/semantic-release/git)
 - [https://github.com/semantic-release/exec](https://github.com/semantic-release/exec)
+- [https://github.com/semantic-release/release-notes-generator](https://github.com/semantic-release/release-notes-generator)
 - [https://github.com/cycjimmy/semantic-release-action](https://github.com/cycjimmy/semantic-release-action) ⭐⭐
 - [https://github.com/semantic-release/exec](https://github.com/semantic-release/exec) 
 - [https://github.com/dotnet/Nerdbank.GitVersioning](https://github.com/dotnet/Nerdbank.GitVersioning)
