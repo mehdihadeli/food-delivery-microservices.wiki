@@ -106,7 +106,7 @@
 - [https://github.com/dotnet/Nerdbank.GitVersioning](https://github.com/dotnet/Nerdbank.GitVersioning)
 - [https://github.com/GitTools/GitVersion](https://github.com/GitTools/GitVersion)
 - [https://github.com/cake-build/cake-action](https://github.com/cake-build/cake-action) ⭐
-
+- [https://github.com/conventional-changelog/conventional-changelog](https://github.com/conventional-changelog/conventional-changelog) ⭐⭐
 # Samples
 - [https://github.com/anuraj/MinimalApi](https://github.com/anuraj/MinimalApi/blob/main/.github/workflows/main.yml)
 - [https://github.com/joaopgrassi/dockercompose-azdevops](https://github.com/joaopgrassi/dockercompose-azdevops/blob/main/az-devops/blogapp-pipeline.yaml)
