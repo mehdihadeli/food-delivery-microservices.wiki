@@ -1,3 +1,4 @@
+# Articles
 - [Using Type.GetType with .NET Core / Dynamically Loading .NET Standard Assemblies in .NET Core](https://jeremybytes.blogspot.com/2020/01/using-typegettype-with-net-core.html)
 - [Get All Types in an Assembly](https://haacked.com/archive/2012/07/23/get-all-types-in-an-assembly.aspx/) ⭐
 - [Getting Assemblies Is Harder Than You Think In C#](https://dotnetcoretutorials.com/2020/07/03/getting-assemblies-is-harder-than-you-think-in-c/) ⭐⭐
@@ -26,6 +27,8 @@ to the app domain?](https://stackoverflow.com/questions/2384592/is-there-a-way-t
 - [Understanding How Assemblies Load in C# .NET](https://michaelscodingspot.com/assemblies-load-in-dotnet/) ⭐⭐
 - [How the Runtime Locates Assemblies](https://learn.microsoft.com/en-us/dotnet/framework/deployment/how-the-runtime-locates-assemblies) ⭐
 - [Issue: Problem with loading AppDomiain.CurrentDomain.GetAllAsseblies() in Xunit](https://github.com/xunit/xunit/issues/2642) ⭐⭐
+
+# Notes
 - Note: `AppDomain` contains [loaded assemblies](https://learn.microsoft.com/en-us/dotnet/framework/deployment/best-practices-for-assembly-loading) by using [AssemblyLoadContext.Default](https://learn.microsoft.com/en-us/dotnet/api/system.runtime.loader.assemblyloadcontext?view=net-7.0), but if AppDomain assemblies have a reference to other assemblies they are lazy, and it loads just needed assemblies.
 - Notes: Assemblies are lazy loaded, this means they load just assemblies they need (for example in startup). So using `AppDomain.GetAssemblies()` is not reliable (it is possible to get `ReflectionTypeLoadException`, because some dependent type assembly are lazy and not loaded yet) but sometimes it works, and we are lucky.
 - Note: in [Xunit](https://github.com/xunit/xunit/issues/2642) and with `dotnet test` runner instead of loading just needed assemblies lazily, it loads all DLLs in the bin (`shadow copy`) but in the rider test runner it works fine, and it just loads needed assemblies to AppDomain, with this side effect and using `AppDomiain.CurrentDomain.GetAllAsseblies()` we have more assemblies and that is possible some of their internal dependencies not loaded in the startup (not touched yet), and it is possible to get `ReflectionTypeLoadException`. Because reference assemblies have some [lazy references assemblies](https://www.davidguida.net/how-to-find-all-application-assemblies), this means that if we call it during bootstrap, and we haven’t touched at least one type per Assembly, their referenced assembly will not load until they are used (by calling a method on these reference assemblies). 
