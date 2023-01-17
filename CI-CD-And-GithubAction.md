@@ -50,6 +50,7 @@
 - [Basic guide to Semantic Release](https://thecodinganalyst.github.io/knowledgebase/Basic-guide-to-Semantic-Release/) ⭐⭐
 - [Release workflow guide](https://github.com/semantic-release/semantic-release/blob/master/docs/recipes/release-workflow/README.md) ⭐⭐⭐
 - [semantic release yaml config](https://gist.github.com/ujlbu4/15a305f2e53cb487c39c9484e660903a) ⭐⭐⭐
+- [Yaml format for semantic-release](https://github.com/semantic-release/semantic-release/discussions/2522)
 
 ## GitHub Action Instructions
 - [fromJSON](https://docs.github.com/en/actions/learn-github-actions/expressions#fromjson)
