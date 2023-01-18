@@ -78,6 +78,7 @@
 - [Series: Creating my first GitHub app with Probot](https://andrewlock.net/series/creating-my-first-github-app-with-probot/) ⭐
 
 # Libraries
+- [https://github.com/rhysd/actionlint](https://github.com/rhysd/actionlint) ⭐⭐⭐
 - [https://github.com/docker/setup-qemu-action](https://github.com/docker/setup-qemu-action)
 - [https://github.com/docker/build-push-action](https://github.com/docker/build-push-action)
 - [https://github.com/actions/runner-images](https://github.com/actions/runner-images)
