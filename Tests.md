@@ -24,7 +24,7 @@
 - [CLEANUP CODE FOR CLEANING UP QUEUES AND EXCHANGES ON RABBITMQ](https://www.planetgeek.ch/2015/08/31/cleanup-code-for-cleaning-up-queues-and-exchanges-on-rabbitmq/)
 - [A C# .NET Client Proxy For The RabbitMQ Management API](http://mikehadlow.blogspot.com/2012/11/a-c-net-client-proxy-for-rabbitmq.html)
 - [dotnet test](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-test?tabs=netcore21#filter-option-details)
-
+- [Prevent generating negative numbers with auto bogus](https://github.com/nickdodd79/AutoBogus/issues/99)
 ## Xunit
 - [What xunit NuGet Packages Should I Use?](https://xunit.net/docs/nuget-packages) ⭐⭐
 - [Quick introduction to xUnit.net](https://www.meziantou.net/quick-introduction-to-xunitdotnet.htm) ⭐⭐
