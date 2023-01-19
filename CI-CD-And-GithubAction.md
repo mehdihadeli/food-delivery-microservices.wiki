@@ -68,6 +68,7 @@
 - [Events that trigger workflows - GitHub Actions Docs](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows) ⭐⭐
 - [`workflow_dispatch` Trigger](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#workflow_dispatch) ⭐⭐
 - [`on.workflow_dispatch`](https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#onworkflow_dispatchinputs) ⭐⭐
+- [workflow_dispatch `Providing inputs`](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#providing-inputs) ⭐⭐
 - [`workflow_call` Trigger](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#workflow_call) ⭐⭐
 - [`onworkflow_call`](https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#onworkflow_call) ⭐⭐
 - [Reusing workflows](https://docs.github.com/en/actions/using-workflows/reusing-workflows) ⭐⭐
