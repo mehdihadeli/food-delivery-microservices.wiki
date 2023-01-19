@@ -67,6 +67,7 @@
 - [Assigning permissions to jobs - GitHub Actions Docs](https://docs.github.com/en/actions/using-jobs/assigning-permissions-to-jobs) ⭐
 - [Events that trigger workflows - GitHub Actions Docs](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows) ⭐⭐
 - [`workflow_dispatch` Trigger](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#workflow_dispatch) ⭐⭐
+- [`workflow_call` Trigger](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#workflow_call) ⭐⭐
 - [`workflow_run` Trigger](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#workflow_run) ⭐⭐
 - [Manually running a workflow](https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-workflow) ⭐⭐
 - [Storing workflow data as artifacts](https://docs.github.com/en/actions/using-workflows/storing-workflow-data-as-artifacts) ⭐
