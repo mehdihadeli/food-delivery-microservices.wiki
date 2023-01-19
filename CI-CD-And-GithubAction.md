@@ -66,7 +66,7 @@
 - [Essential features of GitHub Actions - GitHub Action Docs](https://docs.github.com/en/actions/learn-github-actions/essential-features-of-github-actions)
 - [Assigning permissions to jobs - GitHub Actions Docs](https://docs.github.com/en/actions/using-jobs/assigning-permissions-to-jobs) ⭐
 - [Events that trigger workflows - GitHub Actions Docs](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows) ⭐⭐
-- [`push` Event Trigger](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#push)
+- [`push` Event Trigger](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#push) ⭐⭐
 - [`workflow_dispatch` Event Trigger](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#workflow_dispatch) ⭐⭐
 - [`on.workflow_dispatch`](https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#onworkflow_dispatchinputs) ⭐⭐
 - [workflow_dispatch `Providing inputs`](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#providing-inputs) ⭐⭐
