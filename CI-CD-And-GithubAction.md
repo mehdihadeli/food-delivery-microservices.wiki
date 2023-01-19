@@ -66,13 +66,14 @@
 - [Essential features of GitHub Actions - GitHub Action Docs](https://docs.github.com/en/actions/learn-github-actions/essential-features-of-github-actions)
 - [Assigning permissions to jobs - GitHub Actions Docs](https://docs.github.com/en/actions/using-jobs/assigning-permissions-to-jobs) ⭐
 - [Events that trigger workflows - GitHub Actions Docs](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows) ⭐⭐
-- [`workflow_dispatch` Trigger](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#workflow_dispatch) ⭐⭐
+- [`push` Event Trigger](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#push)
+- [`workflow_dispatch` Event Trigger](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#workflow_dispatch) ⭐⭐
 - [`on.workflow_dispatch`](https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#onworkflow_dispatchinputs) ⭐⭐
 - [workflow_dispatch `Providing inputs`](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#providing-inputs) ⭐⭐
-- [`workflow_call` Trigger](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#workflow_call) ⭐⭐
+- [`workflow_call` Event Trigger](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#workflow_call) ⭐⭐
 - [`onworkflow_call`](https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#onworkflow_call) ⭐⭐
 - [Reusing workflows](https://docs.github.com/en/actions/using-workflows/reusing-workflows) ⭐⭐
-- [`workflow_run` Trigger](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#workflow_run) ⭐⭐
+- [`workflow_run` Event Trigger](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#workflow_run) ⭐⭐
 - [`on.workflow_run`](https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#onworkflow_runbranchesbranches-ignore) ⭐⭐
 - [Manually running a workflow](https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-workflow) ⭐⭐
 - [`inputs` context](https://docs.github.com/en/actions/learn-github-actions/contexts#inputs-context) ⭐
