@@ -74,6 +74,7 @@
 - [`workflow_run` Trigger](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#workflow_run) ⭐⭐
 - [`on.workflow_run`](https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#onworkflow_runbranchesbranches-ignore) ⭐⭐
 - [Manually running a workflow](https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-workflow) ⭐⭐
+- [`inputs` context](https://docs.github.com/en/actions/learn-github-actions/contexts#inputs-context) ⭐
 - [`jobs.<job_id>.with`](https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#jobsjob_idwith) ⭐
 - [Storing workflow data as artifacts](https://docs.github.com/en/actions/using-workflows/storing-workflow-data-as-artifacts) ⭐
 - [`jobs.<job_id>.outputs`](https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#jobsjob_idoutputs) ⭐
