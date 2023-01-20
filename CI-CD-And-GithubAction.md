@@ -91,6 +91,7 @@
 - [`steps` context](https://docs.github.com/en/actions/learn-github-actions/contexts#steps-context) ⭐
 - [`jobs` context](https://docs.github.com/en/actions/learn-github-actions/contexts#jobs-context) ⭐
 - [`job` context](https://docs.github.com/en/actions/learn-github-actions/contexts#job-context) 
+- [`jobs.<job_id>.if`](https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#jobsjob_idif) ⭐
 - [`Setting` an `environment variable`](https://docs.github.com/en/actions/using-workflows/workflow-commands-for-github-actions#setting-an-environment-variable) ⭐
 - [`Setting` an `output parameter`](https://docs.github.com/en/actions/using-workflows/workflow-commands-for-github-actions#setting-an-output-parameter) ⭐
 - [How to auto-reject a pull request if tests are failing (Github actions)](https://stackoverflow.com/questions/58654530/how-to-auto-reject-a-pull-request-if-tests-are-failing-github-actions)
