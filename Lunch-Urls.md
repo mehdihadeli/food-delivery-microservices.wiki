@@ -4,3 +4,4 @@
 - [.NET Watch Launch Setting Profile For ASP.NET Core](https://khalidabuhakmeh.com/dotnet-watch-launchsetting-for-aspnet-core) ⭐
 - [Developing ASP.NET Core apps in Docker - Live Recompilation](https://tymisko.hashnode.dev/developing-aspnet-core-apps-in-docker-live-recompilation) ⭐
 - [Using .NET Core launchSettings.json to run/debug apps in Rider](https://blog.jetbrains.com/dotnet/2018/11/08/using-net-core-launchsettings-json-rundebug-apps-rider/)
+- [`dotnet run`](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-run#workload-manifest-downloads)
