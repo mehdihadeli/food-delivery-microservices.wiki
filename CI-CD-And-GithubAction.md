@@ -77,6 +77,7 @@
 - [workflow_dispatch `Providing inputs`](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#providing-inputs) ⭐⭐
 - [`workflow_call` Event Trigger](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#workflow_call) ⭐⭐
 - [`onworkflow_call`](https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#onworkflow_call) ⭐⭐
+- [Calling a reusable workflow](https://docs.github.com/en/actions/using-workflows/reusing-workflows#calling-a-reusable-workflow) ⭐⭐
 - [Reusing workflows](https://docs.github.com/en/actions/using-workflows/reusing-workflows) ⭐⭐
 - [`workflow_run` Event Trigger](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#workflow_run) ⭐⭐
 - [`on.workflow_run`](https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#onworkflow_runbranchesbranches-ignore) ⭐⭐
