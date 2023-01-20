@@ -83,6 +83,7 @@
 - [`jobs.<job_id>.needs`](https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#jobsjob_idneeds) ⭐
 - [Context availability](https://docs.github.com/en/actions/learn-github-actions/contexts#context-availability) ⭐
 - [`jobs.<job_id>.permissions`](https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#jobsjob_idpermissions) ⭐
+- [`github` context](https://docs.github.com/en/actions/learn-github-actions/contexts#github-context) ⭐
 - [`vars` context](https://docs.github.com/en/actions/learn-github-actions/contexts#vars-context) ⭐
 - [`env` context](https://docs.github.com/en/actions/learn-github-actions/contexts#env-context) ⭐
 - [`steps` context](https://docs.github.com/en/actions/learn-github-actions/contexts#steps-context) ⭐
