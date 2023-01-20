@@ -1,2 +1,3 @@
 - [5 ways to set the URLs for an ASP.NET Core app](https://andrewlock.net/5-ways-to-set-the-urls-for-an-aspnetcore-app/) ⭐⭐
 - [How to get ASP.NET Core server URLs](https://swimburger.net/blog/dotnet/how-to-get-aspdotnet-core-server-urls) ⭐⭐
+- [How to get the full public URL of ASP.NET Core](https://swimburger.net/blog/dotnet/how-to-get-the-full-public-url-of-aspdotnet-core)
