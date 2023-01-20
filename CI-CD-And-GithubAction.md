@@ -56,7 +56,7 @@
 ## GitHub Action Instructions
 - [fromJSON](https://docs.github.com/en/actions/learn-github-actions/expressions#fromjson)
 - [tojson](https://docs.github.com/en/actions/learn-github-actions/expressions#tojson)
-- [Variables - GitHub Action Docs](https://docs.github.com/en/actions/learn-github-actions/variables)
+- [Variables - GitHub Action Docs](https://docs.github.com/en/actions/learn-github-actions/variables) ⭐⭐
 - [About Workflows - GitHub Action Docs](https://docs.github.com/en/actions/using-workflows/about-workflows)
 - [Workflow syntax for GitHub Actions - GitHub Action Docs](https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions)
 - [Workflow commands for GitHub Actions - GitHub Action Docs](https://docs.github.com/en/actions/using-workflows/workflow-commands-for-github-actions) ⭐
