@@ -147,6 +147,7 @@
 - [https://github.com/GitTools/GitVersion](https://github.com/GitTools/GitVersion)
 - [https://github.com/cake-build/cake-action](https://github.com/cake-build/cake-action) ⭐
 - [https://github.com/conventional-changelog/conventional-changelog](https://github.com/conventional-changelog/conventional-changelog) ⭐⭐
+
 # Samples
 - [https://github.com/anuraj/MinimalApi](https://github.com/anuraj/MinimalApi/blob/main/.github/workflows/main.yml)
 - [https://github.com/joaopgrassi/dockercompose-azdevops](https://github.com/joaopgrassi/dockercompose-azdevops/blob/main/az-devops/blogapp-pipeline.yaml)
@@ -160,6 +161,8 @@
 - [https://github.com/Gabrielpanga/dotnet-nuget-example](https://github.com/Gabrielpanga/dotnet-nuget-example/blob/main/.github/workflows/release.yml) ⭐⭐
 - [semantic-release/semantic-release](https://github.com/semantic-release/semantic-release) ⭐⭐
 - [semantic release yaml config](https://gist.github.com/ujlbu4/15a305f2e53cb487c39c9484e660903a) ⭐⭐⭐
+- [https://github.com/10thmagnitude/TailwindTraders-Website/blob/main/.github/workflows/app-end-to-end.yaml](https://github.com/10thmagnitude/TailwindTraders-Website/blob/main/.github/workflows/app-end-to-end.yaml) ⭐⭐
+
 ## Probot & Gihub App
 
 - [Series: Creating my first GitHub app with Probot](https://andrewlock.net/series/creating-my-first-github-app-with-probot/) ⭐
