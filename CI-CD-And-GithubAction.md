@@ -87,6 +87,7 @@
 - [`vars` context](https://docs.github.com/en/actions/learn-github-actions/contexts#vars-context) ⭐
 - [`env` context](https://docs.github.com/en/actions/learn-github-actions/contexts#env-context) ⭐
 - [`steps` context](https://docs.github.com/en/actions/learn-github-actions/contexts#steps-context) ⭐
+- [`Setting` an `environment variable`](https://docs.github.com/en/actions/using-workflows/workflow-commands-for-github-actions#setting-an-environment-variable) ⭐
 - [How to auto-reject a pull request if tests are failing (Github actions)](https://stackoverflow.com/questions/58654530/how-to-auto-reject-a-pull-request-if-tests-are-failing-github-actions)
 - [Managing a branch protection rule](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/defining-the-mergeability-of-pull-requests/managing-a-branch-protection-rule)
 - [About status checks - Gihub Action Docs](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/collaborating-on-repositories-with-code-quality-features/about-status-checks)
