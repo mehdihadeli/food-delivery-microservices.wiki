@@ -40,6 +40,7 @@
 - [Choose environment from branch in GitHub action](https://www.codewrecks.com/post/github/choose-environment-from-branch/) ⭐⭐
 - [How to set workflow env variables depending on branch](https://stackoverflow.com/questions/63117454/how-to-set-workflow-env-variables-depending-on-branch) ⭐
 - [7 GITHUB ACTIONS TRICKS I WISH I KNEW BEFORE I STARTED](https://yonatankra.com/7-github-actions-tricks-i-wish-i-knew-before-i-started/) ⭐⭐
+- [Defining outputs for jobs](https://docs.github.com/en/actions/using-jobs/defining-outputs-for-jobs) ⭐
 
 ## Conventional Commits & Release Note
 - [Automatically generated release notes](https://docs.github.com/en/repositories/releasing-projects-on-github/automatically-generated-release-notes)
