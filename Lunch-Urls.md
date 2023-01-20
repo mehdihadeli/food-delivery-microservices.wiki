@@ -2,3 +2,4 @@
 - [How to get ASP.NET Core server URLs](https://swimburger.net/blog/dotnet/how-to-get-aspdotnet-core-server-urls) ⭐⭐
 - [How to get the full public URL of ASP.NET Core](https://swimburger.net/blog/dotnet/how-to-get-the-full-public-url-of-aspdotnet-core)
 - [.NET Watch Launch Setting Profile For ASP.NET Core](https://khalidabuhakmeh.com/dotnet-watch-launchsetting-for-aspnet-core) ⭐
+- [Developing ASP.NET Core apps in Docker - Live Recompilation](https://tymisko.hashnode.dev/developing-aspnet-core-apps-in-docker-live-recompilation) ⭐
