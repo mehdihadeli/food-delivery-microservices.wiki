@@ -83,7 +83,7 @@
 - [Storing workflow data as artifacts](https://docs.github.com/en/actions/using-workflows/storing-workflow-data-as-artifacts) ⭐
 - [`jobs.<job_id>.outputs`](https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#jobsjob_idoutputs) ⭐
 - [`jobs.<job_id>.needs`](https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#jobsjob_idneeds) ⭐
-- [Context availability](https://docs.github.com/en/actions/learn-github-actions/contexts#context-availability) ⭐
+- [Context `availability`](https://docs.github.com/en/actions/learn-github-actions/contexts#context-availability) ⭐⭐⭐
 - [`jobs.<job_id>.permissions`](https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#jobsjob_idpermissions) ⭐
 - [`github` context](https://docs.github.com/en/actions/learn-github-actions/contexts#github-context) ⭐
 - [`vars` context](https://docs.github.com/en/actions/learn-github-actions/contexts#vars-context) ⭐
