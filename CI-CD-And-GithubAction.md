@@ -162,7 +162,7 @@
 - [semantic-release/semantic-release](https://github.com/semantic-release/semantic-release) ⭐⭐
 - [semantic release yaml config](https://gist.github.com/ujlbu4/15a305f2e53cb487c39c9484e660903a) ⭐⭐⭐
 - [https://github.com/10thmagnitude/TailwindTraders-Website/blob/main/.github/workflows/app-end-to-end.yaml](https://github.com/10thmagnitude/TailwindTraders-Website/blob/main/.github/workflows/app-end-to-end.yaml) ⭐⭐
-
+- [https://github.com/colindembovsky/dotnet-actions-v-pipelines](https://github.com/colindembovsky/dotnet-actions-v-pipelines) ⭐⭐
 ## Probot & Gihub App
 
 - [Series: Creating my first GitHub app with Probot](https://andrewlock.net/series/creating-my-first-github-app-with-probot/) ⭐
