@@ -1,0 +1,1 @@
+- [How to validate business logic](https://event-driven.io/en/how_to_validate_business_logic/)
