@@ -141,6 +141,7 @@
 - [https://github.com/semantic-release/semantic-release](https://github.com/semantic-release/semantic-release) ⭐⭐
 - [https://github.com/semantic-release/git](https://github.com/semantic-release/git)
 - [https://github.com/semantic-release/exec](https://github.com/semantic-release/exec)
+- [https://github.com/felipecrs/semantic-release-export-data](https://github.com/felipecrs/semantic-release-export-data)
 - [https://github.com/semantic-release/release-notes-generator](https://github.com/semantic-release/release-notes-generator)
 - [https://github.com/cycjimmy/semantic-release-action](https://github.com/cycjimmy/semantic-release-action) ⭐⭐
 - [https://github.com/semantic-release/exec](https://github.com/semantic-release/exec) 
