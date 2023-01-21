@@ -155,6 +155,7 @@
 - [https://github.com/cake-build/cake-action](https://github.com/cake-build/cake-action) ⭐
 - [https://github.com/conventional-changelog/conventional-changelog](https://github.com/conventional-changelog/conventional-changelog) ⭐⭐
 - [https://github.com/stefanzweifel/git-auto-commit-action](https://github.com/stefanzweifel/git-auto-commit-action) ⭐⭐
+- [https://github.com/conventional-changelog/commitlint](https://github.com/conventional-changelog/commitlint) ⭐⭐
 
 # Samples
 - [https://github.com/anuraj/MinimalApi](https://github.com/anuraj/MinimalApi/blob/main/.github/workflows/main.yml)
