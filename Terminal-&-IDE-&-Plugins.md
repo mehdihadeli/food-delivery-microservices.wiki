@@ -1,5 +1,6 @@
 # Articles
 - [How to write great git commit messages|](https://bitspeicher.blog/how-to-be-a-good-commitizen/)
+- [How to Lint Commit Messages with Husky and CommitLint](https://betterprogramming.pub/how-to-lint-commit-messages-with-husky-and-commitlint-b51d20a5e514) ⭐⭐
 
 # Tools & Plugins
 - [carloscuesta/gitmoji](https://github.com/carloscuesta/gitmoji) - An emoji guide for your commit messages. 😜
@@ -13,6 +14,7 @@
 - [commitizen/cz-conventional-changelog](https://github.com/commitizen/cz-conventional-changelog) - A commitizen adapter for the angular preset
 - [commitizen/cz-cli](https://github.com/commitizen/cz-cli) - The commitizen command line utility. ⭐
 - [streamich/git-cz](https://github.com/streamich/git-cz) - Semantic Git commits ⭐⭐
+- [conventional-changelog/commitlint](https://github.com/conventional-changelog/commitlint) - Lint commit messages ⭐⭐
 
 # Notes
 - for setup [cz-cli](https://github.com/commitizen/cz-cli) with other plugins we shoud add a `.czrc` file in root folder `user-name` with path of plugin:
