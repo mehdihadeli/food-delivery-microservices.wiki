@@ -62,6 +62,7 @@
 - [command to just print next version semantic-release would use](https://github.com/semantic-release/semantic-release/issues/1647#top) ⭐
 - [How to use plugins plugins with npx without installing](https://github.com/semantic-release/semantic-release/discussions/2674) ⭐
 - [How to Lint Commit Messages with Husky and CommitLint](https://betterprogramming.pub/how-to-lint-commit-messages-with-husky-and-commitlint-b51d20a5e514) ⭐⭐
+- [Placing hooks configuration in .huskyrc, .huskyrc.json or .huskyrc.js file not working](https://github.com/typicode/husky/issues/413)
 
 ## GitHub Action Instructions
 - [fromJSON](https://docs.github.com/en/actions/learn-github-actions/expressions#fromjson)
