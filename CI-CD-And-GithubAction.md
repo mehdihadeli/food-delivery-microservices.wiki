@@ -39,8 +39,8 @@
 - [Advanced GitHub Actions - Conditional Workflow ❓](https://hungvu.tech/advanced-github-actions-conditional-workflow) ⭐
 - [Choose environment from branch in GitHub action](https://www.codewrecks.com/post/github/choose-environment-from-branch/) ⭐⭐
 - [How to set workflow env variables depending on branch](https://stackoverflow.com/questions/63117454/how-to-set-workflow-env-variables-depending-on-branch) ⭐
-- [7 GITHUB ACTIONS TRICKS I WISH I KNEW BEFORE I STARTED](https://yonatankra.com/7-github-actions-tricks-i-wish-i-knew-before-i-started/) ⭐⭐
 - [Defining outputs for jobs](https://docs.github.com/en/actions/using-jobs/defining-outputs-for-jobs) ⭐
+- [A Deep Dive into GitHub Actions’ Reusable Workflows](https://betterprogramming.pub/how-to-use-github-actions-reusable-workflow-8604e8cbf258) ⭐
 
 ## Conventional Commits & Release Note
 - [Automatically generated release notes](https://docs.github.com/en/repositories/releasing-projects-on-github/automatically-generated-release-notes)
@@ -174,6 +174,7 @@
 - [https://github.com/10thmagnitude/TailwindTraders-Website/blob/main/.github/workflows/app-end-to-end.yaml](https://github.com/10thmagnitude/TailwindTraders-Website/blob/main/.github/workflows/app-end-to-end.yaml) ⭐⭐
 - [https://github.com/colindembovsky/dotnet-actions-v-pipelines](https://github.com/colindembovsky/dotnet-actions-v-pipelines) ⭐
 - [https://github.com/wenqiglantz/reusable-workflows-modules](https://github.com/wenqiglantz/reusable-workflows-modules) ⭐
+- [https://github.com/wenqiglantz/customer-service-reusable-workflows-example](https://github.com/wenqiglantz/customer-service-reusable-workflows-example) ⭐
 - [https://github.com/colindembovsky/reusable-workflows-env-secrets](https://github.com/colindembovsky/reusable-workflows-env-secrets) ⭐
 
 ## Probot & Gihub App
