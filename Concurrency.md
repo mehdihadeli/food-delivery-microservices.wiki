@@ -7,4 +7,5 @@
 - [Implementing optimistic concurrency with EF Core](https://dzimchuk.net/implementing-optimistic-concurrency-with-ef-core/)
 
 # Samples
-- [https://github.com/dotnet/EntityFramework.Docs/blob/main/samples/core/Saving/Concurrency/BasicSample.cs](https://github.com/dotnet/EntityFramework.Docs/blob/main/samples/core/Saving/Concurrency/BasicSample.cs)
+- [dotnet/EntityFramework.Docs/Concurrency/BasicSample](https://github.com/dotnet/EntityFramework.Docs/blob/main/samples/core/Saving/Concurrency/BasicSample.cs)
+- [dotnet/EntityFramework.Docs/Concurrency/ConflictResolutionSample](https://github.com/dotnet/EntityFramework.Docs/blob/main/samples/core/Saving/Concurrency/ConflictResolutionSample.cs)
