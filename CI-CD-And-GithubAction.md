@@ -119,6 +119,7 @@
 - [GitHub Actions: Deprecating save-state and set-output commands](https://github.blog/changelog/2022-10-11-github-actions-deprecating-save-state-and-set-output-commands/)
 - [While using Github Actions, I'm facing "Permission denied error" in running .sh file](https://stackoverflow.com/questions/72343466/while-using-github-actions-im-facing-permission-denied-error) ⭐
 - [Series: Creating my first GitHub app with Probot](https://andrewlock.net/series/creating-my-first-github-app-with-probot/) ⭐
+- [A Deep Dive into GitHub Actions’ Reusable Workflows](https://betterprogramming.pub/how-to-use-github-actions-reusable-workflow-8604e8cbf258) ⭐
 - [GitHub Actions: reusable workflows is generally available](https://github.blog/2021-11-29-github-actions-reusable-workflows-is-generally-available/)
 
 # Libraries
