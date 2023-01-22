@@ -9,4 +9,5 @@
 
 ## Change Tracking
 - [Tracking vs. No-Tracking Queries](https://learn.microsoft.com/en-us/ef/core/querying/tracking)
-- [Entity Framework .AsNoTracking() – why & how (EF and EF Core)](https://agirlamonggeeks.com/2019/05/06/entity-framework-asnotracking-why-how-ef-and-ef-core/) ⭐
+- [Entity Framework .AsNoTracking() – why & how (EF and EF Core)](https://agirlamonggeeks.com/2019/05/06/entity-framework-asnotracking-why-how-ef-and-ef-core/) ⭐⭐
+- [Avoid AsNoTracking and Include when querying using Entity Framework in ASP.NET](https://www.devtrends.co.uk/blog/avoid-asnotracking-and-include-when-querying-using-entity-framework-in-asp.net) ⭐⭐
