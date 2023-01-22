@@ -8,6 +8,9 @@
 - [Ordering with Multiple constructors in the Entity type](https://github.com/dotnet/efcore/issues/29940)
 
 ## Change Tracking
-- [Tracking vs. No-Tracking Queries](https://learn.microsoft.com/en-us/ef/core/querying/tracking)
+- [Tracking vs. No-Tracking Queries](https://learn.microsoft.com/en-us/ef/core/querying/tracking) ⭐
 - [Entity Framework .AsNoTracking() – why & how (EF and EF Core)](https://agirlamonggeeks.com/2019/05/06/entity-framework-asnotracking-why-how-ef-and-ef-core/) ⭐⭐
 - [Avoid AsNoTracking and Include when querying using Entity Framework in ASP.NET](https://www.devtrends.co.uk/blog/avoid-asnotracking-and-include-when-querying-using-entity-framework-in-asp.net) ⭐⭐
+
+## Projections
+- [Expression and Projection Magic for Entity Framework Core](https://benjii.me/2018/01/expression-projection-magic-entity-framework-core/) ⭐⭐
