@@ -1,5 +1,11 @@
+# Articles
+
+## DDD
 - [Entity types with constructors](https://learn.microsoft.com/en-us/ef/core/modeling/constructors)
 - [Simple value objects](https://learn.microsoft.com/en-us/ef/core/modeling/value-conversions?tabs=data-annotations#examples)
 - [Owned Entity Types](https://learn.microsoft.com/en-us/ef/core/modeling/owned-entities)
 - [Using strongly-typed entity IDs to avoid primitive obsession](https://andrewlock.net/series/using-strongly-typed-entity-ids-to-avoid-primitive-obsession/)
 - [Ordering with Multiple constructors in the Entity type](https://github.com/dotnet/efcore/issues/29940)
+
+## Change Tracking
+- [Tracking vs. No-Tracking Queries](https://learn.microsoft.com/en-us/ef/core/querying/tracking)
