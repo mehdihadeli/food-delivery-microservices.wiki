@@ -73,6 +73,7 @@
 - [davidfowl/TodoApi](https://github.com/davidfowl/TodoApi)
 - [https://github.com/mehdihadeli/WebApplicationFactoryWithHost-Sample](https://github.com/mehdihadeli/WebApplicationFactoryWithHost-Sample)
 - [https://github.com/joseftw/jos.tests](https://github.com/joseftw/jos.tests) ⭐
+- [https://github.com/grafana/k6-learn](https://github.com/grafana/k6-learn) ⭐
 
 # Libraries
 - [https://github.com/SimonCropp/XunitContext](https://github.com/SimonCropp/XunitContext)
