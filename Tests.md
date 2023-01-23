@@ -53,6 +53,7 @@
 - [Adding a Filter property to include/exclude assemblies/types](https://github.com/coverlet-coverage/coverlet/issues/77)
 - [Add ability to exclude assemblies by expression](https://github.com/coverlet-coverage/coverlet/pull/94) ⭐
 - [Excluding Assemblies](https://github.com/coverlet-coverage/coverlet/issues/85)
+- [GitHub Actions: Publish Code Coverage Summary to Pull Requests](https://josh-ops.com/posts/github-code-coverage/) ⭐
 
 # Samples
 - [https://github.com/jbogard/ContosoUniversityDotNetCore-Page](https://github.com/jbogard/ContosoUniversityDotNetCore-Pages/blob/master/ContosoUniversity.IntegrationTests/SliceFixture.cs) ⭐
