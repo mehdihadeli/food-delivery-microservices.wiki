@@ -1,5 +1,8 @@
 # Articles
 
+## Resiliency
+- [Connection Resiliency](https://learn.microsoft.com/en-us/ef/core/miscellaneous/connection-resiliency)
+
 ## DDD
 - [Entity types with constructors](https://learn.microsoft.com/en-us/ef/core/modeling/constructors)
 - [Simple value objects](https://learn.microsoft.com/en-us/ef/core/modeling/value-conversions?tabs=data-annotations#examples)
