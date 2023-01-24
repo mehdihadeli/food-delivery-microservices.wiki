@@ -27,6 +27,7 @@
 - [commitizen/cz-conventional-changelog](https://github.com/commitizen/cz-conventional-changelog) - A commitizen adapter for the angular preset ⭐
 - [commitizen/cz-cli](https://github.com/commitizen/cz-cli) - The commitizen command line utility.
 - [streamich/git-cz](https://github.com/streamich/git-cz) - Semantic Git commits ⭐⭐
+- [nvie/gitflow](https://github.com/nvie/gitflow) - Git extensions to provide high-level repository operations for Vincent Driessen's branching model.
 
 # Samples
 - [https://github.com/testcontainers/testcontainers-dotnet](https://github.com/testcontainers/testcontainers-dotnetl) ⭐⭐
