@@ -5,6 +5,7 @@
 - [Basic guide to Semantic Release](https://thecodinganalyst.github.io/knowledgebase/Basic-guide-to-Semantic-Release/) ⭐⭐
 - [How to use Github actions to build & deploy Github nuget packages](https://garywoodfine.com/how-to-use-github-actions-to-build-deploy-github-nuget-packages/) ⭐
 - [prerelease strategy should take git-flow into account](https://github.com/semantic-release/semantic-release/issues/1231) ⭐
+- [Release Channels - React](https://reactjs.org/docs/release-channels.html) ⭐
 
 # Videos
 - [How to Manage Releases with Semantic Versioning and Git Tags](https://www.youtube.com/watch?v=4wPjo5C-v8Y) ⭐⭐
