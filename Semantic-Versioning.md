@@ -10,12 +10,13 @@
 - [Auto Version Bumping and Deployments (SemVer, GitFlow, GitVersion, CI&CD)](https://www.youtube.com/watch?v=92EJlmyA3_k&ab_channel=GavinGreenwood) ⭐
 
 # Libraries
-- [GitTools/GitVersion](https://github.com/GitTools/GitVersion) - From git log to SemVer in no time
+- [GitTools/GitVersion](https://github.com/GitTools/GitVersion) - From git log to SemVer in no time ⭐
 - [dotnet/Nerdbank.GitVersioning](https://github.com/dotnet/Nerdbank.GitVersioning) - Stamp your assemblies, packages and more with a unique version generated from a single, simple version.json file and include git commit IDs for non-official builds.
 - [cycjimmy/semantic-release-action](https://github.com/cycjimmy/semantic-release-action) - GitHub Action for Semantic Release
 - [semantic-release/semantic-release](https://github.com/semantic-release/semantic-release) - Fully automated version management and package publishing
 - [semantic-release/exec](https://github.com/semantic-release/exec) - semantic-release plugin to execute custom shell commands
 - [versionize/versionize](https://github.com/versionize/versionize) - Automatic versioning and CHANGELOG generation, with semver and conventional commits for dotnet ⭐⭐
+- [https://github.com/PaulHatch/semantic-version](https://github.com/PaulHatch/semantic-version) ⭐
 
 # Samples
 - [Gabrielpanga/dotnet-nuget-example](https://github.com/Gabrielpanga/dotnet-nuget-example)
