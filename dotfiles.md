@@ -1,9 +1,11 @@
+# Articles
 - [How did I automate the setup of my developer Windows laptop?](https://www.techwatching.dev/posts/automate-developer-machine)
 - [Automating my development machine installation](https://laurentkempe.com/2018/06/01/Automating-development-machine-installation/)
 - [Automate Windows 10 Developer Machine Setup](https://edi.wang/post/2018/12/21/automate-windows-10-developer-machine-setup)
 - [Development environment based on Windows Terminal + WSL + ZSH + dotfiles](https://nikiforovall.github.io/productivity/2019/11/30/nikiforovall-setup.html)
-- [Dev Environment as a Code (DEaaC) with DevContainers, Dotfiles, and GitHub Codespaces](https://nikiforovall.github.io/productivity/devcontainers/2022/08/13/deaac.html)
-- [Try out .NET 6 inside your own development environment built with devcontainers, docker, and vscode](https://nikiforovall.github.io/productivity/devcontainers/2021/10/14/devcontainer-for-dotnet6.html)
+
+# Samples
+- [https://github.com/NikiforovAll/dotfiles](https://github.com/NikiforovAll/dotfiles)
 - [TechWatching/dotfiles](https://github.com/TechWatching/dotfiles)
 - [https://github.com/NikiforovAll/dotfiles](https://github.com/NikiforovAll/dotfiles)
 - [Microsoft/windows-dev-box-setup-scripts](https://github.com/Microsoft/windows-dev-box-setup-scripts) - Scripts to simplify setting up a Windows developer box
