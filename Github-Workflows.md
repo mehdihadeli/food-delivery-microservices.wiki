@@ -12,6 +12,11 @@
 - [How to write great git commit messages|](https://bitspeicher.blog/how-to-be-a-good-commitizen/)
 - [Release workflow guide](https://github.com/semantic-release/semantic-release/blob/master/docs/recipes/release-workflow/README.md) ⭐⭐⭐
 
+## Videos
+- [Branching Strategies Explained](https://www.youtube.com/watch?v=U_IFGpJDbeU&ab_channel=DevOpsToolkit)
+- [Auto Version Bumping and Deployments (SemVer, GitFlow, GitVersion, CI&CD)](https://www.youtube.com/watch?v=92EJlmyA3_k&ab_channel=GavinGreenwood)
+- [How to Manage Releases with Semantic Versioning and Git Tags](https://www.youtube.com/watch?v=4wPjo5C-v8Y) ⭐⭐
+
 ## Tools
 - [compilerla/conventional-pre-commit](https://github.com/compilerla/conventional-pre-commit) - A pre-commit hook that checks commit messages for Conventional Commits formatting
 - [carloscuesta/gitmoji](https://github.com/carloscuesta/gitmoji) - An emoji guide for your commit messages. 😜
