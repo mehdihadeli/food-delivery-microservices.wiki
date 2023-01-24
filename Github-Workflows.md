@@ -14,7 +14,7 @@
 
 ## Videos
 - [Branching Strategies Explained](https://www.youtube.com/watch?v=U_IFGpJDbeU&ab_channel=DevOpsToolkit)
-- [Auto Version Bumping and Deployments (SemVer, GitFlow, GitVersion, CI&CD)](https://www.youtube.com/watch?v=92EJlmyA3_k&ab_channel=GavinGreenwood)
+- [Auto Version Bumping and Deployments (SemVer, GitFlow, GitVersion, CI&CD)](https://www.youtube.com/watch?v=92EJlmyA3_k&ab_channel=GavinGreenwood) ⭐
 - [How to Manage Releases with Semantic Versioning and Git Tags](https://www.youtube.com/watch?v=4wPjo5C-v8Y) ⭐⭐
 
 ## Tools
