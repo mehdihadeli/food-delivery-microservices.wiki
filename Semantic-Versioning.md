@@ -5,6 +5,9 @@
 - [Basic guide to Semantic Release](https://thecodinganalyst.github.io/knowledgebase/Basic-guide-to-Semantic-Release/) ⭐⭐
 - [How to use Github actions to build & deploy Github nuget packages](https://garywoodfine.com/how-to-use-github-actions-to-build-deploy-github-nuget-packages/) ⭐
 
+# Videos
+- [How to Manage Releases with Semantic Versioning and Git Tags](https://www.youtube.com/watch?v=4wPjo5C-v8Y) ⭐⭐
+
 # Libraries
 - [GitTools/GitVersion](https://github.com/GitTools/GitVersion) - From git log to SemVer in no time
 - [dotnet/Nerdbank.GitVersioning](https://github.com/dotnet/Nerdbank.GitVersioning) - Stamp your assemblies, packages and more with a unique version generated from a single, simple version.json file and include git commit IDs for non-official builds.
