@@ -10,6 +10,7 @@
 - [Trust HTTPS certificate on Linux using Edge or Chrome](https://learn.microsoft.com/en-us/aspnet/core/security/enforcing-ssl?view=aspnetcore-7.0&tabs=visual-studio#trust-https-certificate-on-linux-using-edge-or-chrome)
 - [Modern Development Environments for Cloud Native Applications Using Gitpod and Okteto](https://www.okteto.com/blog/modern-development-environments-for-cloud-native-applications-using-gitpod-and-okteto/)
 - [Personalize your Gitpod Workspace Environments](https://www.gitpod.io/blog/personalize-your-gitpod-workspace-environment)
+- [ASP.NET Core dev-cert for Ubuntu](https://blog.wille-zone.de/post/aspnetcore-devcert-for-ubuntu/)
 
 ## Videos
 - [Developing and Running Cloud Applications with LocalStack and Gitpod](https://www.youtube.com/watch?v=CihxsFcHyEk)
