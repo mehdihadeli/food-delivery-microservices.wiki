@@ -1,20 +1,32 @@
+# Gitpod
+
+## Articles
 - [.NET in Gitpod](https://www.gitpod.io/docs/introduction/languages/dotnet)
-- [https://github.com/gitpod-samples/template-dotnet-core-cli-csharp](https://github.com/gitpod-samples/template-dotnet-core-cli-csharp)
-- [https://github.com/gitpod-samples/template-docker-compose](https://github.com/gitpod-samples/template-docker-compose)
 - [Gitpod Tasks](https://www.gitpod.io/docs/configure/workspaces/tasks#execution-order)
 - [Gitpod.yml](https://www.gitpod.io/docs/references/gitpod-yml)
 - [Prebuilds](https://www.gitpod.io/docs/configure/projects/prebuilds) ⭐
 - [Configure Gitpod](https://www.gitpod.io/docs/configure)
 - [Gitpod Ports](https://www.gitpod.io/docs/configure/workspaces/ports)
 - [Trust HTTPS certificate on Linux using Edge or Chrome](https://learn.microsoft.com/en-us/aspnet/core/security/enforcing-ssl?view=aspnetcore-7.0&tabs=visual-studio#trust-https-certificate-on-linux-using-edge-or-chrome)
-- [Development environment based on Windows Terminal + WSL + ZSH + dotfiles](https://nikiforovall.github.io/productivity/2019/11/30/nikiforovall-setup.html)
-- [Dev Environment as a Code (DEaaC) with DevContainers, Dotfiles, and GitHub Codespaces](https://nikiforovall.github.io/productivity/devcontainers/2022/08/13/deaac.html)
-- [Try out .NET 6 inside your own development environment built with devcontainers, docker, and vscode](https://nikiforovall.github.io/productivity/devcontainers/2021/10/14/devcontainer-for-dotnet6.html)
-- [https://github.com/NikiforovAll/devcontainer-for-dotnet6-demo](https://github.com/NikiforovAll/devcontainer-for-dotnet6-demo)
-- [https://github.com/NikiforovAll/dotfiles](https://github.com/NikiforovAll/dotfiles)
+- [Modern Development Environments for Cloud Native Applications Using Gitpod and Okteto](https://www.okteto.com/blog/modern-development-environments-for-cloud-native-applications-using-gitpod-and-okteto/)
+- [Personalize your Gitpod Workspace Environments](https://www.gitpod.io/blog/personalize-your-gitpod-workspace-environment)
+
+## Videos
+- [Developing and Running Cloud Applications with LocalStack and Gitpod](https://www.youtube.com/watch?v=CihxsFcHyEk)
+- [A Better Developer Experience With Gitpod & Okteto](https://www.youtube.com/watch?v=dgtuEgmsLoQ)
+
+## Samples 
+- [https://github.com/gitpod-samples/template-dotnet-core-cli-csharp](https://github.com/gitpod-samples/template-dotnet-core-cli-csharp)
+- [https://github.com/gitpod-samples/template-docker-compose](https://github.com/gitpod-samples/template-docker-compose)
 - [https://github.com/whummer/localstack-gitpod-demo](https://github.com/whummer/localstack-gitpod-demo)
 - [https://github.com/okteto/movies-with-helm](https://github.com/okteto/movies-with-helm)
-- [A Better Developer Experience With Gitpod & Okteto](https://www.youtube.com/watch?v=dgtuEgmsLoQ)
-- [Modern Development Environments for Cloud Native Applications Using Gitpod and Okteto](https://www.okteto.com/blog/modern-development-environments-for-cloud-native-applications-using-gitpod-and-okteto/)
-- [Developing and Running Cloud Applications with LocalStack and Gitpod](https://www.youtube.com/watch?v=CihxsFcHyEk)
-- [Personalize your Gitpod Workspace Environments](https://www.gitpod.io/blog/personalize-your-gitpod-workspace-environment)
+
+# CodeSpace
+
+## Articles
+- [Try out .NET 6 inside your own development environment built with devcontainers, docker, and vscode](https://nikiforovall.github.io/productivity/devcontainers/2021/10/14/devcontainer-for-dotnet6.html)
+- [Dev Environment as a Code (DEaaC) with DevContainers, Dotfiles, and GitHub Codespaces](https://nikiforovall.github.io/productivity/devcontainers/2022/08/13/deaac.html)
+
+## Samples
+- [https://github.com/NikiforovAll/devcontainer-for-dotnet6-demo](https://github.com/NikiforovAll/devcontainer-for-dotnet6-demo)
+
