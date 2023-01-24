@@ -7,6 +7,7 @@
 
 # Videos
 - [How to Manage Releases with Semantic Versioning and Git Tags](https://www.youtube.com/watch?v=4wPjo5C-v8Y) ⭐⭐
+- [Auto Version Bumping and Deployments (SemVer, GitFlow, GitVersion, CI&CD)](https://www.youtube.com/watch?v=92EJlmyA3_k&ab_channel=GavinGreenwood) ⭐
 
 # Libraries
 - [GitTools/GitVersion](https://github.com/GitTools/GitVersion) - From git log to SemVer in no time
