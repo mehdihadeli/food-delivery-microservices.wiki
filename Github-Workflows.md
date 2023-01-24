@@ -16,6 +16,11 @@
 - [Branching Strategies Explained](https://www.youtube.com/watch?v=U_IFGpJDbeU&ab_channel=DevOpsToolkit)
 - [Auto Version Bumping and Deployments (SemVer, GitFlow, GitVersion, CI&CD)](https://www.youtube.com/watch?v=92EJlmyA3_k&ab_channel=GavinGreenwood) ⭐
 - [How to Manage Releases with Semantic Versioning and Git Tags](https://www.youtube.com/watch?v=4wPjo5C-v8Y) ⭐⭐
+- [A Professional Git Workflow: Trunk-Based Development Walkthrough](https://www.youtube.com/watch?v=rIcHdVcuPzw)
+- [Git Flow Is A Bad Idea](https://www.youtube.com/watch?v=_w6TwnLCFwA)
+- [Feature Toggles & Trunk Based Development | How To and How NOT To](https://www.youtube.com/watch?v=0jM2c16DjuA)
+- [The gitflow workflow - in less than 5 mins.](https://www.youtube.com/watch?v=1SXpE08hvGs) ⭐⭐
+- [Git Flow vs GitHub Flow: What You Need to Know](https://www.youtube.com/watch?v=hG_P6IRAjNQ) ⭐
 
 ## Tools
 - [compilerla/conventional-pre-commit](https://github.com/compilerla/conventional-pre-commit) - A pre-commit hook that checks commit messages for Conventional Commits formatting
