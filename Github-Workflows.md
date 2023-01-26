@@ -15,6 +15,7 @@
 - [Strategies to resolve git conflicts using "theirs" and "ours"](https://amanexplains.com/git-merge-conflicts/)
 - [Gitflow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) ⭐
 - [What Are the Best Git Branching Strategies](https://www.flagship.io/git-branching-strategies/) ⭐
+- [Why does semantic-release backmerge fail with HEAD -> develop (non-fast-forward)?](https://stackoverflow.com/questions/72412054/why-does-semantic-release-backmerge-fail-with-head-develop-non-fast-forward)
 
 ## Videos
 - [Branching Strategies Explained](https://www.youtube.com/watch?v=U_IFGpJDbeU&ab_channel=DevOpsToolkit)
