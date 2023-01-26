@@ -14,6 +14,7 @@
 - [Semantic versioning with git flow and the marvelous way to go there](https://levelup.gitconnected.com/semantic-versioning-with-git-flow-and-the-marvelous-way-to-go-there-b9f97b90455c)
 - [Strategies to resolve git conflicts using "theirs" and "ours"](https://amanexplains.com/git-merge-conflicts/)
 - [Gitflow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) ⭐
+- [What Are the Best Git Branching Strategies](https://www.flagship.io/git-branching-strategies/) ⭐
 
 ## Videos
 - [Branching Strategies Explained](https://www.youtube.com/watch?v=U_IFGpJDbeU&ab_channel=DevOpsToolkit)
