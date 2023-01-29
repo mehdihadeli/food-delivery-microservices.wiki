@@ -1,5 +1,8 @@
 # Articles
 
+## Resources
+- [https://github.com/GuillaumeFalourd/useful-actions](https://github.com/GuillaumeFalourd/useful-actions) ⭐⭐
+
 ## CI & CD
 - [Publishing Images With GitHub Actions](https://www.kenmuse.com/blog/publishing-images-with-github-actions/)
 - [About GitHub-hosted runners](https://docs.github.com/en/actions/using-github-hosted-runners/about-github-hosted-runners)
