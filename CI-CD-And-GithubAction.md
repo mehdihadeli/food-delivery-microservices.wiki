@@ -185,6 +185,7 @@
 - [https://github.com/wenqiglantz/reusable-workflows-modules](https://github.com/wenqiglantz/reusable-workflows-modules) ⭐
 - [https://github.com/wenqiglantz/customer-service-reusable-workflows-example](https://github.com/wenqiglantz/customer-service-reusable-workflows-example) ⭐
 - [https://github.com/colindembovsky/reusable-workflows-env-secrets](https://github.com/colindembovsky/reusable-workflows-env-secrets) ⭐
+- [https://github.com/GuillaumeFalourd/poc-github-actions](https://github.com/GuillaumeFalourd/poc-github-actions) ⭐⭐⭐
 
 ## Probot & Gihub App
 
