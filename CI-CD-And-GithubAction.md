@@ -47,6 +47,7 @@
 - [Fix git “tip of your current branch is behind its remote counterpart” - 4 real-world solutions](https://codewithhugo.com/fix-git-failed-to-push-updates-were-rejected/) ⭐
 - [Deploying Spring Boot Apps to Heroku using Docker](https://toedter.com/2016/11/05/deploying-spring-boot-apps-to-heroku-using-docker/) ⭐
 - [Let's code a reusable workflow for building state-of-the-art, multi-platform Docker images with GitHub Actions](https://blog.derlin.ch/github-actions-reusable-workflow-docker-images) ⭐⭐⭐
+- [checkout@v2 not getting recent commits](https://github.com/actions/checkout/issues/439) ⭐⭐
 
 ## Conventional Commits & Release Note
 - [Automatically generated release notes](https://docs.github.com/en/repositories/releasing-projects-on-github/automatically-generated-release-notes)
@@ -131,6 +132,7 @@
 - [Defining outputs for jobs](https://docs.github.com/en/actions/using-jobs/defining-outputs-for-jobs) ⭐
 - [Using outputs from a reusable workflow](https://docs.github.com/en/actions/using-workflows/reusing-workflows#using-outputs-from-a-reusable-workflow) ⭐
 - [Let's code a reusable workflow for building state-of-the-art, multi-platform Docker images with GitHub Actions](https://blog.derlin.ch/github-actions-reusable-workflow-docker-images) ⭐⭐⭐
+- [checkout@v2 not getting recent commits](https://github.com/actions/checkout/issues/439) ⭐⭐
 
 # Libraries
 - [https://github.com/rhysd/actionlint](https://github.com/rhysd/actionlint) ⭐⭐⭐
