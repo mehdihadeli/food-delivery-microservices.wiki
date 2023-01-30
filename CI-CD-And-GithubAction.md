@@ -49,6 +49,7 @@
 - [Deploying Spring Boot Apps to Heroku using Docker](https://toedter.com/2016/11/05/deploying-spring-boot-apps-to-heroku-using-docker/) ⭐
 - [Let's code a reusable workflow for building state-of-the-art, multi-platform Docker images with GitHub Actions](https://blog.derlin.ch/github-actions-reusable-workflow-docker-images) ⭐⭐⭐
 - [checkout@v2 not getting recent commits](https://github.com/actions/checkout/issues/439) ⭐⭐
+- [7 GITHUB ACTIONS TRICKS I WISH I KNEW BEFORE I STARTED](https://yonatankra.com/7-github-actions-tricks-i-wish-i-knew-before-i-started/) ⭐⭐⭐
 
 ## Conventional Commits & Release Note
 - [Automatically generated release notes](https://docs.github.com/en/repositories/releasing-projects-on-github/automatically-generated-release-notes)
@@ -137,6 +138,7 @@
 - [Composite Actions](https://docs.github.com/en/actions/creating-actions/about-custom-actions#composite-actions) ⭐
 - [Creating a composite action](https://docs.github.com/en/actions/creating-actions/creating-a-composite-action) ⭐
 - [Metadata syntax for GitHub Actions](https://docs.github.com/en/actions/creating-actions/metadata-syntax-for-github-actions) ⭐⭐
+- [7 GITHUB ACTIONS TRICKS I WISH I KNEW BEFORE I STARTED](https://yonatankra.com/7-github-actions-tricks-i-wish-i-knew-before-i-started/) ⭐⭐⭐
 
 # Libraries
 - [https://github.com/rhysd/actionlint](https://github.com/rhysd/actionlint) ⭐⭐⭐
