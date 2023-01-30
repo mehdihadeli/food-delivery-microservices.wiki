@@ -133,6 +133,8 @@
 - [Using outputs from a reusable workflow](https://docs.github.com/en/actions/using-workflows/reusing-workflows#using-outputs-from-a-reusable-workflow) ⭐
 - [Let's code a reusable workflow for building state-of-the-art, multi-platform Docker images with GitHub Actions](https://blog.derlin.ch/github-actions-reusable-workflow-docker-images) ⭐⭐⭐
 - [checkout@v2 not getting recent commits](https://github.com/actions/checkout/issues/439) ⭐⭐
+- [Composite Actions](https://docs.github.com/en/actions/creating-actions/about-custom-actions#composite-actions) ⭐
+- [Creating a composite action](https://docs.github.com/en/actions/creating-actions/creating-a-composite-action) ⭐
 
 # Libraries
 - [https://github.com/rhysd/actionlint](https://github.com/rhysd/actionlint) ⭐⭐⭐
