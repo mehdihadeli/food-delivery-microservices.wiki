@@ -2,6 +2,7 @@
 
 ## Resources
 - [https://github.com/GuillaumeFalourd/useful-actions](https://github.com/GuillaumeFalourd/useful-actions) ⭐⭐
+- [https://github.com/GuillaumeFalourd/poc-github-actions](https://github.com/GuillaumeFalourd/poc-github-actions) ⭐⭐
 
 ## CI & CD
 - [Publishing Images With GitHub Actions](https://www.kenmuse.com/blog/publishing-images-with-github-actions/)
