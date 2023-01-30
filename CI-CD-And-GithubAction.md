@@ -143,6 +143,8 @@
 - [DRYing out Github Actions - Strategies for minimizing repetition in your workflows](https://technology.doximity.com/articles/drying-out-github-actions)
 - [GitHub Actions: Input types for manual workflows](https://github.blog/changelog/2021-11-10-github-actions-input-types-for-manual-workflows/) ⭐
 - [Using Composite Actions with GitHub Actions](https://doug.sh/posts/using-composite-actions-with-github-actions/) ⭐
+- [Using Composite GitHub Actions to make your Workflows smaller and more reusable](https://wallis.dev/blog/composite-github-actions)
+
 # Libraries
 - [https://github.com/rhysd/actionlint](https://github.com/rhysd/actionlint) ⭐⭐⭐
 - [https://github.com/docker/setup-qemu-action](https://github.com/docker/setup-qemu-action)
