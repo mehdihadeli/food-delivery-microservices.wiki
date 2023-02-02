@@ -80,6 +80,7 @@
 - [fromJSON](https://docs.github.com/en/actions/learn-github-actions/expressions#fromjson)
 - [tojson](https://docs.github.com/en/actions/learn-github-actions/expressions#tojson)
 - [Variables - GitHub Action Docs](https://docs.github.com/en/actions/learn-github-actions/variables) ⭐⭐
+- [Encrypted secrets](https://docs.github.com/en/actions/security-guides/encrypted-secrets) ⭐
 - [About Workflows - GitHub Action Docs](https://docs.github.com/en/actions/using-workflows/about-workflows)
 - [Workflow syntax for GitHub Actions - GitHub Action Docs](https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions)
 - [Workflow commands for GitHub Actions - GitHub Action Docs](https://docs.github.com/en/actions/using-workflows/workflow-commands-for-github-actions) ⭐
