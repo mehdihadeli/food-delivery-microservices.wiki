@@ -75,6 +75,7 @@
 - [How do I break a string in YAML over multiple lines?](https://stackoverflow.com/questions/3790454/how-do-i-break-a-string-in-yaml-over-multiple-lines) ⭐
 - [Fix git “tip of your current branch is behind its remote counterpart” - 4 real-world solutions](https://codewithhugo.com/fix-git-failed-to-push-updates-were-rejected/) ⭐
 - [DRYing out Github Actions - Strategies for minimizing repetition in your workflows](https://technology.doximity.com/articles/drying-out-github-actions)
+- [Protected branch with PR requirement prevents release #175](https://github.com/semantic-release/github/issues/175)
 
 ## GitHub Action Instructions
 - [fromJSON](https://docs.github.com/en/actions/learn-github-actions/expressions#fromjson)
