@@ -1,4 +1,5 @@
-- [https://github.com/dotnet/aspnet-api-versioning/tree/main/examples/AspNetCore/WebApi](https://github.com/dotnet/aspnet-api-versioning/tree/main/examples/AspNetCore/WebApi) ⭐⭐
+# Articles
+
 - [Get started with Swashbuckle and ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/tutorials/getting-started-with-swashbuckle) ⭐
 - [OpenAPI support in minimal API apps](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/minimal-apis/openapi) ⭐
 - [Generate C# client for OpenAPI - NSwag](https://kaylumah.nl/2021/05/23/generate-csharp-client-for-openapi.html) ⭐⭐
@@ -17,7 +18,13 @@
 - [Issue: WithSummary and WithDescription deson't work in minimal api](https://github.com/dotnet/aspnetcore/issues/45082)
 - [Issue: Using WithSummary() for Minimal API endpoints does not render when using Swashbuckle.AspNetCore](https://github.com/dotnet/aspnetcore/issues/40753)
 - [Issue: Add support for WithSummary and WithDescription metadata](https://github.com/domaindrivendev/Swashbuckle.AspNetCore/pull/2414)
-- Note: adding custom description to response status code possible with `WithOpenApi()` method [Issue registered here](https://github.com/dotnet/aspnetcore/issues/45871):
+
+# Samples
+- [https://github.com/dotnet/aspnet-api-versioning/tree/main/examples/AspNetCore/WebApi](https://github.com/dotnet/aspnet-api-versioning/tree/main/examples/AspNetCore/WebApi) ⭐⭐
+- [https://github.com/joaofbantunes/MinimalVersionedOpenApiSample](https://github.com/joaofbantunes/MinimalVersionedOpenApiSample)
+
+# Notes
+- adding custom description to response status code possible with `WithOpenApi()` method [Issue registered here](https://github.com/dotnet/aspnetcore/issues/45871):
 ``` csharp
 endpoints.MapPost("/", CreateProducts)
 .WithOpenApi(operation => new(operation)
@@ -60,4 +67,3 @@ endpoints.MapPost("/", CreateProducts)
 		"Product created successfully.",
 		typeof(CreateProductResponse)));
 ```
-- [https://github.com/micro-elements/MicroElements.Swashbuckle.FluentValidation](https://github.com/micro-elements/MicroElements.Swashbuckle.FluentValidation)
