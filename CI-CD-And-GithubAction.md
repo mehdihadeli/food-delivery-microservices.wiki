@@ -191,6 +191,9 @@
 - [https://github.com/stefanzweifel/git-auto-commit-action](https://github.com/stefanzweifel/git-auto-commit-action) ⭐⭐
 - [https://github.com/conventional-changelog/commitlint](https://github.com/conventional-changelog/commitlint) ⭐⭐
 - [https://github.com/PaulHatch/semantic-version](https://github.com/PaulHatch/semantic-version) ⭐
+- [https://github.com/dawidd6/action-download-artifact](https://github.com/dawidd6/action-download-artifact) ⭐
+- [https://github.com/dorny/test-reporter](https://github.com/dorny/test-reporter) ⭐
+- [https://github.com/peter-evans/create-pull-request](https://github.com/peter-evans/create-pull-request) ⭐⭐
 
 # Samples
 - [https://github.com/anuraj/MinimalApi](https://github.com/anuraj/MinimalApi/blob/main/.github/workflows/main.yml)
