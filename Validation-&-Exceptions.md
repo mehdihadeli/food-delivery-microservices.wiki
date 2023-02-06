@@ -1,0 +1,2 @@
+- [How to validate business logic](https://event-driven.io/en/how_to_validate_business_logic/) ⭐
+- [Explicit validation in C# just got simpler!](https://event-driven.io/en/explicit_validation_in_csharp_just_got_simpler/) ⭐
