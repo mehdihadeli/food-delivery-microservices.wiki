@@ -6,6 +6,8 @@
 - [Exploring the model-binding logic of minimal APIs - Behind the scenes of minimal APIs - Part 3](https://andrewlock.net/behind-the-scenes-of-minimal-apis-3-exploring-the-model-binding-logic-of-minimal-apis/) ⭐⭐
 - [Generating argument expressions for minimal APIs - Behind the scenes of minimal APIs - Part 4](https://andrewlock.net/behind-the-scenes-of-minimal-apis-4-generating-argument-expressions-for-minimal-apis/) ⭐⭐
 - [Generating argument expressions for minimal APIs (continued) - Behind the scenes of minimal APIs - Part 5](https://andrewlock.net/behind-the-scenes-of-minimal-apis-5-generating-argument-expressions-for-minimal-apis-continuted/) ⭐⭐
+- [Generating the response writing expression for RequestDelegate
+Behind the scenes of minimal APIs - Part 6](https://andrewlock.net/behind-the-scenes-of-minimal-apis-6-generating-the-response-writing-expression/) ⭐⭐
 - [What is AddEndpointsApiExplorer in ASP.NET Core 6 - StackOverflow](https://stackoverflow.com/questions/71932980/what-is-addendpointsapiexplorer-in-asp-net-core-6) ⭐
 - [Open API support for ASP.NET Core Minimal API](https://dotnetthoughts.net/openapi-support-for-aspnetcore-minimal-webapi/)
 - [What is AddEndpointsApiExplorer in ASP.NET Core 6](https://blog.devgenius.io/what-is-addendpointsapiexplorer-in-asp-net-core-6-64ba52d15979) ⭐
