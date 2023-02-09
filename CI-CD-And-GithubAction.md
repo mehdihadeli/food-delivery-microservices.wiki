@@ -197,6 +197,7 @@
 - [https://github.com/dawidd6/action-download-artifact](https://github.com/dawidd6/action-download-artifact) ⭐
 - [https://github.com/dorny/test-reporter](https://github.com/dorny/test-reporter) ⭐
 - [https://github.com/peter-evans/create-pull-request](https://github.com/peter-evans/create-pull-request) ⭐⭐
+- [https://github.com/webiny/action-conventional-commits](https://github.com/webiny/action-conventional-commits) ⭐⭐
 
 # Samples
 - [https://github.com/anuraj/MinimalApi](https://github.com/anuraj/MinimalApi/blob/main/.github/workflows/main.yml)
