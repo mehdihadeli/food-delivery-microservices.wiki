@@ -27,6 +27,7 @@
 
 # K3s
 - [https://github.com/alexellis/k3sup](https://github.com/alexellis/k3sup)
+- [`/etc/rancher/k3s/k3s.yaml` is world readable](https://github.com/k3s-io/k3s/issues/389)
 
 # Kustomize
 - [Getting started with Kustomize tool for Kubernetes](https://www.youtube.com/watch?v=ASK6p2r-Yrk)
