@@ -25,6 +25,7 @@
 - [A C# .NET Client Proxy For The RabbitMQ Management API](http://mikehadlow.blogspot.com/2012/11/a-c-net-client-proxy-for-rabbitmq.html)
 - [dotnet test](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-test?tabs=netcore21#filter-option-details)
 - [Prevent generating negative numbers with auto bogus](https://github.com/nickdodd79/AutoBogus/issues/99)
+
 ## Xunit
 - [What xunit NuGet Packages Should I Use?](https://xunit.net/docs/nuget-packages) ⭐⭐
 - [Quick introduction to xUnit.net](https://www.meziantou.net/quick-introduction-to-xunitdotnet.htm) ⭐⭐
@@ -39,6 +40,9 @@
 - [Run selected unit tests](https://learn.microsoft.com/en-us/dotnet/core/testing/selective-unit-tests?pivots=xunit)
 - [Testing like a PRO with XUnit & Localstack - .NET 7](https://www.youtube.com/watch?v=Ad7wruPBp3M)
 - [Pro Testing with Xunit & Localstack](https://im5tu.io/article/2022/09/pro-testing-with-xunit-localstack/)
+
+## Load Tests
+- [Load Testing Your API with Swagger/OpenAPI and k6](https://k6.io/blog/load-testing-your-api-with-swagger-openapi-and-k6/) ⭐
 
 ## Coverage
 - [Coverlet Docs](https://github.com/coverlet-coverage/coverlet/blob/master/Documentation)
