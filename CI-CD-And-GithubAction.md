@@ -154,6 +154,7 @@
 - [`operators` in Expressions](https://docs.github.com/en/actions/learn-github-actions/expressions#operators) ⭐⭐
 - [GitHub Actions `workflow_run` event](https://blog.pother.ca/github-actions-workflow_run-event/) ⭐⭐
 - [Supercharging GitHub Actions with Job Summaries](https://github.blog/2022-05-09-supercharging-github-actions-with-job-summaries/)
+- [Adding a `job summary`](https://docs.github.com/en/actions/using-workflows/workflow-commands-for-github-actions#adding-a-job-summary)
 
 # Libraries
 - [https://github.com/rhysd/actionlint](https://github.com/rhysd/actionlint) ⭐⭐⭐
