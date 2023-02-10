@@ -43,6 +43,7 @@
 
 ## Load Tests
 - [Load Testing Your API with Swagger/OpenAPI and k6](https://k6.io/blog/load-testing-your-api-with-swagger-openapi-and-k6/) ⭐
+- [https://github.com/grafana/k6-learn](https://github.com/grafana/k6-learn)
 
 ## Coverage
 - [Coverlet Docs](https://github.com/coverlet-coverage/coverlet/blob/master/Documentation)
