@@ -198,6 +198,7 @@
 - [https://github.com/dorny/test-reporter](https://github.com/dorny/test-reporter) ⭐
 - [https://github.com/peter-evans/create-pull-request](https://github.com/peter-evans/create-pull-request) ⭐⭐
 - [https://github.com/webiny/action-conventional-commits](https://github.com/webiny/action-conventional-commits) ⭐⭐
+- [https://github.com/EnricoMi/publish-unit-test-result-action](https://github.com/EnricoMi/publish-unit-test-result-action) ⭐⭐
 
 # Samples
 - [https://github.com/anuraj/MinimalApi](https://github.com/anuraj/MinimalApi/blob/main/.github/workflows/main.yml)
