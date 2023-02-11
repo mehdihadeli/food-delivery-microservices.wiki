@@ -4,6 +4,7 @@
 - [.NET in Gitpod](https://www.gitpod.io/docs/introduction/languages/dotnet)
 - [`Workspace Image`](https://www.gitpod.io/docs/configure/workspaces/workspace-image)
 - [Gitpod `Tasks`](https://www.gitpod.io/docs/configure/workspaces/tasks#execution-order)
+- [Gitpod `Prebuilds`](https://www.gitpod.io/docs/configure/projects/prebuilds)
 - [Gitpod.yml](https://www.gitpod.io/docs/references/gitpod-yml)
 - [Prebuilds](https://www.gitpod.io/docs/configure/projects/prebuilds) ⭐
 - [Configure Gitpod](https://www.gitpod.io/docs/configure)
