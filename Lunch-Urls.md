@@ -6,3 +6,4 @@
 - [Using .NET Core launchSettings.json to run/debug apps in Rider](https://blog.jetbrains.com/dotnet/2018/11/08/using-net-core-launchsettings-json-rundebug-apps-rider/)
 - [`dotnet run`](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-run#workload-manifest-downloads)
 - [Development and launchSettings.json](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/environments?development-and-launchsettingsjson) ⭐
+- [Using .NET Core launchSettings.json to run/debug apps in Rider](https://blog.jetbrains.com/dotnet/2018/11/08/using-net-core-launchsettings-json-rundebug-apps-rider/) ⭐
