@@ -4,7 +4,7 @@
 - [An introduction to the AsyncAPI specification](https://dev.to/eminetto/an-introduction-to-the-asyncapi-specification-4m6d)
 - [DOCUMENT YOUR EVENT-DRIVEN ARCHITECTURE](https://serverlessland.com/event-driven-architecture/visuals/document-event-driven-architectures)
 
-## Videos
+# Videos
 - [Design-First for Event Driven APIs with AsyncAPI](https://www.youtube.com/watch?v=jKSZfD66zKM)
 - [How AsyncAPI Can Enhance Your Developer Experience](https://www.youtube.com/watch?v=HUwV-Ql8oD4)
 
