@@ -25,6 +25,7 @@
 - [https://github.com/gitpod-samples/template-docker-compose](https://github.com/gitpod-samples/template-docker-compose)
 - [https://github.com/whummer/localstack-gitpod-demo](https://github.com/whummer/localstack-gitpod-demo)
 - [https://github.com/okteto/movies-with-helm](https://github.com/okteto/movies-with-helm)
+- [https://github.com/gitpod-samples/demo-dotfiles-with-gitpod](https://github.com/gitpod-samples/demo-dotfiles-with-gitpod)
 
 # CodeSpace
 
