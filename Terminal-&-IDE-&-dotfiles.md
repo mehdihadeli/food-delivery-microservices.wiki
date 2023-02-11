@@ -27,6 +27,7 @@
 - [conventional-changelog/commitlint](https://github.com/conventional-changelog/commitlint) - Lint commit messages ⭐⭐
 
 # dotfiles
+- [webpro/awesome-dotfiles](https://github.com/webpro/awesome-dotfiles)
 - [TechWatching/dotfiles](https://github.com/TechWatching/dotfiles)
 - [https://github.com/NikiforovAll/dotfiles](https://github.com/NikiforovAll/dotfiles)
 - [Microsoft/windows-dev-box-setup-scripts](https://github.com/Microsoft/windows-dev-box-setup-scripts) - Scripts to simplify setting up a Windows developer box
