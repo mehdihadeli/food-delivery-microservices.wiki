@@ -3,6 +3,7 @@
 ## Articles
 - [.NET in Gitpod](https://www.gitpod.io/docs/introduction/languages/dotnet)
 - [Gitpod `Workspaces`](https://www.gitpod.io/docs/configure/workspaces)
+- [Workspace `Lifecycle`](https://www.gitpod.io/docs/configure/workspaces/workspace-lifecycle)
 - [`Workspace Image`](https://www.gitpod.io/docs/configure/workspaces/workspace-image)
 - [Gitpod `Tasks`](https://www.gitpod.io/docs/configure/workspaces/tasks#execution-order)
 - [Gitpod `Projects`](https://www.gitpod.io/docs/configure/projects)
