@@ -16,4 +16,4 @@
 - [Use multiple environments in ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/environments?view=aspnetcore-7.0)
 
 # Notes
-commandName `Executable` for using [watch](https://khalidabuhakmeh.com/dotnet-watch-launchsetting-for-aspnet-core)in `launchSettings.json` only supports by `IDEs` not CLI with using `dotnet run -lp <profile_name>`
+commandName `Executable` for using [watch](https://khalidabuhakmeh.com/dotnet-watch-launchsetting-for-aspnet-core) in `launchSettings.json` only supports by `IDEs` not CLI with using `dotnet run -lp <profile_name>`
