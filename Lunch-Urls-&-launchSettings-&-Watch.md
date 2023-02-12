@@ -8,3 +8,4 @@
 - [Development and launchSettings.json](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/environments?development-and-launchsettingsjson) ⭐
 - [Using .NET Core launchSettings.json to run/debug apps in Rider](https://blog.jetbrains.com/dotnet/2018/11/08/using-net-core-launchsettings-json-rundebug-apps-rider/) ⭐
 - [Add support for specifying `launch profile` to dotnet `watch run`](https://github.com/dotnet/sdk/pull/25832)
+- [Problem with `dotnet watch` and `launchSettings.json`](https://github.com/dotnet/aspnetcore/issues/46596)
