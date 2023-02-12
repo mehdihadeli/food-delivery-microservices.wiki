@@ -45,6 +45,7 @@
 - [Debug containerized apps](https://code.visualstudio.com/docs/containers/debug-common)
 - [Debugging in VSCode](https://code.visualstudio.com/docs/editor/debugging)
 - [Integrate with External Tools via Tasks](https://code.visualstudio.com/docs/editor/tasks)
+- [Configuring launch.json for C# debugging](https://github.com/OmniSharp/omnisharp-vscode/blob/master/debugger-launchjson.md)
 
 # Rider
 
