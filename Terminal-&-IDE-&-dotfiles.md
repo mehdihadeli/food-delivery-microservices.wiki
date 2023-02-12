@@ -42,6 +42,9 @@
 
 # VSCode
 - [Configure VSCode debugging to use ASP.NET Core MVC ‘watch’ auto-recompile of C# classes and cshtml views](https://www.benday.com/2020/12/24/configure-vscode-debugging-to-use-asp-net-core-mvc-watch-auto-recompile-of-c-classes-and-cshtml-views/)
+- [Debug containerized apps](https://code.visualstudio.com/docs/containers/debug-common)
+- [Debugging in VSCode](https://code.visualstudio.com/docs/editor/debugging)
+- [Integrate with External Tools via Tasks](https://code.visualstudio.com/docs/editor/tasks)
 
 # Rider
 
