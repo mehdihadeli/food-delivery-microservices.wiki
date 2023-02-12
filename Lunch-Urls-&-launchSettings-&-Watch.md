@@ -12,3 +12,4 @@
 - [Introducing the .NET Hot Reload experience for editing code at runtime](https://devblogs.microsoft.com/dotnet/introducing-net-hot-reload/) ⭐
 - [.NET Hot Reload support for ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/test/hot-reload) ⭐
 - [Develop ASP.NET Core apps using a file watcher](https://learn.microsoft.com/en-us/aspnet/core/tutorials/dotnet-watch) ⭐⭐
+- [Use multiple environments in ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/environments?view=aspnetcore-7.0)
