@@ -1,3 +1,4 @@
+# Articles
 - [5 ways to set the URLs for an ASP.NET Core app](https://andrewlock.net/5-ways-to-set-the-urls-for-an-aspnetcore-app/) ⭐⭐
 - [How to get ASP.NET Core server URLs](https://swimburger.net/blog/dotnet/how-to-get-aspdotnet-core-server-urls) ⭐⭐
 - [How to get the full public URL of ASP.NET Core](https://swimburger.net/blog/dotnet/how-to-get-the-full-public-url-of-aspdotnet-core)
@@ -13,3 +14,6 @@
 - [.NET Hot Reload support for ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/test/hot-reload) ⭐
 - [Develop ASP.NET Core apps using a file watcher](https://learn.microsoft.com/en-us/aspnet/core/tutorials/dotnet-watch) ⭐⭐
 - [Use multiple environments in ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/environments?view=aspnetcore-7.0)
+
+# Notes
+commandName `Executable` in lunchprofiles only supports by IDEs not CLI with using `dotnet run -lp <profile_name>`
