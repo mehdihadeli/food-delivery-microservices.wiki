@@ -18,6 +18,7 @@
 - [ASP.NET Core dev-cert for Ubuntu](https://blog.wille-zone.de/post/aspnetcore-devcert-for-ubuntu/)
 - [Using gitpod with Rider](https://www.gitpod.io/docs/references/ides-and-editors/rider)
 - [VS Code extensions](https://www.gitpod.io/docs/references/ides-and-editors/vscode-extensions)
+- [VS Code settings sync](https://www.gitpod.io/docs/references/ides-and-editors/settings-sync)
 
 ## Videos
 - [Developing and Running Cloud Applications with LocalStack and Gitpod](https://www.youtube.com/watch?v=CihxsFcHyEk)
