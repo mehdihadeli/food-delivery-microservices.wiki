@@ -2,6 +2,7 @@
 - [Docker `Build Context`](https://docs.docker.com/build/building/context/)
 - [Docker `Build`](https://docs.docker.com/engine/reference/commandline/build/)
 - [Docker `Run`](https://docs.docker.com/engine/reference/run/)
+- [Docker `Multi-stage` builds](https://docs.docker.com/build/building/multi-stage/) ⭐⭐
 - [Docker images for ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/host-and-deploy/docker/building-net-docker-images) 
 - [.NET 7 SDK built-in container support and Ubuntu Chiseled](https://laurentkempe.com/2022/11/14/dotnet-7-sdk-built-in-container-support-and-ubuntu-chiseled/) ⭐
 - [Optimising .NET Core Docker images](https://benfoster.io/blog/optimising-dotnet-docker-images/) ⭐
@@ -28,7 +29,6 @@
 - [Exploring the .NET Core 2.1 Docker files (updated): dotnet:runtime vs aspnetcore-runtime vs sdk](https://andrewlock.net/exploring-the-net-core-2-1-docker-files-dotnet-runtime-vs-aspnetcore-runtime-vs-sdk/) ⭐
 - [Creating a generalised Docker image for building ASP.NET Core apps using ONBUILD](https://andrewlock.net/creating-a-generalised-docker-image-for-building-asp-net-core-apps-using-onbuild/) ⭐
 - [Optimizing your .NET Core Docker image size with multi-stage builds](https://medium.com/@chrislewisdev/optimizing-your-net-core-docker-image-size-with-multi-stage-builds-778c577121d) ⭐
-- [Multi-stage builds](https://docs.docker.com/build/building/multi-stage/) ⭐⭐
 - [Docker Build Process for .NET Applications](https://marcroussy.com/2020/05/01/docker-build-process-for-dotnet/) ⭐
 
 # Samples
