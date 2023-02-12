@@ -9,3 +9,5 @@
 - [Using .NET Core launchSettings.json to run/debug apps in Rider](https://blog.jetbrains.com/dotnet/2018/11/08/using-net-core-launchsettings-json-rundebug-apps-rider/) ⭐
 - [Add support for specifying `launch profile` to dotnet `watch run`](https://github.com/dotnet/sdk/pull/25832)
 - [Problem with `dotnet watch` and `launchSettings.json`](https://github.com/dotnet/aspnetcore/issues/46596)
+- [Introducing the .NET Hot Reload experience for editing code at runtime](https://devblogs.microsoft.com/dotnet/introducing-net-hot-reload/) ⭐
+- [.NET Hot Reload support for ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/test/hot-reload) ⭐
