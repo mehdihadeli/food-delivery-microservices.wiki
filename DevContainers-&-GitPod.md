@@ -7,9 +7,8 @@
 - [`Workspace Image`](https://www.gitpod.io/docs/configure/workspaces/workspace-image)
 - [Gitpod `Tasks`](https://www.gitpod.io/docs/configure/workspaces/tasks#execution-order)
 - [Gitpod `Projects`](https://www.gitpod.io/docs/configure/projects)
-- [Gitpod `Prebuilds`](https://www.gitpod.io/docs/configure/projects/prebuilds)
+- [Gitpod `Prebuilds`](https://www.gitpod.io/docs/configure/projects/prebuilds) ⭐
 - [Gitpod.yml](https://www.gitpod.io/docs/references/gitpod-yml)
-- [Prebuilds](https://www.gitpod.io/docs/configure/projects/prebuilds) ⭐
 - [Configure Gitpod](https://www.gitpod.io/docs/configure)
 - [Gitpod Ports](https://www.gitpod.io/docs/configure/workspaces/ports)
 - [Trust HTTPS certificate on Linux using Edge or Chrome](https://learn.microsoft.com/en-us/aspnet/core/security/enforcing-ssl?view=aspnetcore-7.0&tabs=visual-studio#trust-https-certificate-on-linux-using-edge-or-chrome)
@@ -18,7 +17,7 @@
 - [ASP.NET Core dev-cert for Ubuntu](https://blog.wille-zone.de/post/aspnetcore-devcert-for-ubuntu/)
 - [Using gitpod with Rider](https://www.gitpod.io/docs/references/ides-and-editors/rider)
 - [VS Code extensions](https://www.gitpod.io/docs/references/ides-and-editors/vscode-extensions)
-- [VS Code settings sync](https://www.gitpod.io/docs/references/ides-and-editors/settings-sync)
+- [VS Code settings sync](https://www.gitpod.io/docs/references/ides-and-editors/settings-sync) ⭐
 
 ## Videos
 - [Developing and Running Cloud Applications with LocalStack and Gitpod](https://www.youtube.com/watch?v=CihxsFcHyEk)
