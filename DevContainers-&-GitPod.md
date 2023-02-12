@@ -17,6 +17,7 @@
 - [Personalize your Gitpod Workspace Environments](https://www.gitpod.io/blog/personalize-your-gitpod-workspace-environment)
 - [ASP.NET Core dev-cert for Ubuntu](https://blog.wille-zone.de/post/aspnetcore-devcert-for-ubuntu/)
 - [Using gitpod with Rider](https://www.gitpod.io/docs/references/ides-and-editors/rider)
+- [VS Code extensions](https://www.gitpod.io/docs/references/ides-and-editors/vscode-extensions)
 
 ## Videos
 - [Developing and Running Cloud Applications with LocalStack and Gitpod](https://www.youtube.com/watch?v=CihxsFcHyEk)
