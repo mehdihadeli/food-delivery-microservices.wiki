@@ -17,4 +17,4 @@
 
 # Notes
 - commandName `Executable` for using [watch](https://khalidabuhakmeh.com/dotnet-watch-launchsetting-for-aspnet-core) in `launchSettings.json` only supports by `IDEs` not CLI with using `dotnet run -lp <profile_name>`
-- if in `dotnet watch <command>` we don't specified `command` default is `run`
+- if in `dotnet watch <command>` we don't specify `command` default is `run`
