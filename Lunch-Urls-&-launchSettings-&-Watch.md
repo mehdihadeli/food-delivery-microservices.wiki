@@ -11,3 +11,4 @@
 - [Problem with `dotnet watch` and `launchSettings.json`](https://github.com/dotnet/aspnetcore/issues/46596)
 - [Introducing the .NET Hot Reload experience for editing code at runtime](https://devblogs.microsoft.com/dotnet/introducing-net-hot-reload/) ⭐
 - [.NET Hot Reload support for ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/test/hot-reload) ⭐
+- [Develop ASP.NET Core apps using a file watcher](https://learn.microsoft.com/en-us/aspnet/core/tutorials/dotnet-watch) ⭐⭐
