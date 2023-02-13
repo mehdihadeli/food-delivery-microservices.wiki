@@ -48,6 +48,8 @@
 - [`Schema` for tasks.json](https://code.visualstudio.com/docs/editor/tasks-appendix#_schema-for-tasksjson)
 - [Configuring launch.json for C# debugging](https://github.com/OmniSharp/omnisharp-vscode/blob/master/debugger-launchjson.md)
 - [How to Debug Dockerized .NET Core Apps in VS Code](https://www.freecodecamp.org/news/how-to-debug-dockerized-net-core-apps-in-vs-code/)
+## Samples
+- [microsoft/vscode-extension-samples](https://github.com/microsoft/vscode-extension-samples) - Sample code illustrating the VS Code extension API.
 
 # Rider
 
