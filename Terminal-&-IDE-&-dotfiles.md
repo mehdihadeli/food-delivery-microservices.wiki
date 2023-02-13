@@ -41,14 +41,15 @@
 ```
 
 # VSCode
-- [Configure VSCode debugging to use ASP.NET Core MVC ‘watch’ auto-recompile of C# classes and cshtml views](https://www.benday.com/2020/12/24/configure-vscode-debugging-to-use-asp-net-core-mvc-watch-auto-recompile-of-c-classes-and-cshtml-views/)
-- [`Debug containerized` apps](https://code.visualstudio.com/docs/containers/debug-common)
-- [`Debugging` in VSCode](https://code.visualstudio.com/docs/editor/debugging)
-- [Integrate with External Tools via `Tasks`](https://code.visualstudio.com/docs/editor/tasks)
+- [`Debug containerized` apps](https://code.visualstudio.com/docs/containers/debug-common) ⭐
+- [`Debugging` in VSCode](https://code.visualstudio.com/docs/editor/debugging) ⭐
+- [Integrate with External Tools via `Tasks`](https://code.visualstudio.com/docs/editor/tasks) ⭐
 - [`Schema` for tasks.json](https://code.visualstudio.com/docs/editor/tasks-appendix#_schema-for-tasksjson)
 - [Task `Provider`](https://code.visualstudio.com/api/extension-guides/task-provider)
 - [Configuring launch.json for C# debugging](https://github.com/OmniSharp/omnisharp-vscode/blob/master/debugger-launchjson.md)
-- [How to Debug Dockerized .NET Core Apps in VS Code](https://www.freecodecamp.org/news/how-to-debug-dockerized-net-core-apps-in-vs-code/)
+- [Customize the Docker extension](https://code.visualstudio.com/docs/containers/reference) ⭐
+- [How to Debug Dockerized .NET Core Apps in VS Code](https://www.freecodecamp.org/news/how-to-debug-dockerized-net-core-apps-in-vs-code/) ⭐
+
 ## Samples
 - [microsoft/vscode-extension-samples](https://github.com/microsoft/vscode-extension-samples) - Sample code illustrating the VS Code extension API.
 
