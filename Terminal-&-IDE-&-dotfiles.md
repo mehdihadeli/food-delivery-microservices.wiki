@@ -55,6 +55,9 @@
 - [microsoft/vscode-extension-samples](https://github.com/microsoft/vscode-extension-samples) - Sample code illustrating the VS Code extension API.
 - [https://github.com/thehaseebahmed/vscode-dotnet-docker-debug](https://github.com/thehaseebahmed/vscode-dotnet-docker-debug)
 
+## Notes
+- `dockerRun.volumes`Adds the following volumes as required: the local application folder, the source folder, the debugger folder, the NuGet package folder, and NuGet fallback folder.
+
 # Rider
 
 # dotfiles
