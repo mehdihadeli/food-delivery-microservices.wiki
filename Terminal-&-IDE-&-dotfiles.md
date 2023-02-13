@@ -46,6 +46,7 @@
 - [`Debugging` in VSCode](https://code.visualstudio.com/docs/editor/debugging)
 - [Integrate with External Tools via `Tasks`](https://code.visualstudio.com/docs/editor/tasks)
 - [`Schema` for tasks.json](https://code.visualstudio.com/docs/editor/tasks-appendix#_schema-for-tasksjson)
+- [Task `Provider`](https://code.visualstudio.com/api/extension-guides/task-provider)
 - [Configuring launch.json for C# debugging](https://github.com/OmniSharp/omnisharp-vscode/blob/master/debugger-launchjson.md)
 - [How to Debug Dockerized .NET Core Apps in VS Code](https://www.freecodecamp.org/news/how-to-debug-dockerized-net-core-apps-in-vs-code/)
 ## Samples
