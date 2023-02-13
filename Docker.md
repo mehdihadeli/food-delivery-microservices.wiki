@@ -35,6 +35,8 @@
 - [Docker Build Process for .NET Applications](https://marcroussy.com/2020/05/01/docker-build-process-for-dotnet/) ⭐
 - [Demystifying Docker: .NET 6 on Docker + Docker Debugging](https://amelspahic.com/net-6-on-docker-with-debugging) ⭐
 
+# Videos
+- [Debug docker container | live debug docker image using VsCode](https://www.youtube.com/watch?v=k0hpant9wXo) ⭐⭐
 
 # Samples
 - [https://github.com/twzhangyang/RestAirline/tree/master/docker-compose](https://github.com/twzhangyang/RestAirline/tree/master/docker-compose)
