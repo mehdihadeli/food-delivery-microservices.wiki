@@ -51,6 +51,9 @@
 - [How to Debug Dockerized .NET Core Apps in VS Code](https://www.freecodecamp.org/news/how-to-debug-dockerized-net-core-apps-in-vs-code/) ⭐
 - [Demystifying Docker: .NET 6 on Docker + Docker Debugging](https://amelspahic.com/net-6-on-docker-with-debugging) ⭐
 
+## Videos
+- [Debug docker container | live debug docker image using VsCode](https://www.youtube.com/watch?v=k0hpant9wXo) ⭐⭐
+
 ## Samples
 - [microsoft/vscode-extension-samples](https://github.com/microsoft/vscode-extension-samples) - Sample code illustrating the VS Code extension API.
 - [https://github.com/thehaseebahmed/vscode-dotnet-docker-debug](https://github.com/thehaseebahmed/vscode-dotnet-docker-debug)
