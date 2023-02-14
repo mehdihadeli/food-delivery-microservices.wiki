@@ -38,6 +38,7 @@
 - [Communication between multiple docker-compose projects](https://stackoverflow.com/questions/38088279/communication-between-multiple-docker-compose-projects) ⭐⭐
 - [`Networking` in `Compose`](https://docs.docker.com/compose/networking/#use-a-pre-existing-network) ⭐
 - [docker `network create`](https://docs.docker.com/engine/reference/commandline/network_create/) ⭐
+- [Networks top-level element](https://docs.docker.com/compose/compose-file/#networks-top-level-element) ⭐
 
 # Videos
 - [Debug docker container | live debug docker image using VsCode](https://www.youtube.com/watch?v=k0hpant9wXo) ⭐⭐
