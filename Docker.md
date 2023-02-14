@@ -36,7 +36,8 @@
 - [Debugging ASP.NET Core apps in a local Docker container `Rider`](https://blog.jetbrains.com/dotnet/2018/07/18/debugging-asp-net-core-apps-local-docker-container/) ⭐ 
 - [An error, "failed to solve with frontend dockerfile.v0"](https://stackoverflow.com/questions/64221861/an-error-failed-to-solve-with-frontend-dockerfile-v0) ⭐
 - [Communication between multiple docker-compose projects](https://stackoverflow.com/questions/38088279/communication-between-multiple-docker-compose-projects) ⭐⭐
-- [Networking in Compose](https://docs.docker.com/compose/networking/#use-a-pre-existing-network) ⭐
+- [`Networking` in `Compose`](https://docs.docker.com/compose/networking/#use-a-pre-existing-network) ⭐
+- [docker `network create`](https://docs.docker.com/engine/reference/commandline/network_create/) ⭐
 
 # Videos
 - [Debug docker container | live debug docker image using VsCode](https://www.youtube.com/watch?v=k0hpant9wXo) ⭐⭐
