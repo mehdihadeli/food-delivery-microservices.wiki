@@ -43,6 +43,10 @@
 # Videos
 - [Debug docker container | live debug docker image using VsCode](https://www.youtube.com/watch?v=k0hpant9wXo) ⭐⭐
 
+# Notes
+- We could use also a predefined network and connect to that predefined network with specifying the 'name' of existing network and set 'external' attribute to true
+- When you run docker-compose up, Docker Compose will check if the 'ecommerce' network already exists. If it does not exist, it will create the 'ecommerce' network. If it exists, it will use the existing 'ecommerce' network.
+
 # Samples
 - [https://github.com/twzhangyang/RestAirline/tree/master/docker-compose](https://github.com/twzhangyang/RestAirline/tree/master/docker-compose)
 - [https://github.com/oskardudycz/EventSourcing.NetCore/docker-compose](https://github.com/oskardudycz/EventSourcing.NetCore/blob/main/Sample/ECommerce/docker/docker-compose.yml)
