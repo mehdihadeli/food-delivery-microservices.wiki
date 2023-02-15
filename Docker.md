@@ -43,7 +43,7 @@
 - [DEBUGGING YOUR .NET CORE IN DOCKER APPLICATIONS WITH VS CODE](https://www.aaron-powell.com/posts/2019-04-04-debugging-dotnet-in-docker-with-vscode/) ⭐
 
 # Videos
-- [Debug docker container | live debug docker image using VsCode](https://www.youtube.com/watch?v=k0hpant9wXo) ⭐⭐
+- [Debugging .NET Core in Docker with VSCode](https://www.youtube.com/watch?v=ds2bud0ZYTY) ⭐
 
 # Notes
 - We could use also a predefined network and connect to that predefined network with specifying the `name` of existing network and set `external` attribute to `true`
