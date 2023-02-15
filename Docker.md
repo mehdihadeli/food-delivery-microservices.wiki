@@ -40,6 +40,7 @@
 - [docker `network create`](https://docs.docker.com/engine/reference/commandline/network_create/) ⭐
 - [Networks top-level element](https://docs.docker.com/compose/compose-file/#networks-top-level-element) ⭐
 - [Showing errors in docker file in docker-run](https://github.com/microsoft/vscode-docker/issues/3831) ⭐
+- [DEBUGGING YOUR .NET CORE IN DOCKER APPLICATIONS WITH VS CODE](https://www.aaron-powell.com/posts/2019-04-04-debugging-dotnet-in-docker-with-vscode/) ⭐
 
 # Videos
 - [Debug docker container | live debug docker image using VsCode](https://www.youtube.com/watch?v=k0hpant9wXo) ⭐⭐
