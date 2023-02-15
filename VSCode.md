@@ -1,0 +1,23 @@
+
+# Articles
+- [`Debug containerized` apps](https://code.visualstudio.com/docs/containers/debug-common) ⭐
+- [`Debugging` in VSCode](https://code.visualstudio.com/docs/editor/debugging) ⭐
+- [Integrate with External Tools via `Tasks`](https://code.visualstudio.com/docs/editor/tasks) ⭐
+- [`Schema` for tasks.json](https://code.visualstudio.com/docs/editor/tasks-appendix#_schema-for-tasksjson)
+- [Task `Provider`](https://code.visualstudio.com/api/extension-guides/task-provider)
+- [Configuring launch.json for C# debugging](https://github.com/OmniSharp/omnisharp-vscode/blob/master/debugger-launchjson.md)
+- [Customize the Docker extension](https://code.visualstudio.com/docs/containers/reference) ⭐
+- [How to Debug Dockerized .NET Core Apps in VS Code](https://www.freecodecamp.org/news/how-to-debug-dockerized-net-core-apps-in-vs-code/) ⭐
+- [Demystifying Docker: .NET 6 on Docker + Docker Debugging](https://amelspahic.com/net-6-on-docker-with-debugging) ⭐
+- [Showing errors in docker file in docker-run](https://github.com/microsoft/vscode-docker/issues/3831) ⭐
+
+# Videos
+- [Debug docker container | live debug docker image using VsCode](https://www.youtube.com/watch?v=k0hpant9wXo) ⭐⭐
+
+# Samples
+- [microsoft/vscode-extension-samples](https://github.com/microsoft/vscode-extension-samples) - Sample code illustrating the VS Code extension API.
+- [thehaseebahmed/vscode-dotnet-docker-debug](https://github.com/thehaseebahmed/vscode-dotnet-docker-debug)
+- [the-nerbs/docker-debug-repro](https://github.com/the-nerbs/docker-debug-repro)
+
+# Notes
+- `dockerRun.volumes`Adds the following volumes as required: the local application folder, the source folder, the debugger folder, the NuGet package folder, and NuGet fallback folder.
