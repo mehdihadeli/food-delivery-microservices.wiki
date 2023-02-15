@@ -39,6 +39,7 @@
 - [`Networking` in `Compose`](https://docs.docker.com/compose/networking/#use-a-pre-existing-network) ⭐
 - [docker `network create`](https://docs.docker.com/engine/reference/commandline/network_create/) ⭐
 - [Networks top-level element](https://docs.docker.com/compose/compose-file/#networks-top-level-element) ⭐
+- [Showing errors in docker file in docker-run](https://github.com/microsoft/vscode-docker/issues/3831) ⭐
 
 # Videos
 - [Debug docker container | live debug docker image using VsCode](https://www.youtube.com/watch?v=k0hpant9wXo) ⭐⭐
