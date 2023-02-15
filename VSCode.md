@@ -12,7 +12,8 @@
 - [DEBUGGING YOUR .NET CORE IN DOCKER APPLICATIONS WITH VS CODE](https://www.aaron-powell.com/posts/2019-04-04-debugging-dotnet-in-docker-with-vscode/) ⭐
 
 # Videos
-- [Debug docker container | live debug docker image using VsCode](https://www.youtube.com/watch?v=k0hpant9wXo) ⭐⭐
+- [Debugging .NET Core in Docker with VSCode](https://www.youtube.com/watch?v=ds2bud0ZYTY) ⭐
+- [Debug docker container | live debug docker image using VsCode](https://www.youtube.com/watch?v=k0hpant9wXo) 
 
 # Samples
 - [microsoft/vscode-extension-samples](https://github.com/microsoft/vscode-extension-samples) - Sample code illustrating the VS Code extension API.
