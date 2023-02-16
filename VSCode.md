@@ -11,6 +11,8 @@
 - [Showing errors in docker file in docker-run](https://github.com/microsoft/vscode-docker/issues/3831) ⭐
 - [DEBUGGING YOUR .NET CORE IN DOCKER APPLICATIONS WITH VS CODE](https://www.aaron-powell.com/posts/2019-04-04-debugging-dotnet-in-docker-with-vscode/) ⭐
 - [Remote debug your ASP.NET Core container on OpenShift with Visual Studio Code](https://developers.redhat.com/blog/2017/10/23/remote-debug-asp-net-core-container-openshift-visual-studio-code)
+- [Debugging Windows Subsystem for Linux](https://github.com/OmniSharp/omnisharp-vscode/wiki/Windows-Subsystem-for-Linux)
+- [Attaching to remote processes](https://github.com/OmniSharp/omnisharp-vscode/wiki/Attaching-to-remote-processes)
 
 # Videos
 - [Debugging .NET Core in Docker with VSCode](https://www.youtube.com/watch?v=ds2bud0ZYTY) ⭐
