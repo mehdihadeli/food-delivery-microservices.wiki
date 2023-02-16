@@ -30,7 +30,7 @@
 - [https://github.com/okteto/movies-with-helm](https://github.com/okteto/movies-with-helm)
 - [https://github.com/gitpod-samples/demo-dotfiles-with-gitpod](https://github.com/gitpod-samples/demo-dotfiles-with-gitpod)
 
-# CodeSpace
+# CodeSpace & DevContainers
 
 ## Articles
 - [Try out .NET 6 inside your own development environment built with devcontainers, docker, and vscode](https://nikiforovall.github.io/productivity/devcontainers/2021/10/14/devcontainer-for-dotnet6.html)
