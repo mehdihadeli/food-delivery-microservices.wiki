@@ -58,3 +58,4 @@
 - [NikiforovAll/dotbot](https://github.com/NikiforovAll/dotbot)  ⭐⭐
 - [anishathalye/dotbot](https://github.com/anishathalye/dotbot) - A tool that bootstraps your dotfiles  ⭐⭐
 - [anishathalye/dotfiles_template](https://github.com/anishathalye/dotfiles_template)  ⭐⭐
+- [felipecrs/dotfiles](https://github.com/felipecrs/dotfiles) - Bootstrap your Ubuntu in a single command! ⭐⭐
