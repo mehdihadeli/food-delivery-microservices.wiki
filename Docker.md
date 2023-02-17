@@ -51,6 +51,7 @@
 - [ENTRYPOINT (default command to execute at runtime)](https://docs.docker.com/engine/reference/run/#entrypoint-default-command-to-execute-at-runtime) ⭐
 - [Running as a non-root user](https://code.visualstudio.com/docs/containers/troubleshooting#_running-as-a-nonroot-user)
 - [What's the default user for docker exec?](https://stackoverflow.com/questions/52070171/whats-the-default-user-for-docker-exec)
+- [Running a Docker container as a non-root user](https://medium.com/redbubble/running-a-docker-container-as-a-non-root-user-7d2e00f8ee15)
 
 # Videos
 - [Debugging .NET Core in Docker with VSCode](https://www.youtube.com/watch?v=ds2bud0ZYTY) ⭐
