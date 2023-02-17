@@ -26,6 +26,7 @@
 - [the-nerbs/docker-debug-repro](https://github.com/the-nerbs/docker-debug-repro)
 
 # Notes
+- `docker exec -it docker-remote-debugging bash` for interact with container
 - install debugger on wsl with `curl -sSL https://aka.ms/getvsdbgsh | bash /dev/stdin -v vs2019 -l ~/vsdbg` in ubuntu home path `/home/mehdi/vsdbg` or in git bash in windows in windows `/c/Users/mehdi/vsdbg` path 
 - connecting `vsdbg debugger` to `docker container` with using vsdbg inner container and ssh to our `local source code`
 - `pipeTransport` will run `exec -i <container name> /vsdbg/vsdbg ` inner container
