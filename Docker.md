@@ -48,7 +48,7 @@
 - [How to configure Docker Desktop to work with the WSL](https://tutorials.releaseworksacademy.com/learn/how-to-configure-docker-desktop-to-work-with-the-wsl.html)
 - [Setting Up Docker for Windows and WSL to Work Flawlessly](https://nickjanetakis.com/blog/setting-up-docker-for-windows-and-wsl-to-work-flawlessly) ⭐
 - [How to properly override the ENTRYPOINT using docker run](https://oprea.rocks/blog/how-to-properly-override-the-entrypoint-using-docker-run) ⭐
-
+- [ENTRYPOINT (default command to execute at runtime)](https://docs.docker.com/engine/reference/run/#entrypoint-default-command-to-execute-at-runtime) ⭐
 
 # Videos
 - [Debugging .NET Core in Docker with VSCode](https://www.youtube.com/watch?v=ds2bud0ZYTY) ⭐
