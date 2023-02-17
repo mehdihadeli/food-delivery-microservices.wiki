@@ -52,6 +52,7 @@
 - [Debugging .NET Core in Docker with VSCode](https://www.youtube.com/watch?v=ds2bud0ZYTY) ⭐
 
 # Notes
+- use `docker exec -it docker-remote-debugging bash` for interact with container`
 - We could use also a predefined network and connect to that predefined network with specifying the `name` of existing network and set `external` attribute to `true`
 - When we run `docker-compose up`, Docker Compose will check if the 'ecommerce' network already exists. If it does not exist, it will create the 'ecommerce' network. If it exists, it will use the existing 'ecommerce' network. Problem is that if we do a `docker-compose down` this network will delete and other docker-compose that use same network will fail because network deleted, so it's better we use `external` keyword for using a predefined network
 - We can use the network that will create by infrastructure docker-compose and use this network in other docker-compose files with the `name` of existing network and set `external` attribute to `true` for using network that defined outside our docker-compose file. Also, We can create a `ecommerce` network [manually](https://docs.docker.com/engine/reference/commandline/network_create/) by `docker network create -d bridge ecommerce` and use this network as `external network` for all docker-compose files
