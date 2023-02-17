@@ -17,6 +17,8 @@
 - [How to debug a .NET Core app in Docker with VSCode](https://www.richard-banks.org/2018/07/debugging-core-in-docker.html)
 - [How to properly override the ENTRYPOINT using docker run](https://oprea.rocks/blog/how-to-properly-override-the-entrypoint-using-docker-run) ⭐
 - [ENTRYPOINT (default command to execute at runtime)](https://docs.docker.com/engine/reference/run/#entrypoint-default-command-to-execute-at-runtime) ⭐
+- [Showing errors in docker file in docker-run #3831](https://github.com/microsoft/vscode-docker/issues/3831)
+- [Debugging into .NET container fails when OutputPath is set to absolute path #3597](https://github.com/microsoft/vscode-docker/issues/3597)
 
 # Videos
 - [Debugging .NET Core in Docker with VSCode](https://www.youtube.com/watch?v=ds2bud0ZYTY) ⭐
