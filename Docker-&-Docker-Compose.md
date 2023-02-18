@@ -53,7 +53,6 @@
 - [Running as a non-root user](https://code.visualstudio.com/docs/containers/troubleshooting#_running-as-a-nonroot-user)
 - [What's the default user for docker exec?](https://stackoverflow.com/questions/52070171/whats-the-default-user-for-docker-exec)
 - [Running a Docker container as a non-root user](https://medium.com/redbubble/running-a-docker-container-as-a-non-root-user-7d2e00f8ee15)
-- [Use `-f` to specify name and path of one or more Compose files](https://docs.docker.com/compose/reference/#use--f-to-specify-name-and-path-of-one-or-more-compose-files)
 - [Developing ASP.NET Core apps in Docker - Live Recompilation](https://tymisko.hashnode.dev/developing-aspnet-core-apps-in-docker-live-recompilation)
 
 ## Videos
@@ -89,6 +88,8 @@
 # Docker Compose
 
 ## Articles
+- [Use `-f` to specify name and path of one or more Compose files](https://docs.docker.com/compose/reference/#use--f-to-specify-name-and-path-of-one-or-more-compose-files)
 - [Ways to set environment variables in Compose](https://docs.docker.com/compose/environment-variables/set-environment-variables/)
 - [Use an environment file](https://docs.docker.com/compose/environment-variables/env-file/)
-- [Share Compose configurations between files and projects](https://docs.docker.com/compose/extends/)
+- [Share Compose configurations between files and projects](https://docs.docker.com/compose/extends/) ⭐
+- [How to debug a .NET Core app in Docker with VSCode](https://www.richard-banks.org/2018/07/debugging-core-in-docker.html) ⭐⭐
