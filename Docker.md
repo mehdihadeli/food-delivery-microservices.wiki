@@ -52,6 +52,7 @@
 - [Running as a non-root user](https://code.visualstudio.com/docs/containers/troubleshooting#_running-as-a-nonroot-user)
 - [What's the default user for docker exec?](https://stackoverflow.com/questions/52070171/whats-the-default-user-for-docker-exec)
 - [Running a Docker container as a non-root user](https://medium.com/redbubble/running-a-docker-container-as-a-non-root-user-7d2e00f8ee15)
+- [Use `-f` to specify name and path of one or more Compose files](https://docs.docker.com/compose/reference/#use--f-to-specify-name-and-path-of-one-or-more-compose-files)
 
 # Videos
 - [Debugging .NET Core in Docker with VSCode](https://www.youtube.com/watch?v=ds2bud0ZYTY) ⭐
@@ -63,6 +64,8 @@
 - We can use the network that will create by infrastructure docker-compose and use this network in other docker-compose files with the `name` of existing network and set `external` attribute to `true` for using network that defined outside our docker-compose file. Also, We can create a `ecommerce` network [manually](https://docs.docker.com/engine/reference/commandline/network_create/) by `docker network create -d bridge ecommerce` and use this network as `external network` for all docker-compose files
 - Using the `base image` of the `Dockerfile` for `debugging` can be more efficient because you don't need to build the entire application from scratch. Instead, you can reuse the already-built layers and add debugging tools and configurations as needed. This can save time and resources, especially if your application is large or complex.
 - On the other hand, doing a `full build` for `debugging` can ensure that the debugging environment is identical to the production environment. This can help catch issues that may not surface in a modified version of the image, and provide a more accurate representation of the production environment. However, this approach can be slower and require more resources.
+- we can supply multiple `-f` configuration files. When you supply multiple files, Compose combines them into a single configuration. Compose builds the configuration in the order you supply the files. `Subsequent` files `override` and add to their `predecessors`.
+
 # Samples
 - [https://github.com/twzhangyang/RestAirline/tree/master/docker-compose](https://github.com/twzhangyang/RestAirline/tree/master/docker-compose)
 - [https://github.com/oskardudycz/EventSourcing.NetCore/docker-compose](https://github.com/oskardudycz/EventSourcing.NetCore/blob/main/Sample/ECommerce/docker/docker-compose.yml)
