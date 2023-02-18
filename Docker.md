@@ -1,4 +1,5 @@
-# Articles
+# Docker
+## Articles
 - [Docker `Build Context`](https://docs.docker.com/build/building/context/)
 - [Docker `Build`](https://docs.docker.com/engine/reference/commandline/build/)
 - [Docker `Run`](https://docs.docker.com/engine/reference/run/)
@@ -55,10 +56,10 @@
 - [Use `-f` to specify name and path of one or more Compose files](https://docs.docker.com/compose/reference/#use--f-to-specify-name-and-path-of-one-or-more-compose-files)
 - [Developing ASP.NET Core apps in Docker - Live Recompilation](https://tymisko.hashnode.dev/developing-aspnet-core-apps-in-docker-live-recompilation)
 
-# Videos
+## Videos
 - [Debugging .NET Core in Docker with VSCode](https://www.youtube.com/watch?v=ds2bud0ZYTY) ⭐
 
-# Notes
+## Notes
 - use `docker exec -it docker-remote-debugging bash` for interacting with container`
 - We could use also a predefined network and connect to that predefined network with specifying the `name` of existing network and set `external` attribute to `true`
 - When we run `docker-compose up`, Docker Compose will check if the 'ecommerce' network already exists. If it does not exist, it will create the 'ecommerce' network. If it exists, it will use the existing 'ecommerce' network. Problem is that if we do a `docker-compose down` this network will delete and other docker-compose that use same network will fail because network deleted, so it's better we use `external` keyword for using a predefined network
@@ -84,3 +85,10 @@
 - [https://github.com/VasilisGaitanidis/master-containerized-microservices/docker-compose](https://github.com/VasilisGaitanidis/master-containerized-microservices/blob/115f5e3ec380a90bf9b6d7a0b91c44636e5a3935/src/docker-compose.yml)
 - [https://github.com/VasilisGaitanidis/master-containerized-microservices/Catalog/Dockerfile](https://github.com/VasilisGaitanidis/master-containerized-microservices/blob/115f5e3ec380a90bf9b6d7a0b91c44636e5a3935/src/Services/Catalog/Catalog.Api/Dockerfile)
 - [https://github.com/VasilisGaitanidis/master-containerized-microservices/docker-compose.override.yml](https://github.com/VasilisGaitanidis/master-containerized-microservices/blob/115f5e3ec380a90bf9b6d7a0b91c44636e5a3935/src/docker-compose.override.yml)
+
+# Docker Compose
+
+## Articles
+- [Ways to set environment variables in Compose](https://docs.docker.com/compose/environment-variables/set-environment-variables/)
+- [Use an environment file](https://docs.docker.com/compose/environment-variables/env-file/)
+- [Share Compose configurations between files and projects](https://docs.docker.com/compose/extends/)
