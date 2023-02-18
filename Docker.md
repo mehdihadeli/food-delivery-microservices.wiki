@@ -53,6 +53,7 @@
 - [What's the default user for docker exec?](https://stackoverflow.com/questions/52070171/whats-the-default-user-for-docker-exec)
 - [Running a Docker container as a non-root user](https://medium.com/redbubble/running-a-docker-container-as-a-non-root-user-7d2e00f8ee15)
 - [Use `-f` to specify name and path of one or more Compose files](https://docs.docker.com/compose/reference/#use--f-to-specify-name-and-path-of-one-or-more-compose-files)
+- [Developing ASP.NET Core apps in Docker - Live Recompilation](https://tymisko.hashnode.dev/developing-aspnet-core-apps-in-docker-live-recompilation)
 
 # Videos
 - [Debugging .NET Core in Docker with VSCode](https://www.youtube.com/watch?v=ds2bud0ZYTY) ⭐
