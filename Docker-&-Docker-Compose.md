@@ -70,6 +70,7 @@
 - we can use mounted volume in `docker run` or `docker-compose up` for a `entrypoint` in dockerfile when docker container will be run for the `host` with `--mount type=bind,source=${env:USERPROFILE}\\.nuget\\packages,destination=/root/.nuget/packages,readonly`. for example `dotnet <application.dll> --additionalProbingPath /root/nuget/packages`
 
 # Samples
+- [https://github.com/dotnet/dotnet-docker/tree/main/samples](https://github.com/dotnet/dotnet-docker/tree/main/samples) ⭐⭐⭐
 - [https://github.com/twzhangyang/RestAirline/tree/master/docker-compose](https://github.com/twzhangyang/RestAirline/tree/master/docker-compose)
 - [https://github.com/oskardudycz/EventSourcing.NetCore/docker-compose](https://github.com/oskardudycz/EventSourcing.NetCore/blob/main/Sample/ECommerce/docker/docker-compose.yml)
 - [https://github.com/oskardudycz/EventSourcing.NetCore/Dockerfile](https://github.com/oskardudycz/EventSourcing.NetCore/blob/main/Dockerfile)
