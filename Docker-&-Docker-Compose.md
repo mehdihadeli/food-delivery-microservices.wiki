@@ -67,7 +67,7 @@
 - On the other hand, doing a `full build` for `debugging` can ensure that the debugging environment is identical to the production environment. This can help catch issues that may not surface in a modified version of the image, and provide a more accurate representation of the production environment. However, this approach can be slower and require more resources.
 - we can supply multiple `-f` configuration files. When you supply multiple files, Compose combines them into a single configuration. Compose builds the configuration in the order you supply the files. `Subsequent` files `override` and add to their `predecessors`.
 - if we use `base` image directly for `running` our dll because in this layer or stage we don't have nugets so we can get nugets that mapped from host machine and pass it to `--additionalProbingPath`
-- we can use mounted volume in `docker run` or `docker-compose up` for entrypoint inner `dockerfile` when docker container will be run 
+- we can use mounted volume in `docker run` or `docker-compose up` for entrypoint inner `dockerfile` when docker container will be run for example `dotnet <application.dll> --additionalProbingPath /root/nuget/packages --additionalProbingPath ~/.nuget/packages` 
 
 # Samples
 - [https://github.com/twzhangyang/RestAirline/tree/master/docker-compose](https://github.com/twzhangyang/RestAirline/tree/master/docker-compose)
