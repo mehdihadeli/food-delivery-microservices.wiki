@@ -29,7 +29,7 @@
 - [conventional-changelog/commitlint](https://github.com/conventional-changelog/commitlint) - Lint commit messages ⭐⭐
 
 ## Notes
-- for setup [cz-cli](https://github.com/commitizen/cz-cli) with other plugins we shoud add a `.czrc` file in root folder `user-name` with path of plugin:
+- for setup [cz-cli](https://github.com/commitizen/cz-cli) with [git-cz](https://github.com/streamich/git-cz) plugins, we should add a `.czrc` file in root folder `user-name` with path of plugin:
 ``` json
 {
   "path": "git-cz"
