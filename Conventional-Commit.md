@@ -26,15 +26,14 @@
 - [conventional-changelog/conventional-changelog](https://github.com/conventional-changelog/conventional-changelog) ⭐⭐
 
 # Notes
-- for setup [cz-cli](https://github.com/commitizen/cz-cli) with other plugins we shoud add a `.czrc` file in root folder `user-name` with path of plugin:
-``` json
-{
-  "path": "git-cz"
-}
+- for setup [cz-cli](https://github.com/commitizen/cz-cli) with [git-cz](https://github.com/streamich/git-cz#install-globally-with-commitizen) plugins, we should add a `.czrc` file in root folder, `%userprofile%` windows or `~` Ubuntu, with path of plugin:
+
+``` bash
+echo '{ "path": "git-cz" }' > ~/.czrc
 ```
 
 ``` json
 {
-  "path": "cz-conventional-changelog"
+  "path": "git-cz"
 }
 ```
