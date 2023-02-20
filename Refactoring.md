@@ -1,0 +1,1 @@
+- [Refactoring huge C# code base in minutes](https://laurentkempe.com/2023/02/20/refactoring-huge-csharp-code-base-in-minutes/)
