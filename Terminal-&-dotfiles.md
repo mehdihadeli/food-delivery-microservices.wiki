@@ -41,7 +41,6 @@ echo '{ "path": "git-cz" }' > ~/.czrc
 }
 ```
 
-
 # dotfiles
 - [webpro/awesome-dotfiles](https://github.com/webpro/awesome-dotfiles)
 - [TechWatching/dotfiles](https://github.com/TechWatching/dotfiles)
