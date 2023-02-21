@@ -10,6 +10,9 @@
 - [Writing .NET Application Services for Kubernetes](https://mikehadlow.com/posts/2022-06-24-writing-dotnet-services-for-kubernetes/)
 - [Series: Deploying ASP.NET Core applications to Kubernetes](https://andrewlock.net/series/deploying-asp-net-core-applications-to-kubernetes/)
 
+## Tools
+- [https://github.com/telepresenceio/telepresence](https://github.com/telepresenceio/telepresence)
+
 ## Samples
 - [https://github.com/baotoq/micro-commerce](https://github.com/baotoq/micro-commerce/tree/master/deploy/k8s)
 - [https://github.com/thangchung/shopping-cart-k8s](https://github.com/thangchung/shopping-cart-k8s)
@@ -26,14 +29,19 @@
 - [https://github.com/WolfgangOfner/MicroserviceDemo](https://github.com/WolfgangOfner/MicroserviceDemo)
 
 # K3s
+## Articles
 - [https://github.com/alexellis/k3sup](https://github.com/alexellis/k3sup)
 - [`/etc/rancher/k3s/k3s.yaml` is world readable](https://github.com/k3s-io/k3s/issues/389)
 
 # Kustomize
+## Videos
 - [Getting started with Kustomize tool for Kubernetes](https://www.youtube.com/watch?v=ASK6p2r-Yrk)
+
+## Samples
 - [https://github.com/fluxcd/flux2-kustomize-helm-example](https://github.com/fluxcd/flux2-kustomize-helm-example)
 
 # Helm
+## Samples
 - [komodorio/helm-dashboard](https://github.com/komodorio/helm-dashboard) - The missing UI for Helm - visualize your releases
 - [https://github.com/okteto/movies-with-helm](https://github.com/okteto/movies-with-helm)
 - [https://github.com/fluxcd/flux2-kustomize-helm-example](https://github.com/fluxcd/flux2-kustomize-helm-example)
