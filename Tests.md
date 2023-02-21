@@ -1,23 +1,22 @@
-# Articles
-## Test
+
+# Test
+
+## Articles
 - [Using Context/Specification to better express complicated tests](https://jeremydmiller.com/2022/10/24/using-context-specification-to-better-express-complicated-tests/)
 - [Testing business logic in Event Sourcing, and beyond!](https://event-driven.io/en/testing_event_sourcing/)
 - [Ogooreck, a sneaky testing library in BDD style](https://event-driven.io/en/ogooreck_sneaky_bdd_testing_framework/)
 - [Integration Testing ASP.NET Core APIs incl. auth and database](https://www.fearofoblivion.com/asp-net-core-integration-testing)
 - [https://github.com/timdeschryver/HowToTestYourCsharpWebApi](https://github.com/timdeschryver/HowToTestYourCsharpWebApi)
 - [Building an Event Driven .NET Application: Integration Testing](https://wrapt.dev/blog/building-an-event-driven-dotnet-application-integration-testing)
-- [The cleanest way to use Docker for testing in .NET](https://www.youtube.com/watch?v=8IRNC7qZBmk)
 - [How to test your C# Web API](https://timdeschryver.dev/blog/how-to-test-your-csharp-web-api#test-specific-appsettings)
 - [Using Context/Specification to better express complicated tests](https://jeremydmiller.com/2022/10/24/using-context-specification-to-better-express-complicated-tests/)
 - [Integration Testing ASP.NET Core APIs incl. auth and database](https://www.fearofoblivion.com/asp-net-core-integration-testing)
 - [Building an Event Driven .NET Application: Integration Testing](https://wrapt.dev/blog/building-an-event-driven-dotnet-application-integration-testing)
 - [Using WireMock for dotnet core Integration tests](https://pcholko.com/posts/2021-04-05/wiremock-integration-test/)
-- [The BEST way to reset your database for testing in .NET](https://www.youtube.com/watch?v=E4TeWBFzcCw)
 - [Overriding configuration in ASP.NET Core integration tests](https://blog.markvincze.com/overriding-configuration-in-asp-net-core-integration-tests/)
 - [Adding integration tests for permission-protected API endpoints in ASP.NET Core](https://blog.joaograssi.com/posts/2021/asp-net-core-testing-permission-protected-api-endpoints/)
 - [You wanna test HTTP, right?](https://milestone.topics.it/2021/04/28/you-wanna-test-http.html)
 - [HTTP client and HTTP client factory in integration testing](https://milestone.topics.it/2021/11/10/http-client-factory-in-integration-testing.html)
-- [https://github.com/ServiceComposer/ServiceComposer.AspNetCore.Tests](https://github.com/ServiceComposer/ServiceComposer.AspNetCore/tree/master/src/ServiceComposer.AspNetCore.Tests)
 - [Testing your dotnet applications - Boilerplate](https://josef.codes/testing-your-dotnet-applications-boilerplate/)
 - [Testing your ASP.NET Core application - using a real database](https://josef.codes/testing-your-asp-net-core-application-using-a-real-database/)
 - [CLEANING UP QUEUES AND EXCHANGES ON RABBITMQ](https://www.planetgeek.ch/2015/08/16/cleaning-up-queues-and-exchanges-on-rabbitmq/)
@@ -26,7 +25,13 @@
 - [dotnet test](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-test?tabs=netcore21#filter-option-details)
 - [Prevent generating negative numbers with auto bogus](https://github.com/nickdodd79/AutoBogus/issues/99)
 
-## Xunit
+## Videos
+- [The cleanest way to use Docker for testing in .NET](https://www.youtube.com/watch?v=8IRNC7qZBmk)
+- [The BEST way to reset your database for testing in .NET](https://www.youtube.com/watch?v=E4TeWBFzcCw)
+
+# Xunit
+
+## Articles
 - [What xunit NuGet Packages Should I Use?](https://xunit.net/docs/nuget-packages) ⭐⭐
 - [Quick introduction to xUnit.net](https://www.meziantou.net/quick-introduction-to-xunitdotnet.htm) ⭐⭐
 - [XUnit Configuration Files](https://xunit.net/docs/configuration-files) ⭐ 
@@ -38,14 +43,21 @@
 - [Improve your pipeline maintainability with test categories in xUnit](https://dateo-software.de/blog/test-categories-in-xunit) ⭐
 - [Dotnet Core - Filter out specific test projects when running dotnet test](https://josef.codes/dotnet-core-filter-out-specific-test-projects-when-running-dotnet-test/) ⭐
 - [Run selected unit tests](https://learn.microsoft.com/en-us/dotnet/core/testing/selective-unit-tests?pivots=xunit)
-- [Testing like a PRO with XUnit & Localstack - .NET 7](https://www.youtube.com/watch?v=Ad7wruPBp3M)
+uPBp3M)
 - [Pro Testing with Xunit & Localstack](https://im5tu.io/article/2022/09/pro-testing-with-xunit-localstack/)
 
-## Load Tests
+## Videos
+- [Testing like a PRO with XUnit & Localstack - .NET 7](https://www.youtube.com/watch?v=Ad7wr
+
+# Snapshot Test
+## Videos
+- [Snapshot Testing in .NET with Verify](https://www.youtube.com/watch?v=rS32vjMve48)
+
+# Load Tests
 - [Load Testing Your API with Swagger/OpenAPI and k6](https://k6.io/blog/load-testing-your-api-with-swagger-openapi-and-k6/) ⭐
 - [https://github.com/grafana/k6-learn](https://github.com/grafana/k6-learn)
 
-## Coverage
+# Coverage
 - [Coverlet Docs](https://github.com/coverlet-coverage/coverlet/blob/master/Documentation)
 - [Coverlet integration with MSBuild](https://github.com/coverlet-coverage/coverlet/blob/master/Documentation/MSBuildIntegration.md) ⭐⭐
 - [Code Coverage in GitHub with .NET Core](https://samlearnsazure.blog/2021/01/05/code-coverage-in-github-with-net-core/) ⭐
@@ -80,6 +92,7 @@
 - [https://github.com/mehdihadeli/WebApplicationFactoryWithHost-Sample](https://github.com/mehdihadeli/WebApplicationFactoryWithHost-Sample)
 - [https://github.com/joseftw/jos.tests](https://github.com/joseftw/jos.tests) ⭐
 - [https://github.com/grafana/k6-learn](https://github.com/grafana/k6-learn) ⭐
+- [https://github.com/ServiceComposer/ServiceComposer.AspNetCore.Tests](https://github.com/ServiceComposer/ServiceComposer.AspNetCore/tree/master/src/ServiceComposer.AspNetCore.Tests)
 
 # Libraries
 - [https://github.com/SimonCropp/XunitContext](https://github.com/SimonCropp/XunitContext)
