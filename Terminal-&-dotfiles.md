@@ -13,6 +13,10 @@
 - [Development environment based on Windows Terminal + WSL + ZSH + dotfiles](https://nikiforovall.github.io/productivity/2019/11/30/nikiforovall-setup.html)
 - [Dev Environment as a Code (DEaaC) with DevContainers, Dotfiles, and GitHub Codespaces](https://nikiforovall.github.io/productivity/devcontainers/2022/08/13/deaac.html)
 - [Managing Your Dotfiles](https://www.anishathalye.com/2014/08/03/managing-your-dotfiles/) ⭐
+- [Source-controlling Config files in Git (dotfiles?)](https://www.danclarke.com/config-files-in-git) ⭐⭐
+
+# Videos
+- [Windows Terminal, NeoVim, OhMyPosh!... Awesome combo!](https://www.youtube.com/watch?v=v34n_lgOe1c) ⭐
 
 # Tools & Plugins
 - [carloscuesta/gitmoji](https://github.com/carloscuesta/gitmoji) - An emoji guide for your commit messages. 😜
