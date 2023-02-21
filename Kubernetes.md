@@ -15,7 +15,7 @@
 - [https://github.com/telepresenceio/telepresence](https://github.com/telepresenceio/telepresence)
 
 ## Videos
-- [Local Kubernetes Development with Telepresence ](https://www.youtube.com/hashtag/kubernetes)](https://www.youtube.com/watch?v=k0C2M8_8olg)
+- [Local Kubernetes Development with Telepresence](https://www.youtube.com/watch?v=k0C2M8_8olg)
 ## Samples
 - [https://github.com/baotoq/micro-commerce](https://github.com/baotoq/micro-commerce/tree/master/deploy/k8s)
 - [https://github.com/thangchung/shopping-cart-k8s](https://github.com/thangchung/shopping-cart-k8s)
