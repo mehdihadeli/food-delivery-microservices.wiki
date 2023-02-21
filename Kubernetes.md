@@ -1,5 +1,5 @@
 ## Kubernetes
-- Local Kubernetes Development with Telepresence | [#Kubernetes](https://www.youtube.com/hashtag/kubernetes)
+- [Local Kubernetes Development with Telepresence](https://www.youtube.com/hashtag/kubernetes)
 
 ## Articles
 - [Tools for working with Kubernetes](https://chris-ayers.com/2022/11/17/tools-for-working-with-kubernetes/)
