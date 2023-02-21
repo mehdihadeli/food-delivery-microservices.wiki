@@ -57,6 +57,7 @@
 - [Using Docker Buildkit --mount=type=cache for caching Nuget packages for .NET 5 dockerfile](https://stackoverflow.com/questions/69464184/using-docker-buildkit-mount-type-cache-for-caching-nuget-packages-for-net-5-d) ⭐⭐
 - [Caching NuGet Packages Using --mount=type=cache Seems Broken](https://github.com/dotnet/dotnet-docker/issues/3353) ⭐⭐
 - [Docker build caching for .NET applications done right with dotnet-subset](https://blog.nimbleways.com/docker-build-caching-for-dotnet-applications-done-right-with-dotnet-subset/)
+- [Best practices for writing Dockerfiles](https://docs.docker.com/develop/develop-images/dockerfile_best-practices) ⭐
 
 ## Videos
 - [Debugging .NET Core in Docker with VSCode](https://www.youtube.com/watch?v=ds2bud0ZYTY) ⭐
