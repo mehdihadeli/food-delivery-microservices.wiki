@@ -59,6 +59,7 @@
 - [Docker build caching for .NET applications done right with dotnet-subset](https://blog.nimbleways.com/docker-build-caching-for-dotnet-applications-done-right-with-dotnet-subset/)
 - [Best practices for writing Dockerfiles](https://docs.docker.com/develop/develop-images/dockerfile_best-practices) ⭐
 - [Speed up pip downloads in Docker with BuildKit’s new caching](https://pythonspeed.com/articles/docker-cache-pip-downloads/) ⭐⭐
+- [[BUG] docker endpoint for "default" not found #9956](https://github.com/docker/compose/issues/9956#issuecomment-1294483086)
 
 ## Videos
 - [Debugging .NET Core in Docker with VSCode](https://www.youtube.com/watch?v=ds2bud0ZYTY) ⭐
