@@ -51,7 +51,7 @@
 - [How to properly override the ENTRYPOINT using docker run](https://oprea.rocks/blog/how-to-properly-override-the-entrypoint-using-docker-run) ⭐
 - [ENTRYPOINT (default command to execute at runtime)](https://docs.docker.com/engine/reference/run/#entrypoint-default-command-to-execute-at-runtime) ⭐
 - [How to Override Entrypoint Using Docker Run](https://phoenixnap.com/kb/docker-run-override-entrypoint)
-- [Understand CMD and ENTRYPOINT Differences in Docker](https://devtron.ai/blog/cmd-and-entrypoint-differences/) ⭐
+- [Docker RUN vs CMD vs ENTRYPOINT](https://codewithyury.com/docker-run-vs-cmd-vs-entrypoint/) ⭐⭐
 - [Running as a non-root user](https://code.visualstudio.com/docs/containers/troubleshooting#_running-as-a-nonroot-user)
 - [What's the default user for docker exec?](https://stackoverflow.com/questions/52070171/whats-the-default-user-for-docker-exec)
 - [Running a Docker container as a non-root user](https://medium.com/redbubble/running-a-docker-container-as-a-non-root-user-7d2e00f8ee15)
