@@ -106,3 +106,5 @@
 - [How to debug a .NET Core app in Docker with VSCode](https://www.richard-banks.org/2018/07/debugging-core-in-docker.html) ⭐⭐
 - [Docker Tip #57: Using Build and Image in the Same Docker Compose Service](https://nickjanetakis.com/blog/docker-tip-57-using-build-and-image-in-the-same-docker-compose-service) ⭐
 - [docker-compose `entrypoint`](https://docs.docker.com/compose/compose-file/#entrypoint) ⭐
+- [Docker Compose keep container running](https://stackoverflow.com/questions/38546755/docker-compose-keep-container-running) ⭐⭐
+
