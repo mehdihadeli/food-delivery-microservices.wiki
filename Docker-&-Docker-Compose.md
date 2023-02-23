@@ -110,4 +110,4 @@
 - [docker-compose `entrypoint`](https://docs.docker.com/compose/compose-file/#entrypoint) ⭐
 - [Docker Compose keep container running](https://stackoverflow.com/questions/38546755/docker-compose-keep-container-running) ⭐⭐
 - [Interactive Shell Using Docker Compose](https://www.baeldung.com/ops/docker-compose-interactive-shell) ⭐
-
+- [Interactive shell using Docker Compose - StackOverflow](https://stackoverflow.com/questions/36249744/interactive-shell-using-docker-compose)
