@@ -62,6 +62,8 @@
 - [Best practices for writing Dockerfiles](https://docs.docker.com/develop/develop-images/dockerfile_best-practices) ⭐
 - [Speed up pip downloads in Docker with BuildKit’s new caching](https://pythonspeed.com/articles/docker-cache-pip-downloads/) ⭐⭐
 - [[BUG] docker endpoint for "default" not found #9956](https://github.com/docker/compose/issues/9956#issuecomment-1294483086)
+- [How to Keep Docker Container Running for Debugging](https://devopscube.com/keep-docker-container-running/) ⭐
+- [Running Docker Containers Indefinitely](https://www.baeldung.com/ops/running-docker-containers-indefinitely)
 
 ## Videos
 - [Debugging .NET Core in Docker with VSCode](https://www.youtube.com/watch?v=ds2bud0ZYTY) ⭐
