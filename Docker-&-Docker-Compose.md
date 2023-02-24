@@ -65,6 +65,7 @@
 - [How to Keep Docker Container Running for Debugging](https://devopscube.com/keep-docker-container-running/) ⭐
 - [Running Docker Containers Indefinitely](https://www.baeldung.com/ops/running-docker-containers-indefinitely)
 - [What does it mean to attach a tty/std-in-out to dockers or lxc?](https://stackoverflow.com/questions/22272401/what-does-it-mean-to-attach-a-tty-std-in-out-to-dockers-or-lxc)
+- [Removing unused intermediate docker images automatically](https://medium.com/@cikupin/removing-unused-intermediate-docker-images-automatically-25e453c514ea)
 
 ## Videos
 - [Debugging .NET Core in Docker with VSCode](https://www.youtube.com/watch?v=ds2bud0ZYTY) ⭐
