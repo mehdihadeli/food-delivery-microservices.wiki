@@ -80,6 +80,21 @@
 - if we use `base` image directly for running our mapped debug dll (not published dll, with publish dll depdendent assmblies are there also) it deosn't have all dependet assmblies and in this layer or stage we don't have nugets so we can get nugets that mapped from host machine with volume in `docker run` or `docker-compose up` and pass it to --additionalProbingPath in lunching program. for example `dotnet <application.dll> --additionalProbingPath /root/nuget/packages --additionalProbingPath ~/.nuget/packages`    
 - we can use mounted volume in `docker run` or `docker-compose up` for a `entrypoint` in dockerfile when docker container will be run for the `host` with `--mount type=bind,source=${env:USERPROFILE}\\.nuget\\packages,destination=/root/.nuget/packages,readonly`. for example `dotnet <application.dll> --additionalProbingPath /root/nuget/packages`
 - When we use `multi stage` build, `docker build` uses last stage as output of build and created image and also we can [remove intermediat layers](https://medium.com/@cikupin/removing-unused-intermediate-docker-images-automatically-25e453c514ea) that uses for create final stage with using `docker image prune -f`
+- for setup `dev certificate` on `ubuntu` we can use [this approuch](https://learn.microsoft.com/en-us/aspnet/core/security/docker-https?view=aspnetcore-7.0#macos-or-linux), `dotnet dev-certs https --trust is` only supported on macOS and Windows but we don't get error in our applications and It is likely that you need to trust the certificate in your browser and allow process with none trusted cert.
+``` bash
+dotnet dev-certs https -ep ${HOME}/.aspnet/https/aspnetapp.pfx -p <CREDENTIAL_PLACEHOLDER>
+dotnet dev-certs https --trust
+```
+Also if we use WSL we  can use [this approuch](https://learn.microsoft.com/en-us/aspnet/core/security/enforcing-ssl?view=aspnetcore-7.0&tabs=visual-studio%2Clinux-ubuntu#trust-https-certificate-from-windows-subsystem-for-linux):
+
+The easiest way to have Windows trust the WSL certificate, is to configure WSL to use the same certificate as Windows, On `Windows`, we generate a certificate and shaare it for use in wsl:
+``` bash
+dotnet dev-certs https -ep https.pfx -p $CREDENTIAL_PLACEHOLDER$ --trust
+```
+Then we open wsl, and Import this generated windows cert in our wsl:
+``` bash
+dotnet dev-certs https --clean --import https.pfx --password $CREDENTIAL_PLACEHOLDER$
+```
 
 # Samples
 - [https://github.com/dotnet/dotnet-docker/tree/main/samples](https://github.com/dotnet/dotnet-docker/tree/main/samples) ⭐⭐⭐
