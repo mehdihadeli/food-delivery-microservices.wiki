@@ -23,6 +23,10 @@
 - [Developing and Running Cloud Applications with LocalStack and Gitpod](https://www.youtube.com/watch?v=CihxsFcHyEk)
 - [A Better Developer Experience With Gitpod & Okteto](https://www.youtube.com/watch?v=dgtuEgmsLoQ)
 
+## Notes
+- If prebuild is set up on repository with linking repository to a project, when there is a commit to project `init` commands will execute in prebuild process and its workspace will share with all new created workspace for this project, if we don't have a project when we create a new workspace `init` commands will execute
+   
+
 ## Samples 
 - [https://github.com/gitpod-samples/template-dotnet-core-cli-csharp](https://github.com/gitpod-samples/template-dotnet-core-cli-csharp)
 - [https://github.com/gitpod-samples/template-docker-compose](https://github.com/gitpod-samples/template-docker-compose)
