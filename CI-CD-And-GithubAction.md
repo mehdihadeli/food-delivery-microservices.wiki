@@ -4,7 +4,8 @@
 - [https://github.com/GuillaumeFalourd/useful-actions](https://github.com/GuillaumeFalourd/useful-actions) ⭐⭐
 - [https://github.com/GuillaumeFalourd/poc-github-actions](https://github.com/GuillaumeFalourd/poc-github-actions) ⭐⭐
 
-## CI & CD
+# CI/CD GitHub Action
+## Articles
 - [Publishing Images With GitHub Actions](https://www.kenmuse.com/blog/publishing-images-with-github-actions/)
 - [About GitHub-hosted runners](https://docs.github.com/en/actions/using-github-hosted-runners/about-github-hosted-runners)
 - [Ubuntu 22.04.1 LTS GitHub action Installed Software](https://github.com/actions/runner-images/blob/main/images/linux/Ubuntu2204-Readme.md)
@@ -51,29 +52,11 @@
 - [checkout@v2 not getting recent commits](https://github.com/actions/checkout/issues/439) ⭐⭐
 - [7 GITHUB ACTIONS TRICKS I WISH I KNEW BEFORE I STARTED](https://yonatankra.com/7-github-actions-tricks-i-wish-i-knew-before-i-started/) ⭐⭐⭐
 
-## Release Note
-- [Automatically generated release notes](https://docs.github.com/en/repositories/releasing-projects-on-github/automatically-generated-release-notes)
-- [How to automatically generate release notes for your project](https://dev.to/github/how-to-automatically-generate-release-notes-for-your-project-2ng8)
-- [GitHub actions example for automatic release drafts and changelog.md creation](https://johanneskonings.dev/github/2021/02/28/github_automatic_releases_and-changelog/) ⭐⭐
-- [Stop writing your changelogs manually](https://tiagomichaelsousa.dev/articles/stop-writing-your-changelogs-manually) ⭐⭐⭐
-- [https://keepachangelog.com](https://keepachangelog.com)
-- [https://common-changelog.org](https://common-changelog.org/)
-- [GitHub Actions for .NET Core NuGet packages](https://dusted.codes/github-actions-for-dotnet-core-nuget-packages) ⭐
-- [Basic guide to Semantic Release](https://thecodinganalyst.github.io/knowledgebase/Basic-guide-to-Semantic-Release/) ⭐⭐
-- [Release workflow guide](https://github.com/semantic-release/semantic-release/blob/master/docs/recipes/release-workflow/README.md) ⭐⭐⭐
-- [semantic release yaml config](https://gist.github.com/ujlbu4/15a305f2e53cb487c39c9484e660903a) ⭐⭐⭐
-- [Yaml format for semantic-release](https://github.com/semantic-release/semantic-release/discussions/2522)
-- [Add an option to output the version that would be publishe](https://github.com/semantic-release/semantic-release/issues/753#top) ⭐
-- [command to just print next version semantic-release would use](https://github.com/semantic-release/semantic-release/issues/1647#top) ⭐
-- [How to use plugins plugins with npx without installing](https://github.com/semantic-release/semantic-release/discussions/2674) ⭐
-- [Placing hooks configuration in .huskyrc, .huskyrc.json or .huskyrc.js file not working](https://github.com/typicode/husky/issues/413)
-- [How do I break a string in YAML over multiple lines?](https://stackoverflow.com/questions/3790454/how-do-i-break-a-string-in-yaml-over-multiple-lines) ⭐
-- [Fix git “tip of your current branch is behind its remote counterpart” - 4 real-world solutions](https://codewithhugo.com/fix-git-failed-to-push-updates-were-rejected/) ⭐
-- [DRYing out Github Actions - Strategies for minimizing repetition in your workflows](https://technology.doximity.com/articles/drying-out-github-actions)
-- [Protected branch with PR requirement prevents release #175](https://github.com/semantic-release/github/issues/175)
-- [`reference already exists` error when pushing tag](https://semantic-release.gitbook.io/semantic-release/support/troubleshooting#reference-already-exists-error-when-pushing-tag) ⭐
+## Notes
+- we can't create a `composite-action for` `checkout` because for finding composite-action locally with relative path, repository should be checkout first
 
-## GitHub Action Instructions
+
+## Instructions
 - [fromJSON](https://docs.github.com/en/actions/learn-github-actions/expressions#fromjson)
 - [tojson](https://docs.github.com/en/actions/learn-github-actions/expressions#tojson)
 - [Variables - GitHub Action Docs](https://docs.github.com/en/actions/learn-github-actions/variables) ⭐⭐
@@ -151,7 +134,7 @@
 - [Supercharging GitHub Actions with Job Summaries](https://github.blog/2022-05-09-supercharging-github-actions-with-job-summaries/)
 - [Adding a `job summary`](https://docs.github.com/en/actions/using-workflows/workflow-commands-for-github-actions#adding-a-job-summary)
 
-# Libraries
+## Libraries
 - [https://github.com/rhysd/actionlint](https://github.com/rhysd/actionlint) ⭐⭐⭐
 - [https://github.com/docker/setup-qemu-action](https://github.com/docker/setup-qemu-action)
 - [https://github.com/docker/build-push-action](https://github.com/docker/build-push-action)
@@ -218,8 +201,31 @@
 - [https://github.com/GuillaumeFalourd/poc-github-actions](https://github.com/GuillaumeFalourd/poc-github-actions) ⭐⭐⭐
 - [https://github.com/LEGO/AsyncAPI.NET](https://github.com/LEGO/AsyncAPI.NET/tree/main/.github/workflows) ⭐⭐
 
-## Probot & Gihub App
 
+
+# Release Note
+- [Automatically generated release notes](https://docs.github.com/en/repositories/releasing-projects-on-github/automatically-generated-release-notes)
+- [How to automatically generate release notes for your project](https://dev.to/github/how-to-automatically-generate-release-notes-for-your-project-2ng8)
+- [GitHub actions example for automatic release drafts and changelog.md creation](https://johanneskonings.dev/github/2021/02/28/github_automatic_releases_and-changelog/) ⭐⭐
+- [Stop writing your changelogs manually](https://tiagomichaelsousa.dev/articles/stop-writing-your-changelogs-manually) ⭐⭐⭐
+- [https://keepachangelog.com](https://keepachangelog.com)
+- [https://common-changelog.org](https://common-changelog.org/)
+- [GitHub Actions for .NET Core NuGet packages](https://dusted.codes/github-actions-for-dotnet-core-nuget-packages) ⭐
+- [Basic guide to Semantic Release](https://thecodinganalyst.github.io/knowledgebase/Basic-guide-to-Semantic-Release/) ⭐⭐
+- [Release workflow guide](https://github.com/semantic-release/semantic-release/blob/master/docs/recipes/release-workflow/README.md) ⭐⭐⭐
+- [semantic release yaml config](https://gist.github.com/ujlbu4/15a305f2e53cb487c39c9484e660903a) ⭐⭐⭐
+- [Yaml format for semantic-release](https://github.com/semantic-release/semantic-release/discussions/2522)
+- [Add an option to output the version that would be publishe](https://github.com/semantic-release/semantic-release/issues/753#top) ⭐
+- [command to just print next version semantic-release would use](https://github.com/semantic-release/semantic-release/issues/1647#top) ⭐
+- [How to use plugins plugins with npx without installing](https://github.com/semantic-release/semantic-release/discussions/2674) ⭐
+- [Placing hooks configuration in .huskyrc, .huskyrc.json or .huskyrc.js file not working](https://github.com/typicode/husky/issues/413)
+- [How do I break a string in YAML over multiple lines?](https://stackoverflow.com/questions/3790454/how-do-i-break-a-string-in-yaml-over-multiple-lines) ⭐
+- [Fix git “tip of your current branch is behind its remote counterpart” - 4 real-world solutions](https://codewithhugo.com/fix-git-failed-to-push-updates-were-rejected/) ⭐
+- [DRYing out Github Actions - Strategies for minimizing repetition in your workflows](https://technology.doximity.com/articles/drying-out-github-actions)
+- [Protected branch with PR requirement prevents release #175](https://github.com/semantic-release/github/issues/175)
+- [`reference already exists` error when pushing tag](https://semantic-release.gitbook.io/semantic-release/support/troubleshooting#reference-already-exists-error-when-pushing-tag) ⭐
+
+# Probot & Gihub App
 - [Series: Creating my first GitHub app with Probot](https://andrewlock.net/series/creating-my-first-github-app-with-probot/) ⭐
 - [Probot App Module](https://probot.github.io/docs/hello-world/) 
 - [Probot Webhooks](https://probot.github.io/docs/webhooks/)
