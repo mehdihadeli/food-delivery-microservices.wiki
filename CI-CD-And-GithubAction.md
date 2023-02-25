@@ -1,10 +1,10 @@
-# Articles
+
+# GitHub Action
 
 ## Resources
 - [https://github.com/GuillaumeFalourd/useful-actions](https://github.com/GuillaumeFalourd/useful-actions) ⭐⭐
 - [https://github.com/GuillaumeFalourd/poc-github-actions](https://github.com/GuillaumeFalourd/poc-github-actions) ⭐⭐
 
-# CI/CD GitHub Action
 ## Articles
 - [Publishing Images With GitHub Actions](https://www.kenmuse.com/blog/publishing-images-with-github-actions/)
 - [About GitHub-hosted runners](https://docs.github.com/en/actions/using-github-hosted-runners/about-github-hosted-runners)
@@ -54,7 +54,6 @@
 
 ## Notes
 - we can't create a `composite-action for` `checkout` because for finding composite-action locally with relative path, repository should be checkout first
-
 
 ## Instructions
 - [fromJSON](https://docs.github.com/en/actions/learn-github-actions/expressions#fromjson)
@@ -181,7 +180,7 @@
 - [https://github.com/EnricoMi/publish-unit-test-result-action](https://github.com/EnricoMi/publish-unit-test-result-action) ⭐⭐
 - [https://github.com/peter-murray/workflow-application-token-action](https://github.com/peter-murray/workflow-application-token-action) ⭐
 
-# Samples
+## Samples
 - [https://github.com/anuraj/MinimalApi](https://github.com/anuraj/MinimalApi/blob/main/.github/workflows/main.yml)
 - [https://github.com/joaopgrassi/dockercompose-azdevops](https://github.com/joaopgrassi/dockercompose-azdevops/blob/main/az-devops/blogapp-pipeline.yaml)
 - [https://github.com/abap-observability-tools/abap-log-exporter](https://github.com/abap-observability-tools/abap-log-exporter)
@@ -200,8 +199,6 @@
 - [https://github.com/colindembovsky/reusable-workflows-env-secrets](https://github.com/colindembovsky/reusable-workflows-env-secrets) ⭐
 - [https://github.com/GuillaumeFalourd/poc-github-actions](https://github.com/GuillaumeFalourd/poc-github-actions) ⭐⭐⭐
 - [https://github.com/LEGO/AsyncAPI.NET](https://github.com/LEGO/AsyncAPI.NET/tree/main/.github/workflows) ⭐⭐
-
-
 
 # Release Note
 - [Automatically generated release notes](https://docs.github.com/en/repositories/releasing-projects-on-github/automatically-generated-release-notes)
