@@ -53,7 +53,7 @@
 - [7 GITHUB ACTIONS TRICKS I WISH I KNEW BEFORE I STARTED](https://yonatankra.com/7-github-actions-tricks-i-wish-i-knew-before-i-started/) ⭐⭐⭐
 
 ## Notes
-- we can't create a `composite-action for` `checkout` because for finding composite-action locally with relative path, repository should be checkout first
+- we can't create a `composite-action` for `checkout` because for finding composite-action locally with relative path, repository should be checkout first
 
 ## Instructions
 - [fromJSON](https://docs.github.com/en/actions/learn-github-actions/expressions#fromjson)
