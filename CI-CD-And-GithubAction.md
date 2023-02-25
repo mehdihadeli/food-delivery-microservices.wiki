@@ -216,6 +216,7 @@
 - [https://github.com/wenqiglantz/customer-service-reusable-workflows-example](https://github.com/wenqiglantz/customer-service-reusable-workflows-example) ⭐
 - [https://github.com/colindembovsky/reusable-workflows-env-secrets](https://github.com/colindembovsky/reusable-workflows-env-secrets) ⭐
 - [https://github.com/GuillaumeFalourd/poc-github-actions](https://github.com/GuillaumeFalourd/poc-github-actions) ⭐⭐⭐
+- [https://github.com/LEGO/AsyncAPI.NET](https://github.com/LEGO/AsyncAPI.NET/tree/main/.github/workflows) ⭐⭐
 
 ## Probot & Gihub App
 
