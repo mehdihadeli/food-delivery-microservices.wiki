@@ -1,4 +1,16 @@
-## Kubernetes
+# K3s
+## Articles
+- [Install Configuration Options](https://docs.k3s.io/installation/configuration)
+- [K3s Server Configuration](https://docs.k3s.io/reference/server-config)
+- [K3s Agent Configuration](https://docs.k3s.io/reference/agent-config)
+- [`/etc/rancher/k3s/k3s.yaml` is world readable](https://github.com/k3s-io/k3s/issues/389)
+
+## Tools
+- [https://github.com/alexellis/k3sup](https://github.com/alexellis/k3sup)
+
+## Notes
+
+# Kubernetes
 - [Local Kubernetes Development with Telepresence](https://www.youtube.com/hashtag/kubernetes)
 
 ## Articles
@@ -35,13 +47,6 @@
 - [https://github.com/stefanprodan/podinfo](https://github.com/stefanprodan/podinfo)
 - [https://github.com/fluxcd/flux2-kustomize-helm-example](https://github.com/fluxcd/flux2-kustomize-helm-example)
 - [https://github.com/WolfgangOfner/MicroserviceDemo](https://github.com/WolfgangOfner/MicroserviceDemo)
-
-# K3s
-## Articles
-- [https://github.com/alexellis/k3sup](https://github.com/alexellis/k3sup)
-- [K3s Server Configuration](https://docs.k3s.io/reference/server-config)
-- [K3s Agent Configuration](https://docs.k3s.io/reference/agent-config)
-- [`/etc/rancher/k3s/k3s.yaml` is world readable](https://github.com/k3s-io/k3s/issues/389)
 
 # Kustomize
 ## Videos
