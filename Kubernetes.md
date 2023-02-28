@@ -4,6 +4,7 @@
 - [K3s Server Configuration](https://docs.k3s.io/reference/server-config)
 - [K3s Agent Configuration](https://docs.k3s.io/reference/agent-config)
 - [`/etc/rancher/k3s/k3s.yaml` is world readable](https://github.com/k3s-io/k3s/issues/389)
+- [Install And Configure Traefik Proxy with Helm](https://traefik.io/blog/install-and-configure-traefik-with-helm/) ⭐
 
 ## Tools
 - [https://github.com/alexellis/k3sup](https://github.com/alexellis/k3sup)
