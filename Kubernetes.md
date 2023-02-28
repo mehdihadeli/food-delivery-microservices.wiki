@@ -13,6 +13,8 @@
 # Kubernetes
 ## Resources
 - [kubectl Cheat Sheet](https://kubernetes.io/docs/reference/kubectl/cheatsheet/) ⭐
+- [kubectl for Docker Users](https://kubernetes.io/docs/reference/kubectl/docker-cli-to-kubectl/)
+- [kubectl-cheatsheet](https://www.bluematador.com/learn/kubectl-cheatsheet)
 
 ## Articles
 - [Tools for working with Kubernetes](https://chris-ayers.com/2022/11/17/tools-for-working-with-kubernetes/)
