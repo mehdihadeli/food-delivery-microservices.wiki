@@ -11,7 +11,9 @@
 ## Notes
 
 # Kubernetes
-- [Local Kubernetes Development with Telepresence](https://www.youtube.com/hashtag/kubernetes)
+
+## Resources
+- [kubectl Cheat Sheet](https://kubernetes.io/docs/reference/kubectl/cheatsheet/)
 
 ## Articles
 - [Tools for working with Kubernetes](https://chris-ayers.com/2022/11/17/tools-for-working-with-kubernetes/)
