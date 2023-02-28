@@ -1,0 +1,2 @@
+# Articles
+- [How to avoid git message "Merge remote-tracking branch xxx/xxxx into xxx" using IntelliJ IDEA?](https://youtrack.jetbrains.com/issue/IDEA-279984/How-to-avoid-git-message-Merge-remote-tracking-branch-xxx-xxxx-into-xxx-using-IntelliJ-IDEA)
