@@ -13,7 +13,8 @@
 # Kubernetes
 
 ## Resources
-- [kubectl Cheat Sheet](https://kubernetes.io/docs/reference/kubectl/cheatsheet/)
+- [kubectl Cheat Sheet](https://kubernetes.io/docs/reference/kubectl/cheatsheet/) ⭐
+- [Command line tool (kubectl)](https://kubernetes.io/docs/reference/kubectl/) ⭐
 
 ## Articles
 - [Tools for working with Kubernetes](https://chris-ayers.com/2022/11/17/tools-for-working-with-kubernetes/)
