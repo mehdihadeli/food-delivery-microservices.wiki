@@ -4,7 +4,10 @@
 - [K3s Server Configuration](https://docs.k3s.io/reference/server-config)
 - [K3s Agent Configuration](https://docs.k3s.io/reference/agent-config)
 - [`/etc/rancher/k3s/k3s.yaml` is world readable](https://github.com/k3s-io/k3s/issues/389)
-- [Install And Configure Traefik Proxy with Helm](https://traefik.io/blog/install-and-configure-traefik-with-helm/) ⭐
+- [Install And Configure Traefik Proxy with Helm](https://traefik.io/blog/install-and-configure-traefik-with-helm/) 
+- [Use the Helm Chart](https://doc.traefik.io/traefik/getting-started/install-traefik/#use-the-helm-chart) ⭐
+- [Traefik & Kubernetes](https://doc.traefik.io/traefik/providers/kubernetes-ingress/) ⭐
+- [Quick Start Traefik](https://doc.traefik.io/traefik/getting-started/quick-start-with-kubernetes/) ⭐
 
 ## Tools
 - [https://github.com/alexellis/k3sup](https://github.com/alexellis/k3sup)
@@ -30,10 +33,6 @@
 - [Checking Kubernetes services status](https://www.ibm.com/docs/en/mvi/1.1.2?topic=environment-checking-kubernetes-services-status)
 - [How to retry image pull in a kubernetes Pods?](https://stackoverflow.com/questions/40259178/how-to-retry-image-pull-in-a-kubernetes-pods)
 - [Deploy and Access the Kubernetes Dashboard](https://kubernetes.io/docs/tasks/access-application-cluster/web-ui-dashboard/)
-- [Install And Configure Traefik Proxy with Helm](https://traefik.io/blog/install-and-configure-traefik-with-helm/) 
-- [Use the Helm Chart](https://doc.traefik.io/traefik/getting-started/install-traefik/#use-the-helm-chart) ⭐
-- [Traefik & Kubernetes](https://doc.traefik.io/traefik/providers/kubernetes-ingress/) ⭐
-- [Quick Start Traefik](https://doc.traefik.io/traefik/getting-started/quick-start-with-kubernetes/) ⭐
 - [Checking Kubernetes services status](https://www.ibm.com/docs/en/mvi/1.1.2?topic=environment-checking-kubernetes-services-status)
 - [How to retry image pull in a kubernetes Pods?](https://stackoverflow.com/questions/40259178/how-to-retry-image-pull-in-a-kubernetes-pods)
 - [Deploy and Access the Kubernetes Dashboard](https://kubernetes.io/docs/tasks/access-application-cluster/web-ui-dashboard/)
