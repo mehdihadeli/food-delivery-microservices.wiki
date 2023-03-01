@@ -40,6 +40,7 @@
 - [How to set helpful aliases for Kubernetes commands in Ubuntu 20.04](https://brain2life.hashnode.dev/how-to-set-helpful-aliases-for-kubernetes-commands-in-ubuntu-2004) ⭐
 - [Daily useful Kubernetes aliases](https://blog.devgenius.io/daily-useful-kubernetes-aliases-c35f7f411f39) ⭐
 - [Assigning Static IP Addresses in WSL2](https://gist.github.com/wllmsash/1636b86eed45e4024fb9b7ecd25378ce)
+- [How to Make the Most of Kubernetes Environment Variables](https://release.com/blog/kubernetes-environment-variables)
 
 ## Tools
 - [https://github.com/telepresenceio/telepresence](https://github.com/telepresenceio/telepresence)
