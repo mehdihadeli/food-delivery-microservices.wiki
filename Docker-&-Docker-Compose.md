@@ -131,3 +131,4 @@ dotnet dev-certs https --clean --import https.pfx --password $CREDENTIAL_PLACEHO
 
 ## Notes
 - Substitute for replacing evnironment only support from [`.env file`](https://docs.docker.com/compose/environment-variables/set-environment-variables/#substitute-with-an-env-file) substitute and [`shell substitute`](https://docs.docker.com/compose/environment-variables/set-environment-variables/#substitute-from-the-shell) for reading shell based environemnts
+- Substitute env files and repacing inner docker-compose files with `--env-file` and pass the file as an argument in the CLI, If the --env-file is not used in the command line, the .env file is loaded by default(docker compose --env-file ./config/.env.dev up)
