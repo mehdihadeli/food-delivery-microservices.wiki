@@ -5,3 +5,4 @@
 # Traefik
 ## Articles
 - [Install And Configure Traefik Proxy with Helm](https://traefik.io/blog/install-and-configure-traefik-with-helm/) ⭐
+- [Traefik & Kubernetes](https://doc.traefik.io/traefik/providers/kubernetes-ingress/) ⭐
