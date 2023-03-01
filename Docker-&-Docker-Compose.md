@@ -128,3 +128,6 @@ dotnet dev-certs https --clean --import https.pfx --password $CREDENTIAL_PLACEHO
 - [Docker Compose keep container running](https://stackoverflow.com/questions/38546755/docker-compose-keep-container-running) ⭐⭐
 - [Interactive Shell Using Docker Compose](https://www.baeldung.com/ops/docker-compose-interactive-shell) ⭐
 - [Interactive shell using Docker Compose - StackOverflow](https://stackoverflow.com/questions/36249744/interactive-shell-using-docker-compose)
+
+## Notes
+- Substitute for replacing evnironment only support from [`.env file`](https://docs.docker.com/compose/environment-variables/set-environment-variables/#substitute-with-an-env-file) substitute and [`shell substitute`](https://docs.docker.com/compose/environment-variables/set-environment-variables/#substitute-from-the-shell) for reading shell based environemnts
