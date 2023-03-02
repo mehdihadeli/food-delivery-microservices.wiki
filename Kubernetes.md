@@ -55,8 +55,9 @@
 - [See Garden.io in Action | Platform Demo](https://www.youtube.com/watch?v=M4uHHIoi6hs)
 
 ## Notes
-- `load balancer` service type route traffic to one of our cluster nodes with using `node port` service on that node, so for each load balancer service type we need a dedicated IP and it has cost
-- `load balancer` service type for choosing one node on the cluster and connect to ingress node port on the cluster node, with this approach we decrease cost, because if we want for each service in our node to create a separated load balancer service type it should allocate separate ip for that and it is expensive, so we create a load balancer service type (for load balance between nodes) that point to just a ingress for handling all internal service
+- `load balancer` service type for choosing one node on the cluster and connect to node port on the cluster node, if we want for each service in our node create a separated load balancer service type it should allocate separate ip for that and with this ip connect to a node port on the cluster and then connect to internal service and container and it is expensive.
+- if we have to add one more service to our node and access it from another URL. In this case, we will have to add another load balancer to our cluster. This means that each service exposed with a LoadBalancer will get its own IP address and we will have to pay for each of these load balancers which can be quite expensive.
+- Ingress is not actually a type of service. Instead, it is an entry point that sits in front of multiple services in the cluster. It can be defined as a collection of routing rules that govern how external users access services running inside a Kubernetes cluster.
 
 ## Samples
 - [https://github.com/baotoq/micro-commerce](https://github.com/baotoq/micro-commerce/tree/master/deploy/k8s)
