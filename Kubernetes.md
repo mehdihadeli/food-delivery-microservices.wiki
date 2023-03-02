@@ -41,6 +41,7 @@
 - [Daily useful Kubernetes aliases](https://blog.devgenius.io/daily-useful-kubernetes-aliases-c35f7f411f39) ⭐
 - [Assigning Static IP Addresses in WSL2](https://gist.github.com/wllmsash/1636b86eed45e4024fb9b7ecd25378ce)
 - [How to Make the Most of Kubernetes Environment Variables](https://release.com/blog/kubernetes-environment-variables)
+- [Understanding Kubernetes services & ingress networking](https://www.cortex.io/post/understanding-kubernetes-services-ingress-networking) ⭐
 
 ## Tools
 - [https://github.com/telepresenceio/telepresence](https://github.com/telepresenceio/telepresence)
@@ -55,6 +56,7 @@
 
 ## Notes
 - `load balancer` service type route traffic to one of our cluster nodes with using `node port` service on that node, so for each load balancer service type we need a dedicated IP and it has cost
+- `load balancer` service type for choosing one node on the cluster and connect to ingress node port on the cluster node, with this approach we decrease cost, because if we want for each service in our node to create a separated load balancer service type it should allocate separate ip for that and it is expensive, so we create a load balancer service type (for load balance between nodes) that point to just a ingress for handling all internal service
 
 ## Samples
 - [https://github.com/baotoq/micro-commerce](https://github.com/baotoq/micro-commerce/tree/master/deploy/k8s)
