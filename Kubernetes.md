@@ -45,12 +45,16 @@
 ## Tools
 - [https://github.com/telepresenceio/telepresence](https://github.com/telepresenceio/telepresence)
 - [https://github.com/garden-io/garden](https://github.com/garden-io/garden)
+- [https://github.com/kubernetes-sigs/kustomize](https://github.com/kubernetes-sigs/kustomize)
 
 ## Videos
 - [Local Kubernetes Development with Telepresence](https://www.youtube.com/watch?v=k0C2M8_8olg)
 - [Building Microservice Systems Without Cooking Your Laptop](https://www.youtube.com/watch?v=7bMWqlXF6C0)
 - [Getting started with Garden Part1](https://www.youtube.com/watch?v=3gMJWGV0WE8)
 - [See Garden.io in Action | Platform Demo](https://www.youtube.com/watch?v=M4uHHIoi6hs)
+
+## Notes
+- `load balancer` service type route traffic to one of our cluster nodes with using `node port` service on that node, so for each load balancer service type we need a dedicated IP and it has cost
 
 ## Samples
 - [https://github.com/baotoq/micro-commerce](https://github.com/baotoq/micro-commerce/tree/master/deploy/k8s)
