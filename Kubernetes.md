@@ -77,6 +77,7 @@
 # Kustomize
 ## Videos
 - [Getting started with Kustomize tool for Kubernetes](https://www.youtube.com/watch?v=ASK6p2r-Yrk)
+- [Simplify Kubernetes YAML with Kustomize](https://www.youtube.com/watch?v=5gsHYdiD6v8)
 
 ## Samples
 - [https://github.com/fluxcd/flux2-kustomize-helm-example](https://github.com/fluxcd/flux2-kustomize-helm-example)
