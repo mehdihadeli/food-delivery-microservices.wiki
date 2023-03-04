@@ -80,6 +80,7 @@
 - [Simplify Kubernetes YAML with Kustomize](https://www.youtube.com/watch?v=5gsHYdiD6v8)
 
 ## Samples
+- [https://github.com/marcel-dempers/docker-development-youtube-series/tree/master/kubernetes/kustomize](https://github.com/marcel-dempers/docker-development-youtube-series/tree/master/kubernetes/kustomize)
 - [https://github.com/fluxcd/flux2-kustomize-helm-example](https://github.com/fluxcd/flux2-kustomize-helm-example)
 
 # Helm
