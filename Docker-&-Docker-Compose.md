@@ -64,6 +64,7 @@
 - [Removing unused intermediate docker images automatically](https://medium.com/@cikupin/removing-unused-intermediate-docker-images-automatically-25e453c514ea)
 - [Enforce HTTPS in ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/security/enforcing-ssl)
 - [Hosting ASP.NET Core images with Docker over HTTPS](https://learn.microsoft.com/en-us/aspnet/core/security/docker-https)
+- [Docker and .Net — Environment variables and appsettings.json](https://levelup.gitconnected.com/docker-environment-variables-appsettings-json-net-bdac052bf3db)
 
 ## Videos
 - [Debugging .NET Core in Docker with VSCode](https://www.youtube.com/watch?v=ds2bud0ZYTY) ⭐
