@@ -89,6 +89,15 @@
 - [https://github.com/fluxcd/flux2-kustomize-helm-example](https://github.com/fluxcd/flux2-kustomize-helm-example)
 
 # Helm
+## Articles
+- [Getting Started With Helm 3](https://www.thorsten-hans.com/getting-started-with-helm3/)
+
+## Videos
+- [Introduction to Helm | Kubernetes Tutorial | Beginners Guide](https://www.youtube.com/watch?v=5_J7RWLLVeQ)
+- [Package Management with Helm // Kubernetes Tutorial](https://www.youtube.com/watch?v=zka4lJbA-y4)
+- [What is Helm in Kubernetes? Helm and Helm Charts explained](https://www.youtube.com/watch?v=-ykwb1d0DXU)
+- [Helm vs Kustomize - The Fight Between Templating and Patching in Kubernetes](https://www.youtube.com/watch?v=ZMFYSm0ldQ0)
+
 ## Samples
 - [komodorio/helm-dashboard](https://github.com/komodorio/helm-dashboard) - The missing UI for Helm - visualize your releases
 - [https://github.com/okteto/movies-with-helm](https://github.com/okteto/movies-with-helm)
