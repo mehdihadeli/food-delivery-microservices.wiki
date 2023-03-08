@@ -59,8 +59,7 @@ echo '{ "path": "git-cz" }' > ~/.czrc
 - [bevry/dorothy](https://github.com/bevry/dorothy) - A better dotfile ecosystem with cross-platform automations. Supports fish, zsh, bash, mac, linux, windows. Zero to hero in minutes on new and existing machines.
 - [kazhala/dotbare](https://github.com/kazhala/dotbare) - Manage dotfiles and any git directories interactively with fzf ⭐⭐
 - [NikiforovAll/dotbot](https://github.com/NikiforovAll/dotbot)  ⭐⭐
-- [anishathalye/dotbot](https://github.com/anishathalye/dotbot) - A tool that bootstraps your dotfiles  ⭐⭐
-- [anishathalye/dotfiles_template](https://github.com/anishathalye/dotfiles_template)  ⭐⭐
+- [anishathalye/dotfiles](https://github.com/anishathalye/dotfiles) - A tool that bootstraps your dotfiles  ⭐⭐
 - [felipecrs/dotfiles](https://github.com/felipecrs/dotfiles) - Bootstrap your Ubuntu in a single command! ⭐⭐
 - [nickjj/dotfiles](https://github.com/nickjj/dotfiles) ⭐⭐
 - [ecarlson94/dotfiles](https://github.com/ecarlson94/dotfiles) - dotfiles and machine setup scripts. ⭐
