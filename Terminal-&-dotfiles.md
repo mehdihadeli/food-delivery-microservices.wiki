@@ -63,3 +63,4 @@ echo '{ "path": "git-cz" }' > ~/.czrc
 - [anishathalye/dotfiles_template](https://github.com/anishathalye/dotfiles_template)  ⭐⭐
 - [felipecrs/dotfiles](https://github.com/felipecrs/dotfiles) - Bootstrap your Ubuntu in a single command! ⭐⭐
 - [nickjj/dotfiles](https://github.com/nickjj/dotfiles) ⭐⭐
+- [ecarlson94/dotfiles](https://github.com/ecarlson94/dotfiles) - dotfiles and machine setup scripts. ⭐
