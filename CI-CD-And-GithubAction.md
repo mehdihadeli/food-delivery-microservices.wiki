@@ -54,6 +54,7 @@
 
 ## Videos
 - [Level-up Your DevOps with GitHub Actions and Kubernetes](https://www.youtube.com/watch?v=TMbXwNtuAJo)
+- [Build and deploy to Kubernetes using Github Actions](https://www.youtube.com/watch?v=xHBiawlGO7s)
 
 ## Notes
 - we can't create a `composite-action` for `checkout` because for finding composite-action locally with relative path, repository should be checkout first
