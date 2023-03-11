@@ -52,6 +52,9 @@
 - [checkout@v2 not getting recent commits](https://github.com/actions/checkout/issues/439) ⭐⭐
 - [7 GITHUB ACTIONS TRICKS I WISH I KNEW BEFORE I STARTED](https://yonatankra.com/7-github-actions-tricks-i-wish-i-knew-before-i-started/) ⭐⭐⭐
 
+## Videos
+- [Level-up Your DevOps with GitHub Actions and Kubernetes](https://www.youtube.com/watch?v=TMbXwNtuAJo)
+
 ## Notes
 - we can't create a `composite-action` for `checkout` because for finding composite-action locally with relative path, repository should be checkout first
 
