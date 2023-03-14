@@ -95,6 +95,7 @@ uPBp3M)
 - [https://github.com/joseftw/jos.tests](https://github.com/joseftw/jos.tests) ⭐
 - [https://github.com/grafana/k6-learn](https://github.com/grafana/k6-learn) ⭐
 - [https://github.com/ServiceComposer/ServiceComposer.AspNetCore.Tests](https://github.com/ServiceComposer/ServiceComposer.AspNetCore/tree/master/src/ServiceComposer.AspNetCore.Tests)
+- [jasontaylordev/ndc-cleanarchitecture-2020](https://github.com/jasontaylordev/ndc-cleanarchitecture-2020)
 
 # Libraries
 - [https://github.com/SimonCropp/XunitContext](https://github.com/SimonCropp/XunitContext)
