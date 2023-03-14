@@ -31,6 +31,9 @@
 - [The cleanest way to use Docker for testing in .NET](https://www.youtube.com/watch?v=8IRNC7qZBmk)
 - [The BEST way to reset your database for testing in .NET](https://www.youtube.com/watch?v=E4TeWBFzcCw)
 
+## Notes
+- Separating our tests into different classes based on functionality can also help you to avoid having overly large and complex test classes, which can be difficult to read and maintain.
+
 # Xunit
 
 ## Articles
