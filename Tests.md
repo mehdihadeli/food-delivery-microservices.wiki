@@ -80,6 +80,7 @@ uPBp3M)
 - [https://github.com/kgrzybek/modular-monolith-with-ddd](https://github.com/kgrzybek/modular-monolith-with-ddd)
 - [https://github.com/DijanaPenic/DDD-VShop](https://github.com/DijanaPenic/DDD-VShop)
 - [https://github.com/pdevito3/PeakLimsApi](https://github.com/pdevito3/PeakLimsApi) ⭐
+- [https://github.com/pdevito3/PatientPlayground](https://github.com/pdevito3/PatientPlayground) ⭐
 - [https://github.com/MarkNijhof/Fohjin](https://github.com/MarkNijhof/Fohjin/)
 - [https://github.com/ChrisKlug/asp-net-core-integration-testing-demo](https://github.com/ChrisKlug/asp-net-core-integration-testing-demo)
 - [https://github.com/Igor-Pchelko/blog-wiremock-integration-test](https://github.com/Igor-Pchelko/blog-wiremock-integration-test)
