@@ -28,6 +28,7 @@
 - [You are naming your tests wrong!](https://enterprisecraftsmanship.com/posts/you-naming-tests-wrong/) ⭐⭐
 - [The “Best Practices” of Nested Unit Tests](https://www.testwithspring.com/lesson/the-best-practices-of-nested-unit-tests/)
 - [Writing Nested Unit Tests](https://www.testwithspring.com/lesson/writing-nested-unit-tests/)
+- [Using Context/Specification to better express complicated tests](https://jeremydmiller.com/2022/10/24/using-context-specification-to-better-express-complicated-tests/)
 
 ## Videos
 - [The cleanest way to use Docker for testing in .NET](https://www.youtube.com/watch?v=8IRNC7qZBmk)
