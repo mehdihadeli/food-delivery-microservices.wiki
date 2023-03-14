@@ -26,6 +26,7 @@
 - [Prevent generating negative numbers with auto bogus](https://github.com/nickdodd79/AutoBogus/issues/99)
 - [How to Setup Integration Tests in .NET Without a WebApplicationFactory](https://wrapt.dev/blog/integration-tests-in-dotnet-without-webappfactory)
 - [You are naming your tests wrong!](https://enterprisecraftsmanship.com/posts/you-naming-tests-wrong/) ⭐⭐
+- [The “Best Practices” of Nested Unit Tests](https://www.testwithspring.com/lesson/the-best-practices-of-nested-unit-tests/)
 
 ## Videos
 - [The cleanest way to use Docker for testing in .NET](https://www.youtube.com/watch?v=8IRNC7qZBmk)
