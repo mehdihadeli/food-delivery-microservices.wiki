@@ -81,6 +81,7 @@ uPBp3M)
 - [https://github.com/DijanaPenic/DDD-VShop](https://github.com/DijanaPenic/DDD-VShop)
 - [https://github.com/pdevito3/PeakLimsApi](https://github.com/pdevito3/PeakLimsApi) ⭐
 - [https://github.com/pdevito3/PatientPlayground](https://github.com/pdevito3/PatientPlayground) ⭐
+- [https://github.com/pdevito3/TestingServiceRegistration](https://github.com/pdevito3/TestingServiceRegistration) ⭐
 - [https://github.com/MarkNijhof/Fohjin](https://github.com/MarkNijhof/Fohjin/)
 - [https://github.com/ChrisKlug/asp-net-core-integration-testing-demo](https://github.com/ChrisKlug/asp-net-core-integration-testing-demo)
 - [https://github.com/Igor-Pchelko/blog-wiremock-integration-test](https://github.com/Igor-Pchelko/blog-wiremock-integration-test)
@@ -89,7 +90,6 @@ uPBp3M)
 - [https://github.com/ChrisKlug/asp-net-core-integration-testing-demo](https://github.com/ChrisKlug/asp-net-core-integration-testing-demo)
 - [https://github.com/timdeschryver/HowToTestYourCsharpWebApi](https://github.com/timdeschryver/HowToTestYourCsharpWebApi)
 - [https://github.com/benjaminsampica/DynamoLeagueBlazor](https://github.com/benjaminsampica/DynamoLeagueBlazor)
-- [https://github.com/pdevito3/TestingServiceRegistration](https://github.com/pdevito3/TestingServiceRegistration) ⭐
 - [davidfowl/TodoApi](https://github.com/davidfowl/TodoApi)
 - [https://github.com/mehdihadeli/WebApplicationFactoryWithHost-Sample](https://github.com/mehdihadeli/WebApplicationFactoryWithHost-Sample)
 - [https://github.com/joseftw/jos.tests](https://github.com/joseftw/jos.tests) ⭐
