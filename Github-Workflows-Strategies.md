@@ -32,7 +32,7 @@
   - Create a feature branch for each new feature
   - Create a pull request for merging feature to develop branch
   - Merge back develop to all feature branches
-  - merge, `develop` to `main` locally 
+  - [merge](https://youtrack.jetbrains.com/issue/IDEA-279984/How-to-avoid-git-message-Merge-remote-tracking-branch-xxx-xxxx-into-xxx-using-IntelliJ-IDEA), `develop` to `main` locally 
 
 ## Tools
 - [compilerla/conventional-pre-commit](https://github.com/compilerla/conventional-pre-commit) - A pre-commit hook that checks commit messages for Conventional Commits formatting
