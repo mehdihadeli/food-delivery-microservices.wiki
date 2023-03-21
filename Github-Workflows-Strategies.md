@@ -27,6 +27,13 @@
 - [The gitflow workflow - in less than 5 mins.](https://www.youtube.com/watch?v=1SXpE08hvGs) ⭐⭐
 - [Git Flow vs GitHub Flow: What You Need to Know](https://www.youtube.com/watch?v=hG_P6IRAjNQ) ⭐
 
+## Notes
+- My GitHub work flow:
+  - Create a feature branch for each new feature
+  - Create a pull request for merging feature to develop branch
+  - Merge back develop to all feature branches
+  - merge, `develop` to `main` locally 
+
 ## Tools
 - [compilerla/conventional-pre-commit](https://github.com/compilerla/conventional-pre-commit) - A pre-commit hook that checks commit messages for Conventional Commits formatting
 - [carloscuesta/gitmoji](https://github.com/carloscuesta/gitmoji) - An emoji guide for your commit messages. 😜
