@@ -32,3 +32,4 @@
 - [https://github.com/AntonioFalcaoJr/Dotnet6.GraphQL4.WebApplication](https://github.com/AntonioFalcaoJr/Dotnet6.GraphQL4.WebApplication)
 - [https://github.com/thangchung/coffeeshop-on-nomad](https://github.com/thangchung/coffeeshop-on-nomad)
 - [https://github.com/oskardudycz/EventSourcing.NetCore/tree/main/Sample/HotelManagement](https://github.com/oskardudycz/EventSourcing.NetCore/tree/main/Sample/HotelManagement)
+- [https://github.com/matt-bentley/DDDMart](https://github.com/matt-bentley/DDDMart)
