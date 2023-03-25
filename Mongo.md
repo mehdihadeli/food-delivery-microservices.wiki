@@ -22,9 +22,9 @@
 - [https://github.com/alexandre-spieser/mongodb-generic-repository](https://github.com/alexandre-spieser/mongodb-generic-repository)
 - [https://github.com/TurnerSoftware/MongoFramework](https://github.com/TurnerSoftware/MongoFramework)
 - [https://github.com/dj-nitehawk/MongoDB.Entities](https://github.com/dj-nitehawk/MongoDB.Entities)
-- [https://github.com/dj-nitehawk/MongoWebApiStarter](https://github.com/dj-nitehawk/MongoWebApiStarter)
-- [https://github.com/dj-nitehawk/MongoDB-Entities-Repository-Pattern](https://github.com/dj-nitehawk/MongoDB-Entities-Repository-Pattern)
+- [https://github.com/Parkbee/mongo-db](https://github.com/Parkbee/mongo-db)
 
 # Samples
 - [https://github.com/dj-nitehawk/MongoWebApiStarter](https://github.com/dj-nitehawk/MongoWebApiStarter)
 - [https://github.com/anuraj/BookStoreApi](https://github.com/anuraj/BookStoreApi)
+- [https://github.com/dj-nitehawk/MongoDB-Entities-Repository-Pattern](https://github.com/dj-nitehawk/MongoDB-Entities-Repository-Pattern)
