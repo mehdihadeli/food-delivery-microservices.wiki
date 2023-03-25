@@ -23,6 +23,7 @@
 - [https://github.com/TurnerSoftware/MongoFramework](https://github.com/TurnerSoftware/MongoFramework)
 - [https://github.com/dj-nitehawk/MongoDB.Entities](https://github.com/dj-nitehawk/MongoDB.Entities)
 - [https://github.com/Parkbee/mongo-db](https://github.com/Parkbee/mongo-db)
+- [https://github.com/brunobritodev/MongoDB-RepositoryUoWPatterns](https://github.com/brunobritodev/MongoDB-RepositoryUoWPatterns)
 
 # Samples
 - [https://github.com/dj-nitehawk/MongoWebApiStarter](https://github.com/dj-nitehawk/MongoWebApiStarter)
