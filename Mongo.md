@@ -6,6 +6,7 @@
 - [What is new way of setting DateTimeSerializationOptions.Defaults in mongodb c# driver?](https://stackoverflow.com/questions/16185262/what-is-new-way-of-setting-datetimeserializationoptions-defaults-in-mongodb-c-sh)
 - [Serialization](http://mongodb.github.io/mongo-csharp-driver/2.18/reference/bson/serialization/)
 - [GuidSerializer changes](http://mongodb.github.io/mongo-csharp-driver/2.18/reference/bson/guidserialization/serializerchanges/guidserializerchanges/)
+- [Implementing CRUD operations with ASP.NET Core Web API and Mongo DB](https://dotnetthoughts.net/implementing-crud-operations-with-webapi-and-mongodb/) ⭐
 
 # Notes
  - we might get this error "there is already a serializer registered for type". Because we cannot register the same type of serializer 2 times. But we can write our own serializer and register it with `RegisterSerializationProvider`, this serializer will work `before default serializers`.
