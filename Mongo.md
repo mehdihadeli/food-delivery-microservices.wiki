@@ -8,6 +8,9 @@
 - [GuidSerializer changes](http://mongodb.github.io/mongo-csharp-driver/2.18/reference/bson/guidserialization/serializerchanges/guidserializerchanges/)
 - [Implementing CRUD operations with ASP.NET Core Web API and Mongo DB](https://dotnetthoughts.net/implementing-crud-operations-with-webapi-and-mongodb/) ⭐
 
+# Videos
+- [Making MongoDB Easy for Entity Framework Users with MongoFramework](https://www.youtube.com/watch?v=qsFyJSCz50Q) ⭐
+
 # Notes
  - we might get this error "there is already a serializer registered for type". Because we cannot register the same type of serializer 2 times. But we can write our own serializer and register it with `RegisterSerializationProvider`, this serializer will work `before default serializers`.
 - the serializers registrations and conventions should call just `once` in the whole of the application, otherwise we get error
