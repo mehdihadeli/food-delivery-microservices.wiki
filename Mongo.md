@@ -9,6 +9,7 @@
 - [Implementing CRUD operations with ASP.NET Core Web API and Mongo DB](https://dotnetthoughts.net/implementing-crud-operations-with-webapi-and-mongodb/) ⭐
 - [NoSQL – MongoDB Repository Implementation in .NET Core with Unit Testing example](https://www.thecodebuzz.com/mongodb-repository-implementation-unit-testing-net-core-example/) ⭐
 - [Unit Testing and Mock MongoDB DbContext in ASP.NET Core](https://www.thecodebuzz.com/unit-testing-mocking-dbcontext-mongo-db-asp-net-core/) ⭐
+- [Unit Testing and Mocking MongoDB Extension Method in ASP.NET Core](https://www.thecodebuzz.com/mongodb-driver-mocking-unit-testing-iasynccursor-async-method-part1/) ⭐
 
 # Videos
 - [Making MongoDB Easy for Entity Framework Users with MongoFramework](https://www.youtube.com/watch?v=qsFyJSCz50Q) ⭐
