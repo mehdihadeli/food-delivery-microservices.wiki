@@ -2,6 +2,7 @@
 - [https://github.com/mariuszgil/awesome-eventstorming](https://github.com/mariuszgil/awesome-eventstorming)
 
 # Articles
+- [Design Level Event Storming with examples!](https://mrpicky.dev/design-level-event-storming-with-examples/)
 
 # Videos
 - [Crunching 'real-life stories' with DDD & Event Storming - Kenny Baas-Schwegler - KanDDDinsky 201](https://www.youtube.com/watch?v=WvkBKvMnyuc) ⭐
