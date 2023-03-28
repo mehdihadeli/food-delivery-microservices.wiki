@@ -108,5 +108,5 @@ uPBp3M)
 - [https://github.com/SimonCropp/XunitContext](https://github.com/SimonCropp/XunitContext)
 - [https://github.com/EasyNetQ/EasyNetQ.Management.Client](https://github.com/EasyNetQ/EasyNetQ.Management.Client)
 - [https://github.com/thinkco/rabbitmq-httpclient-dotnet](https://github.com/thinkco/rabbitmq-httpclient-dotnet) 
-
+- [https://github.com/basdijkstra/rest-assured-net](https://github.com/basdijkstra/rest-assured-net/wiki/Usage-Guide)
 
