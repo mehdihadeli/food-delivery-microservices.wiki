@@ -1,5 +1,6 @@
 # Articles
 - [Generating sortable Guids using NewId](https://andrewlock.net/generating-sortable-guids-using-newid/)
+- [NewID](https://masstransit.io/documentation/patterns/newid#newid)
 
 # Libraries
 - [RobThree/NUlid](https://github.com/RobThree/NUlid) - .Net ULID implementation
