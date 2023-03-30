@@ -1,3 +1,6 @@
+# Articles
+- [Generating sortable Guids using NewId](https://andrewlock.net/generating-sortable-guids-using-newid/)
+
 # Libraries
 - [RobThree/NUlid](https://github.com/RobThree/NUlid) - .Net ULID implementation
 - [RobThree/IdGen](https://github.com/RobThree/IdGen) - Twitter Snowflake-alike ID generator for .Net
