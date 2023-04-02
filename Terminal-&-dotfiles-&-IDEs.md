@@ -15,6 +15,7 @@
 - [Managing Your Dotfiles](https://www.anishathalye.com/2014/08/03/managing-your-dotfiles/) ⭐
 - [Source-controlling Config files in Git (dotfiles?)](https://www.danclarke.com/config-files-in-git) ⭐⭐
 - [CLI tools you won't be able to live without](https://dev.to/lissy93/cli-tools-you-cant-live-without-57f6) ⭐⭐
+- [How to avoid git message "Merge remote-tracking branch xxx/xxxx into xxx" using IntelliJ IDEA?](https://youtrack.jetbrains.com/issue/IDEA-279984/How-to-avoid-git-message-Merge-remote-tracking-branch-xxx-xxxx-into-xxx-using-IntelliJ-IDEA)
 
 # Videos
 - [Windows Terminal, NeoVim, OhMyPosh!... Awesome combo!](https://www.youtube.com/watch?v=v34n_lgOe1c) ⭐
