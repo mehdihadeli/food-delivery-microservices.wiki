@@ -58,6 +58,10 @@ uPBp3M)
 ## Videos
 - [Testing like a PRO with XUnit & Localstack - .NET 7](https://www.youtube.com/watch?v=Ad7wr)
 
+# Contract Test
+## Sample
+- [https://github.com/ddubson/contract-testing-dotnetcore-example](https://github.com/ddubson/contract-testing-dotnetcore-example)
+
 # Snapshot Test
 ## Videos
 - [Snapshot Testing in .NET with Verify](https://www.youtube.com/watch?v=rS32vjMve48)
