@@ -59,8 +59,16 @@ uPBp3M)
 - [Testing like a PRO with XUnit & Localstack - .NET 7](https://www.youtube.com/watch?v=Ad7wr)
 
 # Contract Test
+
+## Articles
+- [An introduction to contract testing - part 1 - meet the players](https://www.ontestautomation.com/an-introduction-to-contract-testing-part-1-meet-the-players/)
+
 ## Sample
 - [https://github.com/ddubson/contract-testing-dotnetcore-example](https://github.com/ddubson/contract-testing-dotnetcore-example)
+- [https://github.com/pact-foundation/pact-net](https://github.com/pact-foundation/pact-net)
+- [https://github.com/DiUS/pact-workshop-dotnet-core-v3](https://github.com/DiUS/pact-workshop-dotnet-core-v3/)
+- [https://github.com/WireMock-Net/WireMock.Net/wiki/Pact](https://github.com/WireMock-Net/WireMock.Net/wiki/Pact)
+- [https://github.com/StefH/PactExample](https://github.com/StefH/PactExample)
 
 # Snapshot Test
 ## Videos
