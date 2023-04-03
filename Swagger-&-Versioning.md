@@ -18,6 +18,8 @@
 - [Issue: WithSummary and WithDescription deson't work in minimal api](https://github.com/dotnet/aspnetcore/issues/45082)
 - [Issue: Using WithSummary() for Minimal API endpoints does not render when using Swashbuckle.AspNetCore](https://github.com/dotnet/aspnetcore/issues/40753)
 - [Issue: Add support for WithSummary and WithDescription metadata](https://github.com/domaindrivendev/Swashbuckle.AspNetCore/pull/2414)
+- [Contract first OpenAPI development (but still use Swagger UI with ASP.NET Core)](https://blog.codingmilitia.com/2023/04/02/contract-first-openapi-development-but-still-use-swagger-ui-with-asp.net-core/)
+- [Auto generated WebAPI client library with NSwag](https://cezarypiatek.github.io/post/auto-generated-web-api-client/)
 
 # Samples
 - [https://github.com/dotnet/aspnet-api-versioning/tree/main/examples/AspNetCore/WebApi](https://github.com/dotnet/aspnet-api-versioning/tree/main/examples/AspNetCore/WebApi) ⭐⭐
