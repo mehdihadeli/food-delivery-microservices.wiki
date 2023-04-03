@@ -3,6 +3,7 @@
 - [AsyncAPI – Documentation of event- and message-driven architectures](https://blog.codecentric.de/en/2021/09/asyncapi-documentation-event-message-driven-architectures/)
 - [An introduction to the AsyncAPI specification](https://dev.to/eminetto/an-introduction-to-the-asyncapi-specification-4m6d)
 - [DOCUMENT YOUR EVENT-DRIVEN ARCHITECTURE](https://serverlessland.com/event-driven-architecture/visuals/document-event-driven-architectures)
+- [Async API sample on editor-next.swagger.io](https://editor-next.swagger.io/?_ga=2.66076525.239444573.1680516841-1293467649.1678962298)
 
 # Videos
 - [Design-First for Event Driven APIs with AsyncAPI](https://www.youtube.com/watch?v=jKSZfD66zKM)
