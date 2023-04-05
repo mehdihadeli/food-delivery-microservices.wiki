@@ -14,3 +14,4 @@ Behind the scenes of minimal APIs - Part 6](https://andrewlock.net/behind-the-sc
 - [Minimal API validation with ASP.NET 7.0 Endpoint Filters](https://benfoster.io/blog/minimal-api-validation-endpoint-filters/) ⭐⭐ 
 - [What’s New in .NET 7 for Minimal APIs?](https://www.telerik.com/blogs/whats-new-dotnet-7-minimal-apis)
 - [How to handle errors in Minimal API apps](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/minimal-apis/handle-errrors/)
+- [.NET 7 Preview 5: Using [AsParameters] Attribute for Parameter Binding in Minimal APIs](https://jaliyaudagedara.blogspot.com/2022/07/net-7-preview-5-using-asparameters.html) ⭐
