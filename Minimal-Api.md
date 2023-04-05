@@ -15,3 +15,5 @@ Behind the scenes of minimal APIs - Part 6](https://andrewlock.net/behind-the-sc
 - [What’s New in .NET 7 for Minimal APIs?](https://www.telerik.com/blogs/whats-new-dotnet-7-minimal-apis)
 - [How to handle errors in Minimal API apps](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/minimal-apis/handle-errrors/)
 - [.NET 7 Preview 5: Using [AsParameters] Attribute for Parameter Binding in Minimal APIs](https://jaliyaudagedara.blogspot.com/2022/07/net-7-preview-5-using-asparameters.html) ⭐
+- [Using Query String Parameters with Minimal APIs](https://code-maze.com/aspnetcore-query-string-parameters-minimal-apis/)
+- [Parameter Binding in Minimal API apps](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/minimal-apis/parameter-binding) ⭐
