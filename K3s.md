@@ -60,3 +60,10 @@ mehdi   Ready    control-plane,etcd,master   2d5h   v1.25.6+k3s1   172.21.-.-   
 - we [setup Cert-Manager](https://cert-manager.io/docs/installation/helm/) as certificate manager
 - setup rancher as cluster management
 - According to the [Kubernetes documentation](https://kubernetes.io/docs/concepts/cluster-administration/manage-deployment/), it is recommended to put resources related to the same microservice or application tier into the same file[1]. This helps in organizing and managing resources more efficiently. It also makes it easier to understand and maintain the configuration files.
+
+## Tools
+- [https://github.com/alexellis/k3sup](https://github.com/alexellis/k3sup)
+- [https://github.com/traefik/traefik-helm-chart](https://github.com/traefik/traefik-helm-chart)
+- [https://github.com/k3s-io/helm-controller/](https://github.com/k3s-io/helm-controller/)
+- [https://github.com/shayne/go-wsl2-host](https://github.com/shayne/go-wsl2-host)
+- [https://github.com/techno-tim/k3s-ansible](https://github.com/techno-tim/k3s-ansible)
