@@ -14,7 +14,6 @@
 - [https://github.com/kgrzybek/modular-monolith-with-ddd](https://github.com/kgrzybek/modular-monolith-with-ddd/blob/master/src/Modules/Administration/Domain/MeetingGroupProposals/MeetingGroupProposal.cs#L55)
 - [https://github.com/ardalis/DDD-NoDuplicates](https://github.com/ardalis/DDD-NoDuplicates)
 - [https://github.com/vkhorikov/DddAndEFCore](https://github.com/vkhorikov/DddAndEFCore)
-- [https://twitter.com/kamgrzybek/status/1280868055627763713](https://twitter.com/kamgrzybek/status/1280868055627763713)
 - [Domain Driven Design - ABP](https://docs.abp.io/en/abp/latest/Domain-Driven-Design)
 - [Entity Best Practices & Conventions](https://docs.abp.io/en/abp/latest/Best-Practices/Entities)
 - [Implementing Domain Driven Design](https://docs.abp.io/en/abp/4.0/Domain-Driven-Design-Implementation-Guide)
@@ -32,6 +31,7 @@
 
 ## Notes
 - we should do validation inner factory method instead of constructor
+- [Kamil Twitter: ](https://twitter.com/kamgrzybek/status/1331580335939842048?s=20) If you put validation in ctor and this ctor is used by your infrastructure to instantiate your persisted object then when you change validation you could not be able to load this object. This is why FactoryMethod is better. The second reason is that method has a *name*, ctor not.
 - [Kamil Twitter: ](https://twitter.com/kamgrzybek/status/1331580335939842048) If you put validation in ctor and this ctor is used by your infrastructure to instantiate your persisted object, then when you change validation you could not be able to load this object. This is why FactoryMethod is better. The second reason is that method has a *name*, ctor not.
 
 ## Videos
