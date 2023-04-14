@@ -32,7 +32,12 @@
 ## Notes
 - we should do validation inner factory method instead of constructor
 - [Kamil Twitter: ](https://twitter.com/kamgrzybek/status/1331580335939842048?s=20) If you put validation in ctor and this ctor is used by your infrastructure to instantiate your persisted object then when you change validation you could not be able to load this object. This is why FactoryMethod is better. The second reason is that method has a *name*, ctor not.
-- [Kamil Twitter: ](https://twitter.com/kamgrzybek/status/1331580335939842048) If you put validation in ctor and this ctor is used by your infrastructure to instantiate your persisted object, then when you change validation you could not be able to load this object. This is why FactoryMethod is better. The second reason is that method has a *name*, ctor not.
+- [Kamil Twitter: ](https://twitter.com/kamgrzybek/status/1280877691256942597)
+1. Pass all names as you described
+2. Pass all names which have the same entity name
+3. Pass an interface called IUniquenessChecker which will return the number of entities with that name
+4. Pass the function <name, number> (the same as 3 but the more functional way)
+5. Aggregate
 
 ## Videos
 - [Leaking Value Objects from your Domain](https://www.youtube.com/watch?v=CdanF8PWJng) ⭐
