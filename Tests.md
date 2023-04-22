@@ -76,10 +76,11 @@ uPBp3M)
 
 # Load Tests
 - [Load Testing Your API with Swagger/OpenAPI and k6](https://k6.io/blog/load-testing-your-api-with-swagger-openapi-and-k6/) ⭐
+- [Testing REST API using K6](https://craftbakery.dev/testing-rest-api-using-k6/) ⭐
 - [https://github.com/grafana/k6-learn](https://github.com/grafana/k6-learn)
 
 # End To End Tests
-## 
+
 
 # Coverage
 - [Coverlet Docs](https://github.com/coverlet-coverage/coverlet/blob/master/Documentation)
