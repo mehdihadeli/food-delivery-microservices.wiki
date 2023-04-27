@@ -14,3 +14,4 @@
 - [https://github.com/VenomAV/EventSourcingCQRS](https://github.com/VenomAV/EventSourcingCQRS)
 - [https://github.com/Eventuous/eventuous](https://github.com/Eventuous/eventuous)
 - [https://github.com/SteeltoeOSS/Steeltoe](https://github.com/SteeltoeOSS/Steeltoe)
+- [https://github.com/EasyDesk/easydesk-clean-architecture](https://github.com/EasyDesk/easydesk-clean-architecture/)
