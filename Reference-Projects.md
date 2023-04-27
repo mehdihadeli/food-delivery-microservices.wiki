@@ -23,7 +23,6 @@
 - [https://github.com/madslundt/NetCoreMicroservicesSample](https://github.com/madslundt/NetCoreMicroservicesSample)
 - [https://github.com/WolfgangOfner/MicroserviceDemo](https://github.com/WolfgangOfner/MicroserviceDemo)
 - [https://github.com/lucabriguglia/OpenCQRS](https://github.com/lucabriguglia/OpenCQRS)
-- [https://github.com/m-jovanovic/event-reminder](https://github.com/m-jovanovic/event-reminder)
 - [https://github.com/bartstc/booking-app](https://github.com/bartstc/booking-app)
 - [https://github.com/RailsEventStore/ecommerce](https://github.com/RailsEventStore/ecommerce)
 - [https://github.com/Ninchuga/AspNetMicroservicesShop](https://github.com/Ninchuga/AspNetMicroservicesShop)
