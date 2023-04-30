@@ -1,3 +1,4 @@
+# Articles
 - [Dependency injection in ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/dependency-injection)
 - [Scope validation](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/host/web-host?view=aspnetcore-7.0&viewFallbackFrom=aspnetcore-2.2#scope-validation)
 - [New in ASP.NET Core 3: Service provider validation](https://andrewlock.net/new-in-asp-net-core-3-service-provider-validation/) ⭐
@@ -8,3 +9,6 @@
 - [Top Misconceptions About Dependency Injection in ASP.NET Core](https://levelup.gitconnected.com/top-misconceptions-about-dependency-injection-in-asp-net-core-c6a7afd14eb4)
 - [Transitive NuGet dependencies: .NET Core’s got your back](https://www.erikheemskerk.nl/transitive-nuget-dependencies-net-core-got-your-back/)
 - [Finding .NET Transitive Dependencies and Tidying Up Your Project](https://gsferreira.com/archive/2022/finding-dotnet-transitive-dependencies-and-tidying-up-your-project/)
+
+# Videos
+- [Validate your dependencies correctly in .NET](https://www.youtube.com/watch?v=8JkHgymp2R4)
