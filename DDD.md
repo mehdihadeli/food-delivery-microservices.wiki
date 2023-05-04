@@ -28,6 +28,7 @@
 - [Ordering with Multiple constructors in the Entity type](https://github.com/dotnet/efcore/issues/29940)
 - [Leaking Value Objects from your Domain](https://codeopinion.com/leaking-value-objects-from-your-domain/) ⭐
 - [Why we Avoid Putting Value Objects in Events](https://buildplease.com/pages/vos-in-events/) ⭐
+- [Domain-Driven Design: A Walkthrough of Building an Aggregate](https://betterprogramming.pub/domain-driven-design-a-walkthrough-of-building-an-aggregate-c84113aa9975) ⭐
 
 ## Notes
 - we should do validation inner factory method instead of constructor
