@@ -69,6 +69,7 @@ uPBp3M)
 - [https://github.com/DiUS/pact-workshop-dotnet-core-v3](https://github.com/DiUS/pact-workshop-dotnet-core-v3/)
 - [https://github.com/WireMock-Net/WireMock.Net/wiki/Pact](https://github.com/WireMock-Net/WireMock.Net/wiki/Pact)
 - [https://github.com/StefH/PactExample](https://github.com/StefH/PactExample)
+- [basdijkstra/introduction-to-contract-testing-dotnet](https://github.com/basdijkstra/introduction-to-contract-testing-dotnet)
 
 # Snapshot Test
 ## Videos
@@ -80,7 +81,6 @@ uPBp3M)
 - [https://github.com/grafana/k6-learn](https://github.com/grafana/k6-learn)
 
 # End To End Tests
-
 
 # Coverage
 - [Coverlet Docs](https://github.com/coverlet-coverage/coverlet/blob/master/Documentation)
