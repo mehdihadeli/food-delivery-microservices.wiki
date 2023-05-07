@@ -34,3 +34,4 @@
 - [https://github.com/oskardudycz/EventSourcing.NetCore/tree/main/Sample/HotelManagement](https://github.com/oskardudycz/EventSourcing.NetCore/tree/main/Sample/HotelManagement)
 - [https://github.com/matt-bentley/DDDMart](https://github.com/matt-bentley/DDDMart)
 - [https://github.com/Nairda015/IGroceryStore](https://github.com/Nairda015/IGroceryStore)
+- [https://github.com/baratgabor/MyWarehouse](https://github.com/baratgabor/MyWarehouse)
