@@ -1,8 +1,8 @@
 # Articles
 
 ## Transaction
- [Using Transactions](https://learn.microsoft.com/en-us/ef/core/saving/transactions)
- [Saving Data](https://learn.microsoft.com/en-us/ef/core/saving/)
+ - [Using Transactions](https://learn.microsoft.com/en-us/ef/core/saving/transactions)
+ - [Saving Data](https://learn.microsoft.com/en-us/ef/core/saving/)
 
 ## Resiliency
 - [Connection Resiliency](https://learn.microsoft.com/en-us/ef/core/miscellaneous/connection-resiliency)
