@@ -1,3 +1,6 @@
+# Resources
+- [open-telemetry/semantic-conventions](https://github.com/open-telemetry/semantic-conventions)
+
 # Articles
 
 - [Automatic Instrumentation of Containerized .NET Applications With OpenTelemetry](https://www.twilio.com/blog/automatic-instrumentation-of-containerized-dotnet-applications-with-opentelemetry)
