@@ -17,7 +17,7 @@
 - [Observability with Grafana Cloud and OpenTelemetry in .net microservices](https://dev.to/dbolotov/observability-with-grafana-cloud-and-opentelemetry-in-net-microservices-448c) ⭐
 
 # Samples
-- [kimcuhoang/practical-net-otelcollector](https://github.com/kimcuhoang/practical-net-otelcollector) - Practical .NET Observability with OpenTelemetry Collector ⭐
+- [kimcuhoang/practical-net-otelcollector](https://github.com/kimcuhoang/practical-net-otelcollector) ⭐
 - [open-telemetry/opentelemetry-dotnet-contrib/blob/main/test/OpenTelemetry.Instrumentation.MassTransit.Tests/MassTransitInstrumentationTests.cs](https://github.com/open-telemetry/opentelemetry-dotnet-contrib/blob/main/test/OpenTelemetry.Instrumentation.MassTransit.Tests/MassTransitInstrumentationTests.cs)
 - [open-telemetry/opentelemetry-dotnet/tree/98cb28974af43fc893ab80a8cead6e2d4163e144/examples/AspNetCore](https://github.com/open-telemetry/opentelemetry-dotnet/tree/98cb28974af43fc893ab80a8cead6e2d4163e144/examples/AspNetCore)
 - [open-telemetry/opentelemetry-collector/tree/main/exporter](https://github.com/open-telemetry/opentelemetry-collector/tree/main/exporter)
