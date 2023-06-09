@@ -4,3 +4,4 @@
 - [Create enhanced enum's by using enumeration classes instead of enum types](https://www.netizine.com/post/create-enhanced-enums-using-enumeration-classes)
 - [https://github.com/pdevito3/PeakLimsApi](https://github.com/pdevito3/PeakLimsApi/blob/main/PeakLims/src/PeakLims/Domain/Ethnicities/Ethnicity.cs)
 - [https://github.com/ardalis/SmartEnum](https://github.com/ardalis/SmartEnum)
+- [JOS.Enumeration - Now using source generators](https://josef.codes/jos-enumeration-now-using-source-generators/)
