@@ -96,6 +96,14 @@ then loading them into your `current shell session` by using `source .env`, then
 - [https://github.com/fluxcd/flux2-kustomize-helm-example](https://github.com/fluxcd/flux2-kustomize-helm-example)
 - [https://github.com/WolfgangOfner/MicroserviceDemo](https://github.com/WolfgangOfner/MicroserviceDemo)
 
+## Validation
+- [https://github.com/HighwayofLife/kubernetes-validation-tools](https://github.com/HighwayofLife/kubernetes-validation-tools)
+- [https://github.com/open-policy-agent/conftest](https://github.com/open-policy-agent/conftest)
+- [https://github.com/stelligent/config-lint](https://github.com/stelligent/config-lint)
+- [https://github.com/yannh/kubeconform](https://github.com/yannh/kubeconform)
+- [https://github.com/FairwindsOps/polaris](https://github.com/FairwindsOps/polaris)
+- [https://github.com/komodorio/validkube](https://github.com/komodorio/validkube)
+
 # Kustomize
 ## Articles
 - [Kubernetes: Merge Multiple YAML Files Into One](https://levelup.gitconnected.com/kubernetes-merge-multiple-yaml-into-one-e8844479a73a)
