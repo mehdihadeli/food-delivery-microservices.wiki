@@ -34,3 +34,4 @@
 - [https://github.com/matt-bentley/DDDMart](https://github.com/matt-bentley/DDDMart)
 - [https://github.com/Nairda015/IGroceryStore](https://github.com/Nairda015/IGroceryStore)
 - [https://github.com/baratgabor/MyWarehouse](https://github.com/baratgabor/MyWarehouse)
+- [https://github.com/meaboutsoftware/evolutionary-architecture](https://github.com/meaboutsoftware/evolutionary-architecture)
