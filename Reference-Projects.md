@@ -8,7 +8,6 @@
 - [https://github.com/thiagocruzrj/E-commerce-DDD](https://github.com/thiagocruzrj/E-commerce-DDD)
 - [https://github.com/marcinstelmach/Ecommerce.Api](https://github.com/marcinstelmach/Ecommerce.Api)
 - [https://github.com/dotnet-architecture/eShopOnContainers](https://github.com/dotnet-architecture/eShopOnContainers)
-- [https://github.com/thangchung/coolstore-moduliths](https://github.com/thangchung/coolstore-moduliths)
 - [https://github.com/vietnam-devs/coolstore-microservices/](https://github.com/vietnam-devs/coolstore-microservices/)
 - [https://github.com/dotnet-architecture/eShopOnWeb](https://github.com/dotnet-architecture/eShopOnWeb)
 - [https://github.com/kalintsenkov/BettingSystem](https://github.com/kalintsenkov/BettingSystem)
