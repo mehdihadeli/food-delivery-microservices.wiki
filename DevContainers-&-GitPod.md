@@ -42,4 +42,4 @@
 
 ## Samples
 - [https://github.com/NikiforovAll/devcontainer-for-dotnet6-demo](https://github.com/NikiforovAll/devcontainer-for-dotnet6-demo)
-
+- [https://github.com/bradygaster/dotnet-codespace](https://github.com/bradygaster/dotnet-codespace) ⭐
