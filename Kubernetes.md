@@ -109,6 +109,7 @@ then loading them into your `current shell session` by using `source .env`, then
 - [Kubernetes: Merge Multiple YAML Files Into One](https://levelup.gitconnected.com/kubernetes-merge-multiple-yaml-into-one-e8844479a73a)
 - [Kubernetes: Change base YAML config for different environments prod/test using Kustomize](https://levelup.gitconnected.com/kubernetes-change-base-yaml-config-for-different-environments-prod-test-6224bfb6cdd6)
 - [Managing kubernetes environments with kustomize](https://lundbird.medium.com/managing-kubernetes-environments-with-kustomize-ab3ab819d079)
+- [Kustomize Tutorial: Comprehensive Guide For Beginners](https://devopscube.com/kustomize-tutorial/) ⭐⭐
 
 ## Videos
 - [Getting started with Kustomize tool for Kubernetes](https://www.youtube.com/watch?v=ASK6p2r-Yrk)
