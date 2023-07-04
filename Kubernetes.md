@@ -122,6 +122,7 @@ then loading them into your `current shell session` by using `source .env`, then
 # Helm
 ## Articles
 - [Getting Started With Helm 3](https://www.thorsten-hans.com/getting-started-with-helm3/)
+- [How to Create Helm Chart [Comprehensive Beginners Guide]](https://devopscube.com/create-helm-chart/)
 
 ## Videos
 - [Introduction to Helm | Kubernetes Tutorial | Beginners Guide](https://www.youtube.com/watch?v=5_J7RWLLVeQ)
