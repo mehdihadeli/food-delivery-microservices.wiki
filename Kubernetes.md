@@ -95,6 +95,7 @@ then loading them into your `current shell session` by using `source .env`, then
 - [https://github.com/stefanprodan/podinfo](https://github.com/stefanprodan/podinfo)
 - [https://github.com/fluxcd/flux2-kustomize-helm-example](https://github.com/fluxcd/flux2-kustomize-helm-example)
 - [https://github.com/WolfgangOfner/MicroserviceDemo](https://github.com/WolfgangOfner/MicroserviceDemo)
+- [https://github.com/bravecobra/k8s-dev-infrastructure](https://github.com/bravecobra/k8s-dev-infrastructure) ⭐
 
 ## Validation
 - [https://github.com/HighwayofLife/kubernetes-validation-tools](https://github.com/HighwayofLife/kubernetes-validation-tools)
