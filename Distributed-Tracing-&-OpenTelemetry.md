@@ -33,3 +33,4 @@
 - [karlospn/opentelemetry-tracing-demo](https://github.com/karlospn/opentelemetry-tracing-demo)
 - [cecilphillip/grafana-otel-dotnet](https://github.com/cecilphillip/grafana-otel-dotnet) ⭐
 - [bradygaster/dotnet-cloud-native-build-2023](https://github.com/bradygaster/dotnet-cloud-native-build-2023) ⭐
+- [bravecobra/emojivoto-dotnet](https://github.com/bravecobra/emojivoto-dotnet) ⭐
