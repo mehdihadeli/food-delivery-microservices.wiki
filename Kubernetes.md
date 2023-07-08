@@ -111,6 +111,10 @@ then loading them into your `current shell session` by using `source .env`, then
 - [Kubernetes: Change base YAML config for different environments prod/test using Kustomize](https://levelup.gitconnected.com/kubernetes-change-base-yaml-config-for-different-environments-prod-test-6224bfb6cdd6)
 - [Managing kubernetes environments with kustomize](https://lundbird.medium.com/managing-kubernetes-environments-with-kustomize-ab3ab819d079)
 - [Kustomize Tutorial: Comprehensive Guide For Beginners](https://devopscube.com/kustomize-tutorial/) ⭐⭐
+- [How to Create Helm Chart [Comprehensive Beginners Guide]](https://devopscube.com/create-helm-chart/) ⭐⭐
+- [Combining Helm and Kustomize: When, Why, and How?](https://ahmedelfakharany.com/combining-helm-and-kustomize-when-why-and-how-96a3483310db)
+- [Helm vs Kustomize: why, when, and how](https://ahmedelfakharany.com/helm-vs-kustomize-why-when-and-how-5d5ba0f80234)
+- [When and How to Use Helm and Kustomize Together](https://trstringer.com/helm-kustomize/)
 
 ## Videos
 - [Getting started with Kustomize tool for Kubernetes](https://www.youtube.com/watch?v=ASK6p2r-Yrk)
