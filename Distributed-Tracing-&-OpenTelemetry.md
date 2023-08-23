@@ -34,3 +34,5 @@
 - [cecilphillip/grafana-otel-dotnet](https://github.com/cecilphillip/grafana-otel-dotnet) ⭐
 - [bradygaster/dotnet-cloud-native-build-2023](https://github.com/bradygaster/dotnet-cloud-native-build-2023) ⭐
 - [bravecobra/emojivoto-dotnet](https://github.com/bravecobra/emojivoto-dotnet) ⭐
+- [davidfowl/OtlpDemo](https://github.com/davidfowl/OtlpDemo) ⭐
+- [JamesNK/aspnetcore-grafana](https://github.com/JamesNK/aspnetcore-grafana)
