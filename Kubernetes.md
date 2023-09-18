@@ -80,6 +80,7 @@ then loading them into your `current shell session` by using `source .env`, then
 - [Building Microservice Systems Without Cooking Your Laptop](https://www.youtube.com/watch?v=7bMWqlXF6C0)
 - [Getting started with Garden Part1](https://www.youtube.com/watch?v=3gMJWGV0WE8)
 - [See Garden.io in Action | Platform Demo](https://www.youtube.com/watch?v=M4uHHIoi6hs)
+- [Kubernetes Ingress Explained (2 Types)](https://www.youtube.com/watch?v=1BksUVJ1f5M)
 
 ## Samples
 - [https://github.com/baotoq/micro-commerce](https://github.com/baotoq/micro-commerce/tree/master/deploy/k8s)
