@@ -18,7 +18,7 @@
 - [Get up and running with Jaeger in your local environment](https://www.jaegertracing.io/docs/1.49/getting-started/)
 - [Exporters](https://opentelemetry.io/docs/instrumentation/net/exporters/#otlp-endpoint)
 - [OTLP Specification 1.0.0](https://opentelemetry.io/docs/specs/otlp/)
-
+- [Jaeger OpenTelemetry Protocol - OTLP](https://www.jaegertracing.io/docs/1.38/apis/#opentelemetry-protocol-stable)
 # Videos
 - [Cloud-native development with .NET 8 | Microsoft Build 2023](https://www.youtube.com/watch?v=hz9d3AcZKqQ)
 - [Practical OpenTelemetry for .NET - Martin Thwaites - NDC Oslo 2023](https://www.youtube.com/watch?v=c4AJlZeX2fE)
