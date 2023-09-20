@@ -35,3 +35,4 @@
 - [https://github.com/Nairda015/IGroceryStore](https://github.com/Nairda015/IGroceryStore)
 - [https://github.com/baratgabor/MyWarehouse](https://github.com/baratgabor/MyWarehouse)
 - [https://github.com/meaboutsoftware/evolutionary-architecture](https://github.com/meaboutsoftware/evolutionary-architecture)
+- [https://github.com/nikhilnarayanan623/ecommerce-gin-clean-arch](https://github.com/nikhilnarayanan623/ecommerce-gin-clean-arch)
