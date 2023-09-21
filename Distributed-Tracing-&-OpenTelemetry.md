@@ -39,3 +39,4 @@
 - [bravecobra/emojivoto-dotnet](https://github.com/bravecobra/emojivoto-dotnet) ⭐
 - [davidfowl/OtlpDemo](https://github.com/davidfowl/OtlpDemo) ⭐
 - [JamesNK/aspnetcore-grafana](https://github.com/JamesNK/aspnetcore-grafana)
+- [open-telemetry/opentelemetry-demo](https://github.com/open-telemetry/opentelemetry-demo) ⭐ 
